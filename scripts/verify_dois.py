@@ -1,11 +1,16 @@
 #!/usr/bin/env python3
-"""Check every DOI in knowledge/papers.yaml against Crossref and compare titles.
+"""Check every paper identifier in knowledge/papers.yaml against its registry and compare titles.
 
     python scripts/verify_dois.py              # report only
     python scripts/verify_dois.py --write      # set verified: true for entries that match
 
-Exits non-zero if any DOI fails to resolve or its title differs substantially.
-Uses only the standard library so it runs in a bare CI image.
+- DOIs are checked against Crossref. Crossref stores some subtitles separately ("Title" plus
+  "A Systematic Review"), so our title is compared with both the title and title: subtitle.
+- arXiv identifiers (papers without a DOI) are checked against the arXiv API.
+- Entries with only a URL cannot be checked automatically and are listed.
+
+Exits non-zero if any identifier fails to resolve or its title differs substantially.
+Uses only the standard library (plus PyYAML) so it runs in a bare CI image.
 """
 from __future__ import annotations
 
@@ -29,20 +34,42 @@ UA = "contemplative-neuroscience-kb/1.0 (https://github.com/cation21/contemplati
 
 def norm(s: str) -> str:
     s = re.sub(r"<[^>]+>", "", s or "")
-    return re.sub(r"[^a-z0-9 ]", "", s.lower()).strip()
+    return re.sub(r"[^a-z0-9 ]", "", " ".join(s.lower().split())).strip()
 
 
-def crossref_title(doi: str) -> str | None:
-    url = "https://api.crossref.org/works/" + urllib.parse.quote(doi)
+def fetch(url: str) -> bytes | None:
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
-            msg = json.load(r)["message"]
-            return (msg.get("title") or [""])[0]
+            return r.read()
     except urllib.error.HTTPError as e:
         if e.code == 404:
             return None
         raise
+
+
+def crossref_titles(doi: str) -> list[str] | None:
+    """Registered title, plus 'title: subtitle' when Crossref stores a subtitle."""
+    raw = fetch("https://api.crossref.org/works/" + urllib.parse.quote(doi))
+    if raw is None:
+        return None
+    msg = json.loads(raw)["message"]
+    title = (msg.get("title") or [""])[0]
+    subtitle = (msg.get("subtitle") or [""])[0]
+    return [title] + ([f"{title}: {subtitle}"] if subtitle else [])
+
+
+def arxiv_titles(arxiv_id: str) -> list[str] | None:
+    raw = fetch("https://export.arxiv.org/api/query?" + urllib.parse.urlencode({"id_list": arxiv_id}))
+    if raw is None:
+        return None
+    titles = re.findall(r"<title>(.*?)</title>", raw.decode("utf-8"), re.S)
+    return [" ".join(titles[1].split())] if len(titles) > 1 else None   # titles[0] is the feed's
+
+
+def best_ratio(candidates: list[str], ours: str) -> tuple[float, str]:
+    scored = [(difflib.SequenceMatcher(None, norm(c), norm(ours)).ratio(), c) for c in candidates]
+    return max(scored)
 
 
 def main() -> int:
@@ -53,24 +80,30 @@ def main() -> int:
 
     text = PAPERS.read_text(encoding="utf-8")
     papers = yaml.safe_load(text)["papers"]
-    failures, confirmed = [], []
+    failures, confirmed, unchecked = [], [], []
 
     for p in papers:
-        doi = p.get("doi")
-        if not doi:
+        if p.get("doi"):
+            kind, ident, titles = "DOI", str(p["doi"]), crossref_titles(str(p["doi"]))
+            time.sleep(0.2)
+        elif p.get("arxiv"):
+            kind, ident, titles = "arXiv", str(p["arxiv"]), arxiv_titles(str(p["arxiv"]))
+            time.sleep(3)                     # arXiv asks for a 3 s gap between calls
+        else:
+            unchecked.append(p["id"])
             continue
-        title = crossref_title(str(doi))
-        time.sleep(0.2)
-        if title is None:
-            failures.append(f"{p['id']}: DOI {doi} not found")
+        if not titles:
+            failures.append(f"{p['id']}: {kind} {ident} not found")
             continue
-        ratio = difflib.SequenceMatcher(None, norm(title), norm(p["title"])).ratio()
+        ratio, matched = best_ratio(titles, p["title"])
         if ratio < args.threshold:
-            failures.append(f"{p['id']}: title mismatch ({ratio:.2f})\n    ours:     {p['title']}\n    crossref: {title}")
+            failures.append(f"{p['id']}: title mismatch ({ratio:.2f})\n    ours:     {p['title']}\n    {kind:<9} {matched}")
         else:
             confirmed.append(p["id"])
 
-    print(f"Confirmed {len(confirmed)} DOIs.")
+    print(f"Confirmed {len(confirmed)} identifiers (DOI and arXiv).")
+    if unchecked:
+        print("No DOI or arXiv id, checked by hand only: " + ", ".join(unchecked))
     if failures:
         print("Problems:\n  " + "\n  ".join(failures))
 

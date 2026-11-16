@@ -2,7 +2,7 @@
 
 Paste an abstract or a rough idea and get the closest papers. Ranking uses a contrastive
 language model: a small sentence encoder trained so that related texts produce nearby vectors.
-Queries are embedded in the browser, so nothing typed into the site leaves the device.
+Queries are embedded in the browser, so anything that is typed into the site, stays in your site.
 
 ```
 clm/

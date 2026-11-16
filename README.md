@@ -50,6 +50,7 @@ Corrections and additions are very welcome: see [CONTRIBUTING.md](CONTRIBUTING.m
   - [Consortia and societies](#consortia-and-societies)
   - [Funding](#funding)
 - [About this repository](#about-this-repository)
+  - [Paper finder benchmark](#paper-finder-benchmark)
   - [Privacy](#privacy)
   - [Run locally](#run-locally)
   - [Licence](#licence)
@@ -153,11 +154,11 @@ Corrections and additions are very welcome: see [CONTRIBUTING.md](CONTRIBUTING.m
 
 ## Reading list
 
-Newest first. ¹ Identifier not yet confirmed against Crossref; checked automatically in CI.
+Newest first. All 83 identifiers are confirmed against Crossref or arXiv.
 
 ### Reviews and meta-analyses
 
-- [The functional neuroimaging of meditation: A quantitative whole-brain meta-analysis and systematic review](https://doi.org/10.1016/j.neubiorev.2026.106709) — See DOI, *Neuroscience & Biobehavioral Reviews* (2026)
+- [The functional neuroimaging of meditation: A quantitative whole-brain meta-analysis and systematic review](https://doi.org/10.1016/j.neubiorev.2026.106709) — Baten C, Keller AS, Miller CH, Sacchet MD, *Neuroscience & Biobehavioral Reviews* (2026)
 - [Using Electroencephalography to Advance Mindfulness Science: A Survey of Emerging Methods and Approaches](https://doi.org/10.1016/j.bpsc.2024.09.012) — Lin Y, Atad DA, Zanesco AP, *Biological Psychiatry: Cognitive Neuroscience and Neuroimaging* (2025)
 - [Neuromodulation and meditation: A review and synthesis toward promoting well-being and understanding consciousness and brain](https://doi.org/10.1016/j.neubiorev.2024.105862) — Abellaneda-Pérez K, et al., *Neuroscience & Biobehavioral Reviews* (2024)
 - [Systematic review and individual participant data meta-analysis of randomized controlled trials assessing mindfulness-based programs for mental health promotion](https://doi.org/10.1038/s44220-023-00081-5) — Galante J, et al., *Nature Mental Health* (2023)
@@ -172,7 +173,7 @@ Newest first. ¹ Identifier not yet confirmed against Crossref; checked automati
 - [A systematic review of the neurophysiology of mindfulness on EEG oscillations](https://doi.org/10.1016/j.neubiorev.2015.09.018) — Lomas T, et al., *Neuroscience & Biobehavioral Reviews* (2015)
 - [The neuroscience of mindfulness meditation](https://doi.org/10.1038/nrn3916) — Tang YY, et al., *Nature Reviews Neuroscience* (2015)
 - [Is meditation associated with altered brain structure? A systematic review and meta-analysis of morphometric neuroimaging in meditation practitioners](https://doi.org/10.1016/j.neubiorev.2014.03.016) — Fox KCR, et al., *Neuroscience & Biobehavioral Reviews* (2014)
-- [Meditation programs for psychological stress and well-being: a systematic review and meta-analysis](https://doi.org/10.1001/jamainternmed.2013.13018) — Goyal M, et al., *JAMA Internal Medicine* (2014) ¹
+- [Meditation programs for psychological stress and well-being: a systematic review and meta-analysis](https://doi.org/10.1001/jamainternmed.2013.13018) — Goyal M, et al., *JAMA Internal Medicine* (2014)
 - [Neural correlates of nondual awareness in meditation](https://doi.org/10.1111/nyas.12261) — Josipovic Z, *Annals of the New York Academy of Sciences* (2014)
 - [Meditation states and traits: EEG, ERP, and neuroimaging studies](https://doi.org/10.1037/0033-2909.132.2.180) — Cahn BR, Polich J, *Psychological Bulletin* (2006)
 
@@ -239,10 +240,10 @@ Newest first. ¹ Identifier not yet confirmed against Crossref; checked automati
 - [Neurosynth Compose: A web-based platform for flexible and reproducible neuroimaging meta-analysis](https://doi.org/10.1162/IMAG.a.1114) — Kent JD, et al., *Imaging Neuroscience* (2026)
 - [MNE-LSL: Real-time framework integrated with MNE-Python for online neuroscience research through LSL-compatible devices](https://doi.org/10.21105/joss.08088) — Scheltienne M, et al., *Journal of Open Source Software* (2025)
 - [CBraMod: A Criss-Cross Brain Foundation Model for EEG Decoding](https://arxiv.org/abs/2412.07236) — Wang J, et al., *arXiv (ICLR 2025)* (2024)
-- [Large Brain Model for Learning Generic Representations with Tremendous EEG Data in BCI](https://arxiv.org/abs/2405.18765) — Jiang WB, Zhao LM, Lu BL, *ICLR 2024* (2024) ¹
-- [SciRepEval: A Multi-Format Benchmark for Scientific Document Representations](https://arxiv.org/abs/2211.13308) — Singh A, et al., *arXiv (EMNLP 2023)* (2022) ¹
+- [Large Brain Model for Learning Generic Representations with Tremendous EEG Data in BCI](https://arxiv.org/abs/2405.18765) — Jiang WB, Zhao LM, Lu BL, *ICLR 2024* (2024)
+- [SciRepEval: A Multi-Format Benchmark for Scientific Document Representations](https://arxiv.org/abs/2211.13308) — Singh A, et al., *arXiv (EMNLP 2023)* (2022)
 - [Parameterizing neural power spectra into periodic and aperiodic components](https://doi.org/10.1038/s41593-020-00744-x) — Donoghue T, et al., *Nature Neuroscience* (2020)
-- [Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks](https://arxiv.org/abs/1908.10084) — Reimers N, Gurevych I, *EMNLP 2019* (2019) ¹
+- [Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks](https://arxiv.org/abs/1908.10084) — Reimers N, Gurevych I, *EMNLP 2019* (2019)
 - [MEG and EEG data analysis with MNE-Python](https://doi.org/10.3389/fnins.2013.00267) — Gramfort A, et al., *Frontiers in Neuroscience* (2013)
 
 ## Key concepts
@@ -295,6 +296,28 @@ Newest first. ¹ Identifier not yet confirmed against Crossref; checked automati
 | Map | 2D map of the paper collection by embedding similarity | [`site/`](site) → *Map* |
 | How it works | Interactive explanation of the CLM: real tokens and vector, cosine similarity, a live InfoNCE training simulation, and this project's results | [`site/`](site) → *How it works* |
 | CLM pipeline | Build a corpus, fine-tune the encoder (on a free Kaggle GPU), evaluate it and export it for the browser | [`clm/`](clm) |
+
+### Paper finder benchmark
+
+<!-- CLM:START (generated by clm/export/write_site_meta.py from clm/eval/results.json) -->
+
+Retrieval on **344 held-out papers** never seen in training (3,103 training papers, 6,169 pairs, 3 epochs, Kaggle, 2 x NVIDIA Tesla T4). R@k = share of queries whose correct match ranks in the top k; MRR = mean reciprocal rank.
+
+| Task | Model | R@1 | R@5 | R@10 | MRR | n |
+|---|---|---:|---:|---:|---:|---:|
+| Title → its own abstract | Base MiniLM | 0.898 | 0.983 | 0.991 | 0.937 | 344 |
+| Title → its own abstract | **Fine-tuned (this site)** | **0.922** | 0.991 | 0.994 | **0.953** | 344 |
+| Title → its own abstract | SPECTER2 base ¹ | 0.622 | 0.858 | 0.919 | 0.729 | 344 |
+| First half → second half of abstract | Base MiniLM | 0.764 | 0.892 | 0.924 | 0.822 | 343 |
+| First half → second half of abstract | **Fine-tuned (this site)** | **0.889** | 0.985 | 0.991 | **0.930** | 343 |
+| First half → second half of abstract | SPECTER2 base ¹ | 0.656 | 0.822 | 0.883 | 0.736 | 343 |
+
+Fine-tuning gains over the base model: R@1 **+0.023** on title → abstract and **+0.125** on half → half (MRR +0.016 and +0.108).
+
+¹ SPECTER2 was run without its task adapter and with mean pooling, so it is understated here.
+Caveats: the test tasks share the form of the training pairs (on unseen papers), and this is one run on one split, with no error bars yet. Full numbers: [`clm/eval/RESULTS.md`](clm/eval/RESULTS.md); training record: [`clm/eval/training.json`](clm/eval/training.json).
+
+<!-- CLM:END -->
 
 ### Privacy
 

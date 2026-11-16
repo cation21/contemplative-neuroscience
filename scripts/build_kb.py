@@ -192,8 +192,10 @@ def md_lists(data: dict) -> str:
         L += ["", "## Other tools", ""] + [tool_entry(t) for t in by_name(leftover)]
 
     # ---- Reading list
-    L += ["", "## Reading list", "",
-          "Newest first. ¹ Identifier not yet confirmed against Crossref; checked automatically in CI.", ""]
+    unverified = sum(1 for p in papers if not p["verified"])
+    note = (f" ¹ Identifier not yet confirmed against Crossref or arXiv ({unverified} of {len(papers)}); checked weekly in CI."
+            if unverified else f" All {len(papers)} identifiers are confirmed against Crossref or arXiv.")
+    L += ["", "## Reading list", "", "Newest first." + note, ""]
     for title, types in [("Reviews and meta-analyses", {"review", "meta-analysis"}),
                          ("Theory and frameworks", {"theory"}),
                          ("Empirical studies", {"empirical"}),

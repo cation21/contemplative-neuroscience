@@ -931,7 +931,7 @@
   {
    "id": "nbr-2026-functional-meta",
    "title": "The functional neuroimaging of meditation: A quantitative whole-brain meta-analysis and systematic review",
-   "authors": "See DOI",
+   "authors": "Baten C, Keller AS, Miller CH, Sacchet MD",
    "year": 2026,
    "venue": "Neuroscience & Biobehavioral Reviews",
    "doi": "10.1016/j.neubiorev.2026.106709",
@@ -1058,7 +1058,7 @@
    "year": 2014,
    "venue": "JAMA Internal Medicine",
    "doi": "10.1001/jamainternmed.2013.13018",
-   "verified": false,
+   "verified": true,
    "type": "meta-analysis",
    "practices": [
     "mindfulness-program",
@@ -1692,7 +1692,7 @@
    "year": 2024,
    "venue": "ICLR 2024",
    "arxiv": "2405.18765",
-   "verified": false,
+   "verified": true,
    "type": "tool",
    "practices": [
     "none"
@@ -1763,7 +1763,7 @@
    "year": 2022,
    "venue": "arXiv (EMNLP 2023)",
    "arxiv": "2211.13308",
-   "verified": false,
+   "verified": true,
    "type": "tool",
    "practices": [
     "none"
@@ -1787,7 +1787,7 @@
    "year": 2019,
    "venue": "EMNLP 2019",
    "arxiv": "1908.10084",
-   "verified": false,
+   "verified": true,
    "type": "tool",
    "practices": [
     "none"
