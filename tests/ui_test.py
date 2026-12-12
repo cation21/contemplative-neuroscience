@@ -113,9 +113,6 @@ with sync_playwright() as p:
     meta = page.inner_text("#find-meta"); live_titles = page.locator(".result h3").all_inner_texts()
 
     page.click("[data-action='more']"); page.wait_for_timeout(300); more_meta = page.inner_text("#find-meta")
-    page.click("#show-on-map"); page.wait_for_timeout(600)
-    page.screenshot(path=str(OUT / "map.png"), full_page=False)
-    legend = page.inner_text("#map-legend")
     page.set_viewport_size({"width": 390, "height": 844}); page.goto(BASE + "#explore"); page.wait_for_selector("#kb-results .card")
     page.screenshot(path=str(OUT / "mobile.png"), full_page=False)
     b.close()
@@ -123,7 +120,7 @@ srv.shutdown()
 
 report = dict(n_home_cards=n_home_cards, n_topics=n_topics, has_canvas=has_canvas, bg=bg, rm_title=rm_title, n_steps=n_steps, rm_progress=rm_progress,
               badge_after_save=badge_after_save, n_res=n_res, n_res_phd=n_res_phd, n_trad=n_trad, n_india_papers=n_india_papers, n_refs=n_refs, n_cites=n_cites, n_coll=n_coll, how_steps=how_steps, n_cards=n_cards, n_gamma=n_gamma, n_adv=n_adv, n_datasets=n_ds, status=status, top=top, meta=meta,
-              live_in_results=any("Live result" in t for t in live_titles), live_url=seen_live[:1], more_meta=more_meta, legend=legend, errors=errors)
+              live_in_results=any("Live result" in t for t in live_titles), live_url=seen_live[:1], more_meta=more_meta, errors=errors)
 print(json.dumps(report, indent=1))
 ok = n_home_cards == 3 and n_topics == 6 and not has_canvas and bg == "rgb(255, 255, 255)" and n_steps >= 5 and "1 of" in rm_progress \
     and badge_after_save == "1" and n_res > n_res_phd > 0 and n_trad >= 5 and n_india_papers >= 5 and n_refs == 2 and n_cites == 1 and n_coll == 2 and how_steps == "10" and n_cards > 50 and 0 < n_gamma < n_cards and n_adv >= 4 and n_ds == 8 and "Ready" in status and report["live_in_results"] and not errors

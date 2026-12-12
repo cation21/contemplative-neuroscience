@@ -1,5 +1,5 @@
 // A tiny observable store. Views share state through it instead of importing each other,
-// e.g. the finder publishes results and the map highlights them.
+// e.g. the home page hands a query to the finder.
 
 export function createStore(initial = {}) {
   let state = { ...initial };

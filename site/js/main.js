@@ -19,14 +19,13 @@ const ROUTES = {
   india: { title: `India · ${SITE}`, load: () => import("./views/india.js") },
   explore: { title: `Explore · ${SITE}`, load: () => import("./views/explore.js") },
   find: { title: `Find papers · ${SITE}`, load: () => import("./views/finder.js") },
-  map: { title: `Map · ${SITE}`, load: () => import("./views/map.js") },
   collection: { title: `Collection · ${SITE}`, load: () => import("./views/collection.js") },
   how: { title: `How the ranking works · ${SITE}`, load: () => import("./views/how.js") },
   about: { title: `About · ${SITE}`, load: async () => ({}) },
 };
 
 const [kb, config] = await Promise.all([fetchJSON("data/kb.json"), fetchJSON("data/config.json")]);
-const ctx = { kb, config, store: createStore({ highlight: new Set(), queryPoint: null, pendingQuery: null }) };
+const ctx = { kb, config, store: createStore({ pendingQuery: null }) };
 ctx.actions = createActions();
 ctx.collection = createCollection();
 ctx.citations = createCitations(config);

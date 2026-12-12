@@ -29,7 +29,6 @@
         <a href="#india" data-route="india">India</a>
         <a href="#explore" data-route="explore">Explore</a>
         <a href="#find" data-route="find">Find papers</a>
-        <a href="#map" data-route="map">Map</a>
         <a href="#collection" data-route="collection" class="nav-collection">Collection <span id="coll-count" class="badge">0</span></a>
       </nav>
     </div>
@@ -212,23 +211,7 @@
         <button id="save-all" class="btn" type="button">Save all to collection</button>
         <button id="export-bib" class="btn ghost" type="button">Export BibTeX</button>
         <button id="export-csv" class="btn ghost" type="button">Export CSV</button>
-        <a id="show-on-map" class="btn ghost" href="#map">Show on map</a>
       </div>
-    </section>
-
-    <!-- ============================================================ MAP -->
-    <section id="view-map" class="view wrap" aria-labelledby="map-title" hidden>
-      <header class="page-head">
-        <p class="kicker">Map</p>
-        <h1 id="map-title">The collection, by meaning</h1>
-        <p class="lead">Each dot is a paper placed by embedding similarity; nearby papers are about similar things. Click a dot for details. After a search, your results are highlighted and a star marks roughly where your text would sit.</p>
-      </header>
-      <div class="panel map-wrap">
-        <canvas id="map" role="img" aria-label="Scatter map of the paper collection, coloured by topic cluster"></canvas>
-        <div id="map-tip" class="tip" hidden></div>
-      </div>
-      <div id="map-legend" class="legend small"></div>
-      <p id="map-note" class="small muted" aria-live="polite"></p>
     </section>
 
     <!-- ============================================================ COLLECTION -->
@@ -408,7 +391,7 @@
       </span>
     </div>
   </footer>
-  <noscript><p class="wrap notice">This site needs JavaScript for search and the map. The full list of resources is in the repository README.</p></noscript>
+  <noscript><p class="wrap notice">This site needs JavaScript for search. The full list of resources is in the repository README.</p></noscript>
   <script type="module" src="js/main.js"></script>
 </body>
 </html>

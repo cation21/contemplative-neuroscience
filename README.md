@@ -78,7 +78,7 @@ Corrections and additions are very welcome: see [CONTRIBUTING.md](CONTRIBUTING.m
 
 ## Meta-resources
 
-- [Explorer and paper finder](https://cation21.github.io/contemplative-neuroscience/) — Search and filter this list, map the literature, and find papers close to an abstract or idea. Runs entirely in your browser.
+- [Explorer and paper finder](https://cation21.github.io/contemplative-neuroscience/) — Search and filter this list and find papers close to an abstract or idea. Runs entirely in your browser.
 - [Landscape notes 2024–26](docs/landscape-2026.md) — What changed recently: new datasets, EEG foundation models, meta-analysis tools and literature API changes.
 - [Open Computational Neuroscience Resources](https://github.com/asoplata/open-computational-neuroscience-resources) — A broader list of open software, data and courses across computational neuroscience.
 
@@ -467,7 +467,6 @@ Newest first. All 128 identifiers are confirmed against Crossref or arXiv.
 | Explorer | Search and filter everything in the knowledge base | [`site/`](site) → *Explore* |
 | Collection | Save papers, follow their earlier and later work (Europe PMC references and citations), export BibTeX or CSV | [`site/`](site) → *Collection* |
 | Paper finder | Paste an abstract or a rough idea and get the closest papers, ranked by a contrastive text encoder running in your browser | [`site/`](site) → *Find papers*, [`clm/`](clm) |
-| Map | 2D map of the paper collection by embedding similarity | [`site/`](site) → *Map* |
 | How it works | Interactive explanation of the CLM: real tokens and vector, cosine similarity, a live InfoNCE training simulation, and this project's results | [`site/`](site) → *How it works* |
 | CLM pipeline | Build a corpus, fine-tune the encoder (on a free Kaggle GPU), evaluate it and export it for the browser | [`clm/`](clm) |
 

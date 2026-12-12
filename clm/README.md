@@ -12,13 +12,13 @@ clm/
 ├── metrics.py              recall@k, MRR
 ├── corpus/
 │   ├── queries.yaml        what to fetch
-│   └── build_corpus.py     curated seed + Europe PMC + arXiv (+ OpenAlex citations)
+│   └── build_corpus.py     curated seed + Europe PMC + arXiv + OpenAlex
 ├── train/finetune.py       contrastive fine-tuning (MultipleNegativesRankingLoss)
 ├── eval/evaluate.py        base vs fine-tuned on held-out papers
 ├── kaggle/
 │   └── clm_finetune_kaggle.ipynb   fine-tune + evaluate on a free Kaggle GPU
 ├── export/
-│   ├── embed_corpus.py     vectors (int8) + 2D map for the site
+│   ├── embed_corpus.py     int8 vectors for the site
 │   ├── export_onnx.py      ONNX + int8 model for Transformers.js
 │   └── write_site_meta.py  training + evaluation numbers -> site/data/clm.json
 └── tests/
@@ -30,9 +30,27 @@ clm/
 pip install -r clm/requirements.txt
 
 python clm/corpus/build_corpus.py --scale 0.1     # small test corpus (~1k papers)
-python clm/export/embed_corpus.py                 # vectors + map for site/
+python clm/export/embed_corpus.py                 # vectors for site/
 python -m http.server -d site 8000                # open http://localhost:8000/#find
 ```
+
+## Where the papers come from
+
+`build_corpus.py` merges four sources and removes duplicates:
+
+1. The curated papers in `knowledge/papers.yaml`.
+2. Europe PMC searches in `queries.yaml`: meditation neuroscience, plus one search per roadmap
+   topic (cognition, emotion regulation, Indian practices, breathing, mindfulness trials,
+   interoception, methods). These do not all require a brain-imaging term.
+3. OpenAlex title-and-abstract searches, which reach psychology, conference and Indian journals
+   that Europe PMC misses.
+4. Citation chasing from the curated papers, as ResearchRabbit does: what each one cites and what
+   cites it. A neighbour is kept if it links to two or more curated papers, or to one and its
+   title or abstract is about contemplative practice.
+
+Only papers with an abstract of more than 200 characters are kept. OpenAlex works without a key
+on a small shared daily budget and stops cleanly when that runs out; set `OPENALEX_API_KEY` for a
+full run (the monthly workflow reads it from the repository secret). `--no-openalex` skips it.
 
 Without `embed_corpus.py`, the site still works: it embeds the corpus on the visitor's device
 on first load and caches the vectors in IndexedDB. That is fine for a few hundred papers;

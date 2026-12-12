@@ -1,6 +1,7 @@
 # Search queries used to build the paper-finder corpus.
 # Europe PMC syntax: https://europepmc.org/searchsyntax
 # Each query is capped at `max` records. Results are merged and de-duplicated.
+# OpenAlex covers psychology, conference and many Indian journals that Europe PMC misses.
 
 europe_pmc:
   - name: meditation-neuro
@@ -22,7 +23,57 @@ europe_pmc:
     query: 'TITLE_ABS:"attention residue" OR TITLE_ABS:"task-set inertia" OR ((TITLE_ABS:"task switching" OR TITLE_ABS:"task-switching" OR TITLE_ABS:"interruption" OR TITLE_ABS:"interruptions") AND (TITLE_ABS:"mindfulness" OR TITLE_ABS:"meditation"))'
     max: 500
 
+  # Topics from the roadmaps. These do not require a brain-imaging term, so behavioural and
+  # physiological studies come in too.
+  - name: cognition
+    query: '(TITLE_ABS:"meditat*" OR TITLE_ABS:"mindfulness" OR TITLE_ABS:"meditators") AND (TITLE_ABS:"attention" OR TITLE_ABS:"working memory" OR TITLE_ABS:"executive function" OR TITLE_ABS:"cognitive flexibility" OR TITLE_ABS:"cognitive control" OR TITLE_ABS:"inhibitory control")'
+    max: 3000
+  - name: emotion
+    query: '(TITLE_ABS:"meditat*" OR TITLE_ABS:"mindfulness" OR TITLE_ABS:"meditators") AND (TITLE_ABS:"emotion regulation" OR TITLE_ABS:"emotional regulation" OR TITLE_ABS:"amygdala" OR TITLE_ABS:"emotional reactivity" OR TITLE_ABS:"stress reactivity" OR TITLE_ABS:"cortisol")'
+    max: 3000
+  - name: indian-practices
+    query: '(TITLE_ABS:"yoga" OR TITLE_ABS:"pranayama" OR TITLE_ABS:"yoga nidra" OR TITLE_ABS:"sudarshan kriya" OR TITLE_ABS:"vipassana" OR TITLE_ABS:"om chanting" OR TITLE_ABS:"mantra meditation" OR TITLE_ABS:"heartfulness" OR TITLE_ABS:"transcendental meditation" OR TITLE_ABS:"breathwork") AND (TITLE_ABS:"EEG" OR TITLE_ABS:"fMRI" OR TITLE_ABS:"brain" OR TITLE_ABS:"neural" OR TITLE_ABS:"cognitive" OR TITLE_ABS:"attention" OR TITLE_ABS:"heart rate variability" OR TITLE_ABS:"autonomic")'
+    max: 3000
+  - name: breathing
+    query: '(TITLE_ABS:"slow breathing" OR TITLE_ABS:"paced breathing" OR TITLE_ABS:"breath-focused" OR TITLE_ABS:"breathing exercise*" OR TITLE_ABS:"breath control") AND (TITLE_ABS:"EEG" OR TITLE_ABS:"brain" OR TITLE_ABS:"heart rate variability" OR TITLE_ABS:"anxiety" OR TITLE_ABS:"attention")'
+    max: 1500
+  - name: mbi-trials
+    query: '(TITLE_ABS:"MBSR" OR TITLE_ABS:"mindfulness-based stress reduction" OR TITLE_ABS:"MBCT" OR TITLE_ABS:"mindfulness-based cognitive therapy" OR TITLE_ABS:"mindfulness-based intervention*") AND (TITLE_ABS:"randomized" OR TITLE_ABS:"randomised") AND (TITLE_ABS:"brain" OR TITLE_ABS:"EEG" OR TITLE_ABS:"fMRI" OR TITLE_ABS:"cortisol" OR TITLE_ABS:"heart rate variability" OR TITLE_ABS:"inflammat*" OR TITLE_ABS:"cognitive" OR TITLE_ABS:"attention")'
+    max: 2500
+  - name: interoception
+    query: '(TITLE_ABS:"meditat*" OR TITLE_ABS:"mindfulness" OR TITLE_ABS:"meditators" OR TITLE_ABS:"yoga") AND (TITLE_ABS:"interocepti*" OR TITLE_ABS:"heart rate variability" OR TITLE_ABS:"heartbeat" OR TITLE_ABS:"autonomic" OR TITLE_ABS:"vagal")'
+    max: 1500
+  - name: methods
+    query: '(TITLE_ABS:"meditat*" OR TITLE_ABS:"mindfulness" OR TITLE_ABS:"meditators") AND (TITLE_ABS:"active control" OR TITLE_ABS:"adverse effects" OR TITLE_ABS:"adverse events" OR TITLE_ABS:"meditation-related" OR TITLE_ABS:"expectancy" OR TITLE_ABS:"measurement invariance" OR TITLE_ABS:"psychometric" OR TITLE_ABS:"meta-analysis" OR TITLE_ABS:"systematic review")'
+    max: 2500
+
 arxiv:
   - name: arxiv-meditation
     query: 'abs:meditation AND (cat:q-bio.NC OR cat:eess.SP OR cat:cs.LG OR cat:cs.HC)'
     max: 500
+
+# OpenAlex title-and-abstract search (boolean syntax). Works without a key on a small shared
+# daily budget; set OPENALEX_API_KEY for a full run. Each page of 200 counts as one search.
+openalex:
+  - name: oa-meditation-brain
+    query: '(meditation OR mindfulness OR meditators) AND (brain OR EEG OR fMRI OR neural)'
+    max: 2000
+  - name: oa-meditation-cognition
+    query: '(meditation OR mindfulness) AND (attention OR "working memory" OR "executive function" OR "cognitive control")'
+    max: 1600
+  - name: oa-meditation-emotion
+    query: '(meditation OR mindfulness) AND ("emotion regulation" OR amygdala OR "emotional reactivity")'
+    max: 1000
+  - name: oa-indian-practices
+    query: 'yoga OR pranayama OR "yoga nidra" OR "sudarshan kriya" OR vipassana OR heartfulness OR "om chanting"'
+    max: 2000
+  - name: oa-contemplative
+    query: '"contemplative practice" OR "contemplative science" OR "contemplative neuroscience" OR neurophenomenology'
+    max: 600
+
+# Citation chasing from the curated papers in knowledge/papers.yaml, as ResearchRabbit does:
+# what each one cites and what cites it. A paper is kept when it links to at least
+# `min_links` curated papers, or to one and its title or abstract is about contemplative practice.
+snowball:
+  min_links: 2
+  citers_per_paper: 200

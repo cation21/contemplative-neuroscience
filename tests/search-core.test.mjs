@@ -35,17 +35,6 @@ test("europePmcQuery requires the first term plus any other", () => {
   assert.equal(core.europePmcQuery(["a1", "b2", "c3"]), 'TITLE_ABS:"a1" AND (TITLE_ABS:"b2" OR TITLE_ABS:"c3")');
 });
 
-test("pca2 and kmeans separate two obvious groups", () => {
-  const dim = 3, rows = [[1, 0, 0], [0.99, 0.1, 0], [0, 0, 1], [0, 0.1, 0.99]];
-  const m = new Float32Array(rows.flat().map((v, i) => v));
-  for (let r = 0; r < 4; r++) core.normalizeInPlace(m.subarray(r * dim, r * dim + dim));
-  const pts = core.pca2(m, dim);
-  assert.equal(pts.length, 4);
-  pts.flat().forEach((v) => assert.ok(v >= 0 && v <= 1));
-  const lab = core.kmeans(m, dim, 2);
-  assert.equal(lab[0], lab[1]); assert.equal(lab[2], lab[3]); assert.notEqual(lab[0], lab[2]);
-});
-
 test("toBibtex builds a usable entry", () => {
   const b = core.toBibtex({ title: "Long-term meditators", authors: "Lutz A, et al.", year: 2004, venue: "PNAS", doi: "10.1/x" });
   assert.match(b, /^@article\{lutz2004long,/);

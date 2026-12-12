@@ -1,4 +1,4 @@
-// Pure functions shared by the finder, the map and the tests. No DOM, no network.
+// Pure functions shared by the finder, the explorer and the tests. No DOM, no network.
 
 /** The exact string embedded for a paper. Mirrors clm/common.py::paper_text. */
 export function paperText(title, body) {
@@ -47,13 +47,6 @@ export function topK(scores, k, keep = () => true) {
 
 export function row(matrix, dim, i) {
   return matrix.subarray(i * dim, (i + 1) * dim);
-}
-
-/** Mean of rows, normalised. Used to place a query on the map near its neighbours. */
-export function weightedPosition(points, weights) {
-  let x = 0, y = 0, w = 0;
-  points.forEach((p, i) => { const wi = Math.max(weights[i], 0) ** 4; x += p[0] * wi; y += p[1] * wi; w += wi; });
-  return w ? [x / w, y / w] : [0.5, 0.5];
 }
 
 /** Rebuild plain text from an OpenAlex abstract_inverted_index. */
@@ -115,69 +108,6 @@ export function matchesQuery(item, q) {
   if (!q) return true;
   const hay = JSON.stringify(item).toLowerCase();
   return q.toLowerCase().split(/\s+/).filter(Boolean).every((w) => hay.includes(w));
-}
-
-/** First two principal components via power iteration. Rows must be normalised. */
-export function pca2(matrix, dim, iters = 60) {
-  const n = matrix.length / dim, mean = new Float32Array(dim);
-  for (let r = 0; r < n; r++) for (let j = 0; j < dim; j++) mean[j] += matrix[r * dim + j] / n;
-  const centered = new Float32Array(matrix.length);
-  for (let r = 0; r < n; r++) for (let j = 0; j < dim; j++) centered[r * dim + j] = matrix[r * dim + j] - mean[j];
-  const comps = [];
-  for (let c = 0; c < 2; c++) {
-    let v = new Float32Array(dim).map((_, j) => Math.sin(j * (c + 1) + 1));
-    for (let it = 0; it < iters; it++) {
-      const proj = scoreAll(v, centered, dim), next = new Float32Array(dim);
-      for (let r = 0; r < n; r++) for (let j = 0; j < dim; j++) next[j] += proj[r] * centered[r * dim + j];
-      for (const p of comps) { let d = 0; for (let j = 0; j < dim; j++) d += next[j] * p[j]; for (let j = 0; j < dim; j++) next[j] -= d * p[j]; }
-      v = normalizeInPlace(next);
-    }
-    comps.push(v);
-  }
-  const xs = scoreAll(comps[0], centered, dim), ys = scoreAll(comps[1], centered, dim);
-  return rescale(Array.from(xs, (x, i) => [x, ys[i]]));
-}
-
-function rescale(points) {
-  const xs = points.map((p) => p[0]), ys = points.map((p) => p[1]);
-  const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
-  return points.map(([x, y]) => [(x - x0) / (x1 - x0 || 1), (y - y0) / (y1 - y0 || 1)]);
-}
-
-/** Cosine k-means on normalised rows. Deterministic seeding (evenly spaced rows). */
-export function kmeans(matrix, dim, k, iters = 30) {
-  const n = matrix.length / dim;
-  k = Math.max(1, Math.min(k, n));
-  let centers = Array.from({ length: k }, (_, c) => Float32Array.from(row(matrix, dim, Math.floor((c * n) / k))));
-  let labels = new Int32Array(n);
-  for (let it = 0; it < iters; it++) {
-    for (let r = 0; r < n; r++) {
-      let best = 0, bs = -Infinity;
-      const v = row(matrix, dim, r);
-      centers.forEach((c, ci) => { let s = 0; for (let j = 0; j < dim; j++) s += v[j] * c[j]; if (s > bs) { bs = s; best = ci; } });
-      labels[r] = best;
-    }
-    centers = centers.map((c, ci) => {
-      const m = new Float32Array(dim); let cnt = 0;
-      for (let r = 0; r < n; r++) if (labels[r] === ci) { cnt++; const v = row(matrix, dim, r); for (let j = 0; j < dim; j++) m[j] += v[j]; }
-      return cnt ? normalizeInPlace(m) : c;
-    });
-  }
-  return labels;
-}
-
-/** Label clusters with distinctive title words. */
-export function labelClusters(titles, labels, k) {
-  const docs = titles.map((t) => new Set(((t || "").toLowerCase().match(/[a-z][a-z\-]{2,}/g) || [])
-    .filter((w) => !STOP.has(w) && !["meditation", "mindfulness", "meditators", "meditative", "brain", "neural", "practice", "training"].includes(w))));
-  const df = new Map();
-  docs.forEach((d) => d.forEach((w) => df.set(w, (df.get(w) || 0) + 1)));
-  return Array.from({ length: k }, (_, c) => {
-    const tf = new Map();
-    docs.forEach((d, i) => { if (labels[i] === c) d.forEach((w) => tf.set(w, (tf.get(w) || 0) + 1)); });
-    return [...tf.entries()].sort((a, b) => b[1] * Math.log(titles.length / df.get(b[0])) - a[1] * Math.log(titles.length / df.get(a[0])))
-      .slice(0, 3).map(([w]) => w).join(", ") || `group ${c + 1}`;
-  });
 }
 
 /** Minimal BibTeX for export. */

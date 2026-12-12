@@ -11,7 +11,6 @@ export class PaperIndex {
   constructor(papers, source) {
     this.papers = papers;
     this.source = source;
-    this.map = null;
     this.vectors = null;
     this.dim = 0;
     this.vectorSource = "";
@@ -49,7 +48,6 @@ async function fromPrecomputed(index, config) {
       fetchBin("data/embeddings.scale.f32.bin", Float32Array),
     ]);
     index.setVectors(dequantize(q, s, meta.dim), meta.dim, "precomputed");
-    try { index.map = await fetchJSON("data/map.json"); } catch { /* computed on demand */ }
     return true;
   } catch {
     return false;

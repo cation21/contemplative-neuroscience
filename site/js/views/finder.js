@@ -1,9 +1,8 @@
 // Find papers: embed the visitor's text on-device and rank the collection by cosine similarity.
 
 import { $, download, esc } from "../core/dom.js";
-import { paperText, row, scoreAll, toBibtex, topK, weightedPosition } from "../lib/search-core.js";
+import { paperText, row, scoreAll, toBibtex, topK } from "../lib/search-core.js";
 import { europePmc, liveSearch, openAlex } from "../services/live-search.js";
-import { mapLayout } from "../services/map-layout.js";
 
 const EXAMPLES = [
   "Gamma oscillations in long-term meditators during compassion practice",
@@ -98,13 +97,6 @@ async function run(opts = {}) {
       setStatus({ message: `Ready · ${index.papers.length} papers in the collection`, state: "ready" });
     }
 
-    // Publish where the query sits on the map: the score-weighted centre of its nearest papers.
-    const { points } = mapLayout(index);
-    const local = results.filter((r) => r.i != null).slice(0, 8);
-    ctx.store.set({
-      highlight: new Set(local.map((r) => r.i)),
-      queryPoint: local.length ? weightedPosition(local.map((r) => points[r.i]), local.map((r) => r.score)) : null,
-    });
     $("#find-meta").innerHTML = meta;
     render();
   } catch (e) {
