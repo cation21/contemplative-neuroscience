@@ -1,5 +1,5 @@
 # Software for contemplative neuroscience research.
-# category: analysis | real-time | hardware | machine-learning | meta-analysis | standards | text-embedding
+# category: analysis | real-time | hardware | machine-learning | meta-analysis | standards | text-embedding | experiment
 tools:
 
 # ---------- Analysis ----------
@@ -195,3 +195,14 @@ tools:
   description: Scientific paper embeddings trained on citation triplets; a heavier but stronger alternative encoder.
   url: https://github.com/allenai/SPECTER2
   paper: singh-2022-scirepeval
+
+# ---------- Experiments ----------
+- id: psychopy
+  name: PsychoPy
+  category: experiment
+  modality: [behavior, EEG]
+  language: Python
+  description: >
+    Open-source software for building and running behavioural experiments with precise
+    timing, with a graphical builder for people new to coding. Sends event markers to EEG.
+  url: https://psychopy.org/

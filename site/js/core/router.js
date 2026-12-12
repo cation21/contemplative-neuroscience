@@ -2,8 +2,7 @@
 //   - each route's view module is fetched with import() the first time it is needed,
 //   - hovering or focusing a link prefetches that module, so the click is usually instant,
 //   - a thin progress bar appears only if a load takes longer than 150 ms,
-//   - the old page is swapped for the new one inside a View Transition when the browser
-//     supports it and the visitor has not asked for reduced motion.
+//   - the old page is swapped for the new one instantly, with no transition animation.
 //
 // A view module exports: mount(ctx, el) once, show(ctx, params) on every visit, hide() when left.
 // New pages are added by registering a route; the router itself never changes (open/closed).
@@ -44,9 +43,7 @@ export function createRouter({ routes, fallback, ctx, onChange = () => {} }) {
   }
 
   function swap(id) {
-    const apply = () => { for (const sec of document.querySelectorAll(".view")) sec.hidden = sec.id !== `view-${id}`; };
-    if (document.startViewTransition && !reduceMotion() && current) return document.startViewTransition(apply).updateCallbackDone;
-    apply();
+    for (const sec of document.querySelectorAll(".view")) sec.hidden = sec.id !== `view-${id}`;
     return Promise.resolve();
   }
 

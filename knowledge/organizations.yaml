@@ -80,3 +80,31 @@ organizations:
   location: International (online)
   focus: Neurotech community, hackathons, EEG-ExPy; useful for BCI-flavoured meditation projects
   url: https://neurotechx.com
+
+- id: nimhans
+  name: National Institute of Mental Health and Neurosciences (NIMHANS)
+  kind: centre
+  location: Bengaluru, India
+  region: [india]
+  focus: >
+    National mental-health and neuroscience institute; its researchers have published EEG and
+    fMRI studies of Vipassana, OM chanting and yoga.
+  url: https://nimhans.ac.in/
+
+- id: svyasa
+  name: Swami Vivekananda Yoga Anusandhana Samsthana (S-VYASA)
+  kind: centre
+  location: Bengaluru, India
+  region: [india]
+  focus: Yoga university with research programmes on yoga, pranayama and meditation.
+  url: https://svyasa.edu.in/
+
+- id: nbrc
+  name: National Brain Research Centre (NBRC)
+  kind: centre
+  location: Manesar, India
+  region: [india]
+  focus: >
+    India's national neuroscience institute; a place to train in neuroimaging and cognitive
+    neuroscience methods.
+  url: https://www.nbrc.ac.in/

@@ -1,7 +1,10 @@
 # Core concepts. Short definitions in our own words, with links to papers in papers.yaml.
+# group: practice | tradition | cognition | emotion | self | methods | theory
+# origin: optional, where a tradition comes from (used by the India page)
 concepts:
 
 - id: focused-attention
+  group: practice
   name: Focused attention (FA)
   definition: >
     Holding attention on one object (often the breath), noticing when it drifts and bringing
@@ -9,6 +12,7 @@ concepts:
   papers: [lutz-2008-attention-regulation, hasenkamp-2012-mind-wandering, brefczynski-lewis-2007-attentional-expertise]
 
 - id: open-monitoring
+  group: practice
   name: Open monitoring (OM)
   definition: >
     Non-selective awareness of whatever arises, without fixing on an object. Vipassana and
@@ -16,6 +20,7 @@ concepts:
   papers: [lutz-2008-attention-regulation, slagter-2007-attentional-blink, cahn-2010-vipassana-gamma]
 
 - id: compassion
+  group: practice
   name: Compassion and loving-kindness
   definition: >
     Constructive practices that cultivate care for others' suffering or wishes for their
@@ -23,6 +28,7 @@ concepts:
   papers: [lutz-2008-compassion-emotion, klimecki-2014-empathy-compassion, weng-2013-compassion-altruism]
 
 - id: non-dual
+  group: practice
   name: Non-dual awareness
   definition: >
     Practices aiming at awareness without a felt split between observer and observed.
@@ -30,6 +36,7 @@ concepts:
   papers: [josipovic-2014-nondual, dahl-2015-self]
 
 - id: mind-wandering
+  group: cognition
   name: Mind wandering
   definition: >
     Thought that drifts away from the current task. Meditation studies use it both as the
@@ -37,6 +44,7 @@ concepts:
   papers: [christoff-2016-spontaneous-thought, brandmeyer-2018-mind-wandering, mrazek-2013-gre]
 
 - id: default-mode-network
+  group: self
   name: Default mode network (DMN)
   definition: >
     Medial prefrontal, posterior cingulate and parietal regions active during rest and
@@ -44,6 +52,7 @@ concepts:
   papers: [raichle-2001-default-mode, brewer-2011-dmn, garrison-2015-dmn-beyond-task]
 
 - id: neurophenomenology
+  group: methods
   name: Neurophenomenology
   definition: >
     Pairing careful first-person reports with neural data so experience constrains the
@@ -51,6 +60,7 @@ concepts:
   papers: [lutz-2015-phenomenological-matrix, chowdhury-2023-cessation-eeg, yang-2024-jhana-7t]
 
 - id: advanced-meditation
+  group: practice
   name: Advanced meditation (jhana, cessation)
   definition: >
     States and stages reported by highly experienced practitioners, such as the absorptions
@@ -59,6 +69,7 @@ concepts:
   papers: [chowdhury-2023-cessation-eeg, van-lutterveld-2024-cessation-network, yang-2024-jhana-7t, chowdhury-2025-jhana-multimodal]
 
 - id: predictive-processing
+  group: theory
   name: Predictive processing and active inference
   definition: >
     Frameworks in which the brain minimises prediction error. Meditation is modelled as
@@ -66,6 +77,7 @@ concepts:
   papers: [laukkonen-2021-many-to-none, sandved-smith-2021-mental-action]
 
 - id: aperiodic-activity
+  group: methods
   name: Aperiodic (1/f) EEG activity
   definition: >
     The broadband, non-oscillatory part of the power spectrum. Changes in it can masquerade
@@ -73,6 +85,7 @@ concepts:
   papers: [donoghue-2020-specparam, lin-2025-eeg-mindfulness-methods]
 
 - id: state-vs-trait
+  group: methods
   name: State versus trait effects
   definition: >
     State effects occur during practice; trait effects persist outside it, e.g. at rest or in
@@ -80,6 +93,7 @@ concepts:
   papers: [cahn-2006-states-traits, ferrarelli-2013-sleep-gamma]
 
 - id: active-control
+  group: methods
   name: Active control groups
   definition: >
     Comparison programmes matched for expectation and effort but without meditation (e.g. the
@@ -87,6 +101,7 @@ concepts:
   papers: [kral-2022-no-structural-change, van-dam-2018-mind-the-hype]
 
 - id: attention-residue
+  group: cognition
   name: Attention residue
   definition: >
     Sophie Leroy's term for the part of attention that stays on a previous task after
@@ -95,3 +110,160 @@ concepts:
     the same carryover as task-set inertia. Brief mindfulness practice may clear it, though
     evidence is still behavioural and there is little neuroimaging work yet.
   papers: [leroy-2009-attention-residue, leroy-2018-tasks-interrupted, kuo-2015-reset-task-set]
+
+# ---------- Practice ----------
+- id: mindfulness
+  group: practice
+  name: Mindfulness (three meanings)
+  definition: >
+    In research the word means three different things: a way of attending (present-moment
+    attention with curiosity and acceptance), a trait measured by questionnaires, and
+    structured courses such as MBSR. Check which one a paper means before comparing results.
+  papers: [bishop-2004-definition, kabat-zinn-1982-mbsr, baer-2006-ffmq]
+
+- id: automatic-self-transcending
+  group: practice
+  name: Automatic self-transcending
+  definition: >
+    A third category proposed beside focused attention and open monitoring, for practices
+    such as Transcendental Meditation that aim to move beyond the meditation object without
+    effort.
+  papers: [travis-2010-categories, matko-2019-what-is-meditation]
+
+# ---------- Cognition ----------
+- id: attention-networks
+  group: cognition
+  name: Attention networks (alerting, orienting, executive)
+  definition: >
+    Posner's model of three attention subsystems, measured with the Attention Network Test.
+    Different practices, and different amounts of practice, may train different subsystems.
+  papers: [jha-2007-attention-subsystems, tang-2007-ibmt]
+
+- id: sustained-attention
+  group: cognition
+  name: Sustained attention
+  definition: >
+    Keeping attention on a task over time, measured with vigilance and continuous-performance
+    tasks. One of the more consistent behavioural effects of intensive practice.
+  papers: [maclean-2010-shamatha, lutz-2009-attentional-stability, slagter-2007-attentional-blink]
+
+- id: working-memory
+  group: cognition
+  name: Working memory and executive function
+  definition: >
+    Holding and using information for a short time, and controlling behaviour toward goals.
+    Some studies report that mindfulness protects working memory under stress; effects are
+    smaller and less consistent than for attention.
+  papers: [jha-2010-working-memory, zeidan-2010-brief-training, mrazek-2013-gre]
+
+# ---------- Emotion ----------
+- id: emotion-regulation
+  group: emotion
+  name: Emotion regulation
+  definition: >
+    How people influence which emotions they have and how they experience and express them.
+    Mindfulness is thought to work less by changing situations or reinterpreting them and
+    more by changing one's relationship to experience: noticing, labelling and allowing.
+  papers: [gross-1998-emotion-regulation, chambers-2009-mindful-emotion-regulation, guendelman-2017-emotion-regulation-review]
+
+- id: amygdala-reactivity
+  group: emotion
+  name: Amygdala reactivity
+  definition: >
+    How strongly the amygdala responds to emotional stimuli, a common fMRI outcome in
+    mindfulness studies. Lower reactivity is read as less automatic emotional reaction;
+    effects are small and depend on the stimuli and control group.
+  papers: [creswell-2007-affect-labeling, desbordes-2012-amygdala, kral-2018-amygdala]
+
+# ---------- Self and networks ----------
+- id: salience-network
+  group: self
+  name: Salience network
+  definition: >
+    Insula and anterior cingulate regions that detect important events and switch between
+    the default mode and executive networks; implicated when a meditator notices the mind
+    has wandered.
+  papers: [menon-2010-salience-network, hasenkamp-2012-mind-wandering]
+
+# ---------- Methods ----------
+- id: micro-phenomenology
+  group: methods
+  name: Micro-phenomenology
+  definition: >
+    A structured interview method for getting precise descriptions of a specific moment of
+    experience, used to give first-person reports the same care as neural data.
+  papers: [petitmengin-2006-second-person, lutz-2015-phenomenological-matrix]
+
+- id: statistical-power
+  group: methods
+  name: Statistical power and preregistration
+  definition: >
+    Small samples miss real effects and exaggerate the ones they find. Planning the sample
+    size and registering hypotheses and analyses in advance are the two cheapest fixes.
+  papers: [button-2013-power-failure, nosek-2018-preregistration, poldrack-2017-scanning-horizon]
+
+- id: adverse-effects
+  group: methods
+  name: Adverse effects of meditation
+  definition: >
+    Difficult or harmful experiences linked to practice, from anxiety and insomnia to changes
+    in the sense of self. They are rarely reported unless studies ask about them directly.
+  papers: [lindahl-2017-challenges, britton-2019-middle-way]
+
+# ---------- Traditions of Indian origin ----------
+- id: vipassana
+  group: tradition
+  origin: India
+  name: Vipassana
+  definition: >
+    Insight meditation from the Theravada Buddhist tradition, taught widely in India through
+    S. N. Goenka's ten-day residential courses, which move from breath awareness to
+    systematic attention to bodily sensations. Usually classed as open monitoring.
+  papers: [cahn-2010-vipassana-gamma, braboszcz-2017-gamma-traditions, kakumanu-2018-vipassana-eeg, kakumanu-2019-vipassana-p3]
+
+- id: om-mantra
+  group: tradition
+  origin: India
+  name: OM and mantra meditation
+  definition: >
+    Repeating or chanting a sound such as OM as the object of attention. Classed as focused
+    attention in some schemes and, for practices like Transcendental Meditation, as automatic
+    self-transcending in others.
+  papers: [telles-2010-om, kalyani-2011-om-fmri, travis-2010-categories]
+
+- id: pranayama
+  group: tradition
+  origin: India
+  name: Pranayama and Sudarshan Kriya
+  definition: >
+    Yogic breath regulation: slowed, paced or rhythmic breathing, holds and alternate-nostril
+    breathing. Because breathing changes physiology directly, studies need breath-matched
+    controls to show more than a breathing effect.
+  papers: [brown-2005-sudarshan-kriya, zope-2013-sudarshan-kriya]
+
+- id: yoga
+  group: tradition
+  origin: India
+  name: Yoga
+  definition: >
+    Postures, breathing and meditation practised together. Brain studies of yoga usually
+    combine all three, so it is hard to tell which part drives an effect.
+  papers: [gothe-2019-yoga-brain, desai-2015-yoga-eeg-review, braboszcz-2017-gamma-traditions]
+
+- id: yoga-nidra
+  group: tradition
+  origin: India
+  name: Yoga Nidra
+  definition: >
+    "Yogic sleep": guided relaxation lying down with body awareness, aiming to stay aware
+    while deeply relaxed.
+  papers: [kjaer-2002-yoga-nidra]
+
+- id: heartfulness
+  group: tradition
+  origin: India
+  name: Heartfulness
+  definition: >
+    A heart-centred meditation from the Sahaj Marg tradition, now taught internationally;
+    studied so far mainly with well-being and physiological outcomes.
+  papers: [thimmapuram-2017-heartfulness]

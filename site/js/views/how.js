@@ -119,7 +119,8 @@ function mountCosine() {
 // ------------------------------------------------------------------ 3. InfoNCE training in 2D
 function mountTraining() {
   const st = { B: 5, scale: 20, lr: 0.004, seed: 1, A: [], P: [], step: 0, hist: [], playing: false, raf: 0 };
-  const hue = (i) => `hsl(${(270 + (i * 360) / st.B) % 360} 80% 66%)`;
+  const PAL = ["#0072B2", "#D55E00", "#009E73", "#CC79A7", "#B07D00", "#56B4E9", "#7A5195", "#4D4D4D"];
+  const hue = (i) => PAL[i % PAL.length];
 
   function reset() {
     const r = rng(st.seed);

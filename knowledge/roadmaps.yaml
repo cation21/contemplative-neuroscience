@@ -1,0 +1,302 @@
+# Roadmaps: ordered reading and skills paths.
+#
+#   kind      level (by experience) | topic (by subject)
+#   steps     each has a title, why (one or two sentences), do (a concrete task), and any of
+#             papers, concepts, resources, tools, datasets, databases, organizations: ids from
+#             the other files. scripts/build_kb.py checks every id.
+#
+# Keep steps small enough to finish in a week or two. Reading lists should mix classic and
+# recent work and include at least one critical or null result.
+roadmaps:
+
+# ================================================================ by experience
+- id: newcomer
+  kind: level
+  title: New to the field
+  audience: Undergraduates, clinicians, engineers and anyone without a neuroscience background
+  time: About six weeks, three to four hours a week
+  goal: Read a meditation neuroscience paper critically and know what the main findings and debates are.
+  steps:
+    - title: Learn what researchers mean by "meditation"
+      why: Practices train different things, and "mindfulness" has three meanings. Most confusion in the field starts here.
+      do: In your own words, write a paragraph each on focused attention, open monitoring and compassion practice.
+      concepts: [mindfulness, focused-attention, open-monitoring, compassion]
+      papers: [lutz-2008-attention-regulation, bishop-2004-definition, tang-2015-neuroscience-mindfulness]
+    - title: See the big picture, and the hype
+      why: Popular claims run far ahead of the evidence. Knowing where the evidence is weak protects you from building on it.
+      do: List three claims you have heard about meditation and the brain, and check each against these papers.
+      concepts: [state-vs-trait, active-control]
+      papers: [van-dam-2018-mind-the-hype, goyal-2014-jama, dahl-2015-self]
+    - title: Learn the brain networks everyone mentions
+      why: The default mode and salience networks appear in most fMRI meditation papers.
+      do: Sketch both networks and write one sentence on what each is thought to do during breath meditation.
+      concepts: [default-mode-network, salience-network, mind-wandering]
+      papers: [raichle-2001-default-mode, menon-2010-salience-network, hasenkamp-2012-mind-wandering]
+    - title: Understand how the field measures the brain
+      why: EEG gives timing, MRI gives location and structure. Each has typical pitfalls.
+      do: For one EEG and one fMRI paper, note the task, sample size, control group and main finding in a table.
+      concepts: [aperiodic-activity]
+      papers: [cahn-2006-states-traits, lomas-2015-eeg-review, fox-2016-functional-meta]
+      resources: [andys-brain-book]
+    - title: Read one strong null result end to end
+      why: Large, well-controlled studies that find little are the best training for reading the rest of the literature.
+      do: Read the methods section closely and write down what a sceptical reviewer would ask.
+      papers: [kral-2022-no-structural-change, maccoon-2012-active-control]
+    - title: Open real data
+      why: Looking at actual recordings makes the papers concrete, and it is easier than it seems.
+      do: Load one participant from the open meditation EEG dataset and plot a power spectrum.
+      datasets: [delorme-meditation-eeg]
+      tools: [mne-python]
+      resources: [neural-data-science, mne-tutorials]
+
+- id: first-project
+  kind: level
+  title: Starting your first research project
+  audience: Master's students, research assistants and new PhD students
+  time: About three months, alongside the project
+  goal: Turn an interest into a focused, well-controlled and preregistered study or analysis.
+  steps:
+    - title: Narrow the question
+      why: Most first projects are too broad. A clear population, practice, comparison and outcome makes everything else easier.
+      do: Write your question as population, practice, comparison and outcome, then cut it in half.
+      concepts: [state-vs-trait, mindfulness]
+      papers: [davidson-2015-methodological-issues, dahl-2015-self]
+    - title: Map the literature
+      why: You need to know the classic papers, the latest ones and who disagrees with whom.
+      do: Describe your idea in Find papers, save the 20 most relevant to your collection, then follow earlier and later work from the best three.
+      databases: [europe-pmc, openalex, researchrabbit]
+      resources: [prisma]
+    - title: Choose a design and a control
+      why: Without a matched control you cannot say the effect came from meditation rather than expectation, effort or attention from staff.
+      do: Name your control condition and list what it matches and what it does not.
+      concepts: [active-control]
+      papers: [maccoon-2012-active-control, kral-2022-no-structural-change, dimidjian-2015-clinical-science]
+      resources: [consort]
+    - title: Choose your measures
+      why: Self-report, behaviour, physiology and first-person reports each capture something different.
+      do: Pick one primary outcome and justify it in three sentences.
+      concepts: [micro-phenomenology]
+      papers: [baer-2006-ffmq, petitmengin-2006-second-person, keil-2014-eeg-guidelines]
+      tools: [neurokit2, psychopy]
+    - title: Plan the sample size and preregister
+      why: Small samples produce unreliable findings. Preregistration shows which analyses were planned.
+      do: Run a power analysis for your primary outcome and write a draft preregistration.
+      concepts: [statistical-power]
+      papers: [button-2013-power-failure, nosek-2018-preregistration]
+      resources: [lakens-statistical-inferences, osf-prereg]
+    - title: Practise the analysis on open data
+      why: Running the full pipeline on existing data catches problems before you collect your own.
+      do: Reproduce one figure from a published open dataset with your planned pipeline.
+      datasets: [delorme-meditation-eeg, l-fame]
+      tools: [mne-python, specparam, mne-bids]
+      papers: [donoghue-2020-specparam, pernet-2019-eeg-bids]
+      resources: [mne-tutorials, cohen-2014-book]
+    - title: Plan for safety
+      why: Meditation can cause difficult experiences. Ethics boards will ask, and participants deserve a plan.
+      do: Add an adverse-events question and a referral plan to your protocol.
+      concepts: [adverse-effects]
+      papers: [lindahl-2017-challenges, britton-2019-middle-way]
+
+- id: phd
+  kind: level
+  title: PhD and early-career research
+  audience: PhD students and postdocs designing a programme of research
+  time: Ongoing
+  goal: Work at the frontier on questions that matter, with methods that will hold up.
+  steps:
+    - title: Know the open debates
+      why: Reviewers will expect you to place your work in the current arguments about effect sizes and controls.
+      do: Write a one-page summary of what large, controlled studies have and have not found.
+      concepts: [active-control, state-vs-trait]
+      papers: [van-dam-2018-mind-the-hype, kral-2022-no-structural-change, fox-2014-morphometry-meta, galante-2023-ipd-meta]
+    - title: Learn the mechanistic and computational accounts
+      why: Testable models of how practice works are what move the field beyond "it changes the brain".
+      do: Pick one model and write down one prediction it makes that your data could test.
+      concepts: [predictive-processing]
+      papers: [holzel-2011-mechanisms, laukkonen-2021-many-to-none, sandved-smith-2021-mental-action]
+    - title: Use current methods
+      why: Several classic findings may be artefacts of older analyses, for example band power that is really aperiodic activity.
+      do: Re-analyse one published effect with a modern method and compare.
+      concepts: [aperiodic-activity]
+      papers: [lin-2025-eeg-mindfulness-methods, abellaneda-perez-2024-nibs, donoghue-2020-specparam]
+      tools: [specparam, nimare]
+    - title: Study experience directly
+      why: Advanced practitioners and careful first-person methods are where some of the most original work is now.
+      do: Design a short experience-sampling or micro-phenomenology protocol for your task.
+      concepts: [neurophenomenology, advanced-meditation, micro-phenomenology]
+      papers: [lutz-2015-phenomenological-matrix, chowdhury-2023-cessation-eeg, yang-2024-jhana-7t]
+    - title: Pool data and work in the open
+      why: Single small studies cannot settle the main questions. Consortia and open data can.
+      do: Convert one of your datasets to BIDS and consider a Registered Report for your next study.
+      datasets: [enigma-meditation, neurostore]
+      papers: [ganesan-2025-enigma-meditation, gorgolewski-2016-bids, poldrack-2017-scanning-horizon]
+      resources: [registered-reports, neurohackademy]
+    - title: Join the community
+      why: Feedback from people who know the practices and the methods improves your work and your next steps.
+      do: Apply to one summer school or present at one society meeting this year.
+      organizations: [iscr, mind-and-life]
+      resources: [mind-life-sri]
+
+# ================================================================ by topic
+- id: practices
+  kind: topic
+  title: Types of meditation
+  audience: Anyone who needs to tell practices apart before comparing studies
+  time: About three weeks
+  goal: Classify the practice in any study and know the foundational papers for each family.
+  steps:
+    - title: The two classic families
+      why: Focused attention versus open monitoring is the distinction most studies still use.
+      do: Classify five practices you know into the two families, and note any that do not fit.
+      concepts: [focused-attention, open-monitoring]
+      papers: [lutz-2008-attention-regulation, brefczynski-lewis-2007-attentional-expertise]
+    - title: Beyond two categories
+      why: Mantra, compassion and deconstructive practices do not fit the two-family scheme well.
+      do: Compare the three taxonomies and decide which you would use for your own question.
+      concepts: [automatic-self-transcending]
+      papers: [travis-2010-categories, dahl-2015-self, matko-2019-what-is-meditation]
+    - title: Compassion and loving-kindness
+      why: Constructive practices train care for others and have their own brain and behavioural signatures.
+      do: Note how compassion differs from empathy in Klimecki et al.
+      concepts: [compassion]
+      papers: [lutz-2008-compassion-emotion, klimecki-2014-empathy-compassion, weng-2013-compassion-altruism]
+    - title: Programmes are not practices
+      why: MBSR and similar courses mix several practices, psychoeducation and group support.
+      do: List the components of an eight-week MBSR course and which practice family each belongs to.
+      concepts: [mindfulness]
+      papers: [kabat-zinn-1982-mbsr, bishop-2004-definition]
+    - title: Non-dual and advanced practice
+      why: Some of the most distinctive states are only reached by very experienced practitioners.
+      do: Note how these case studies link first-person reports to neural data.
+      concepts: [non-dual, advanced-meditation]
+      papers: [josipovic-2014-nondual, yang-2024-jhana-7t, chowdhury-2023-cessation-eeg]
+    - title: Does practice type matter in the brain?
+      why: Meta-analyses and multi-tradition studies test whether families differ in practice.
+      do: Write down which differences replicate across these papers.
+      papers: [fox-2016-functional-meta, nbr-2026-functional-meta, braboszcz-2017-gamma-traditions]
+    - title: Traditions from India
+      why: Vipassana, mantra, pranayama and yoga are widely practised but studied less than mindfulness courses.
+      do: Read one study from India and compare its design with an MBSR study.
+      concepts: [vipassana, om-mantra, pranayama]
+      papers: [kakumanu-2018-vipassana-eeg, kalyani-2011-om-fmri, brown-2005-sudarshan-kriya]
+
+- id: cognition
+  kind: topic
+  title: Cognitive effects
+  audience: Students interested in attention, memory and executive function
+  time: About three weeks
+  goal: Know which cognitive effects are well supported, which are not, and how they are measured.
+  steps:
+    - title: Attention has parts
+      why: Alerting, orienting and executive control can change independently.
+      do: Find out what the Attention Network Test measures and how it is scored.
+      concepts: [attention-networks]
+      papers: [jha-2007-attention-subsystems, tang-2007-ibmt]
+    - title: Sustained attention and stability
+      why: Intensive practice gives some of the most consistent behavioural effects.
+      do: Compare the designs of the two retreat studies and their control groups.
+      concepts: [sustained-attention]
+      papers: [maclean-2010-shamatha, lutz-2009-attentional-stability, slagter-2007-attentional-blink, brefczynski-lewis-2007-attentional-expertise]
+    - title: Mind wandering
+      why: Noticing and returning from mind wandering is both what is trained and what is measured.
+      do: Explore the experience-sampling dataset and see how probes are placed.
+      concepts: [mind-wandering, default-mode-network]
+      papers: [hasenkamp-2012-mind-wandering, brandmeyer-2018-mind-wandering, mrazek-2013-gre]
+      datasets: [delorme-meditation-eeg]
+    - title: Working memory and executive function
+      why: Claims here are popular but the evidence is mixed.
+      do: Note sample sizes and control conditions in these three studies.
+      concepts: [working-memory]
+      papers: [jha-2010-working-memory, zeidan-2010-brief-training, moore-2009-cognitive-flexibility]
+    - title: Switching tasks and attention residue
+      why: A newer line of work asks whether brief practice helps attention recover after switching.
+      do: Design a two-condition experiment that could test this.
+      concepts: [attention-residue]
+      papers: [leroy-2009-attention-residue, kuo-2015-reset-task-set, jankowski-2020-attention-switching]
+    - title: Weigh the evidence
+      why: Reviews and meta-analyses show where effects are reliable and how big they are.
+      do: Note the effect sizes for attention and for memory and compare them.
+      papers: [chiesa-2011-cognition-review, verhaeghen-2020-mindfulness-attention-meta, sumantry-2021-meditation-attention-meta, sedlmeier-2012-psychological-meta]
+
+- id: emotion
+  kind: topic
+  title: Emotion regulation
+  audience: Students interested in emotion, stress and mental health
+  time: About three weeks
+  goal: Understand how meditation is thought to change emotional responses and how strong the evidence is.
+  steps:
+    - title: The framework
+      why: The process model gives you words for where in an emotional episode an effect acts.
+      do: Place mindful acceptance and reappraisal at different points of the process model.
+      concepts: [emotion-regulation]
+      papers: [gross-1998-emotion-regulation]
+    - title: How mindfulness might regulate emotion
+      why: Several mechanisms have been proposed and they make different predictions.
+      do: For each mechanism, write one prediction a study could test.
+      papers: [chambers-2009-mindful-emotion-regulation, guendelman-2017-emotion-regulation-review, holzel-2011-mechanisms]
+    - title: Amygdala and prefrontal evidence
+      why: Amygdala reactivity is the most common brain outcome, and results depend on controls.
+      do: Compare the control groups in these four studies and what each lets you conclude.
+      concepts: [amygdala-reactivity]
+      papers: [creswell-2007-affect-labeling, taylor-2011-emotional-pictures, desbordes-2012-amygdala, kral-2018-amygdala]
+    - title: Compassion versus empathic distress
+      why: Feeling with someone and feeling for them have different effects on the person and the brain.
+      do: Summarise the difference in two sentences.
+      concepts: [compassion]
+      papers: [klimecki-2014-empathy-compassion, lutz-2008-compassion-emotion]
+    - title: Stress physiology
+      why: Hormones, immune markers and gene expression link emotion regulation to health.
+      do: Note which outcomes were measured objectively and which by self-report.
+      papers: [engert-2017-cortisol, davidson-2003-immune, bhasin-2013-relaxation-response]
+    - title: Clinical translation
+      why: Effects in patients are the reason many studies are funded, and the trials are larger.
+      do: Note which conditions show effects against active controls.
+      papers: [goldin-2010-mbsr-social-anxiety, goldberg-2018-psychiatric, wielgosz-2019-psychopathology]
+
+- id: methods
+  kind: topic
+  title: Research methodology
+  audience: Anyone designing, analysing or reviewing a contemplative neuroscience study
+  time: About four weeks, then as a reference
+  goal: Design studies that can attribute effects to practice and report them reproducibly.
+  steps:
+    - title: Definitions and constructs
+      why: Many disagreements come from measuring different things under one name.
+      do: Write a precise definition of the practice and outcome in your study.
+      concepts: [mindfulness]
+      papers: [bishop-2004-definition, davidson-2015-methodological-issues, van-dam-2018-mind-the-hype]
+    - title: Designs and controls
+      why: Cross-sectional comparisons, wait-list controls and active controls answer different questions.
+      do: For a study you admire, name the strongest alternative explanation its design leaves open.
+      concepts: [active-control, state-vs-trait]
+      papers: [maccoon-2012-active-control, kral-2022-no-structural-change, dimidjian-2015-clinical-science]
+      resources: [consort]
+    - title: Measuring experience
+      why: Questionnaires, experience sampling and interviews give very different first-person data.
+      do: Try a micro-phenomenology interview on a classmate about one minute of breath meditation.
+      concepts: [micro-phenomenology, neurophenomenology]
+      papers: [baer-2006-ffmq, petitmengin-2006-second-person, lutz-2015-phenomenological-matrix]
+    - title: EEG
+      why: EEG is cheap and common in meditation research, and easy to analyse badly.
+      do: Follow the EEG guidelines checklist for one published paper and note what is missing.
+      concepts: [aperiodic-activity]
+      papers: [keil-2014-eeg-guidelines, donoghue-2020-specparam, lin-2025-eeg-mindfulness-methods]
+      tools: [mne-python, eeglab, specparam]
+      resources: [cohen-2014-book, mne-tutorials]
+    - title: MRI
+      why: Imaging is expensive, so design and analysis choices matter even more.
+      do: Run the first preprocessing tutorial on an open dataset.
+      papers: [poldrack-2017-scanning-horizon, biswal-1995-resting-state]
+      tools: [fmriprep, nilearn]
+      resources: [principles-of-fmri, andys-brain-book, dartbrains]
+    - title: Statistics and open science
+      why: Power, preregistration and shared data are what make results trustworthy.
+      do: Justify the sample size of your next study in writing.
+      concepts: [statistical-power]
+      papers: [button-2013-power-failure, nosek-2018-preregistration, gorgolewski-2016-bids]
+      resources: [lakens-statistical-inferences, lakens-book, osf-prereg, registered-reports, prisma]
+    - title: Safety and ethics
+      why: Participants can have difficult experiences, and studies should be able to detect them.
+      do: Draft an adverse-events monitoring plan.
+      concepts: [adverse-effects]
+      papers: [lindahl-2017-challenges, britton-2019-middle-way]

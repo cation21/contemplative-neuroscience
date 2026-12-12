@@ -4,12 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contemplative Neuroscience</title>
-  <meta name="description" content="An open map of the neuroscience of meditation: curated papers, datasets and tools, and a paper finder whose language model runs on your device.">
-  <meta name="theme-color" content="#08060d">
+  <meta name="description" content="An open starting point for research on meditation and the brain: roadmaps for every level, foundational papers, methods and courses, and a paper finder that runs on your device.">
+  <meta name="theme-color" content="#ffffff">
   <meta property="og:title" content="Contemplative Neuroscience">
-  <meta property="og:description" content="Papers, open datasets, tools and an on-device paper finder for the neuroscience of meditation.">
+  <meta property="og:description" content="Roadmaps, foundational papers, methods, courses and an on-device paper finder for research on meditation and the brain.">
   <link rel="icon" type="image/svg+xml" href="img/mark.svg">
-  <link rel="preload" href="fonts/gilda-display-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
   <link rel="modulepreload" href="js/main.js">
 </head>
@@ -25,15 +24,13 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
       <nav id="nav" class="nav" aria-label="Main">
+        <a href="#roadmaps" data-route="roadmaps">Roadmaps</a>
+        <a href="#methods" data-route="methods">Methods &amp; courses</a>
+        <a href="#india" data-route="india">India</a>
         <a href="#explore" data-route="explore">Explore</a>
         <a href="#find" data-route="find">Find papers</a>
         <a href="#map" data-route="map">Map</a>
-        <a href="#how" data-route="how">How it works</a>
-        <a href="#about" data-route="about">About</a>
-        <button id="theme-toggle" class="icon-btn" type="button">
-          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
-        </button>
+        <a href="#collection" data-route="collection" class="nav-collection">Collection <span id="coll-count" class="badge">0</span></a>
       </nav>
     </div>
   </header>
@@ -42,99 +39,133 @@
 
     <!-- ============================================================ HOME -->
     <section id="view-home" class="view" aria-labelledby="home-title">
-      <div class="hero">
-        <canvas id="silk" class="silk" aria-hidden="true"></canvas>
-        <div class="hero-fade" aria-hidden="true"></div>
-        <canvas id="meditator" class="hero-canvas" aria-hidden="true"></canvas>
-        <div class="wrap hero-grid">
-          <div class="hero-copy">
-            <p class="eyebrow">An open evidence map · the model runs in your browser</p>
-            <h1 id="home-title">
-              <span class="h-line">The neuroscience of</span>
-              <span class="h-word" aria-hidden="true"><span id="hero-word">contemplative practice</span></span>
-              <span class="sr-only">contemplative practice: attention, awareness, compassion and the self</span>
-            </h1>
-            <p class="hero-lead">What does training the mind change in the brain, and what does it not? Curated studies, open data, and a paper finder whose language model never sends your words anywhere.</p>
-            <form id="hero-ask" class="hero-ask cta" role="search">
-              <label for="hero-q" class="sr-only">Describe a study or an idea</label>
-              <input id="hero-q" type="text" autocomplete="off" placeholder="Describe a study idea: gamma in long-term meditators…">
-              <button class="btn primary" type="submit">Find papers</button>
-            </form>
-            <p class="hero-alt"><a href="#explore">Or explore the field</a> <span aria-hidden="true">→</span></p>
-            <dl id="home-stats" class="stats"></dl>
-          </div>
-          <div class="hero-figure">
-            <p class="breath-label" id="breath-label" aria-hidden="true">Inhale</p>
-          </div>
-        </div>
-        <a class="scroll-cue" href="#the-field"><span>Scroll</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a>
-      </div>
-
-      <div id="the-field" class="wrap section">
-        <div class="split">
-          <div>
-            <p class="kicker">The field</p>
-            <h2>What is contemplative neuroscience?</h2>
-          </div>
-          <div class="prose">
-            <p>Contemplative neuroscience studies meditation and related practices with the tools of brain science: EEG and MEG for timing, MRI for location and structure, physiology for the body, and careful first-person reports for experience itself.</p>
-            <p>It asks three kinds of question. What happens <em>during</em> practice (states)? What lasts <em>outside</em> it after months or years (traits)? And which effects belong to meditation itself rather than to expectation, effort or simply sitting still?</p>
-          </div>
+      <div class="intro">
+        <div class="wrap intro-grid">
+          <h1 id="home-title">Start research in contemplative neuroscience</h1>
+          <p class="lead">Contemplative neuroscience studies how meditation, breathwork and related practices change the brain, attention, emotion and the sense of self. It combines first-person training with EEG, fMRI and behavioural methods, and asks which effects come from the practice itself and which from expectation, expertise or the people who choose to practise.</p>
+          <form id="hero-ask" class="search-bar" role="search">
+            <label for="hero-q" class="sr-only">Describe a study or an idea</label>
+            <input id="hero-q" type="text" autocomplete="off" placeholder="Describe a research idea">
+            <button class="btn primary" type="submit">Find papers</button>
+          </form>
         </div>
       </div>
 
       <div class="wrap section">
-        <p class="kicker">Practice families</p>
-        <h2>Different practices, different mechanisms</h2>
-        <p class="lead">"Meditation" covers practices that train different things. Studies that pool them can hide real effects.</p>
-        <div id="home-practices" class="pgrid"></div>
+        <header class="section-head">
+          <h2>Where are you starting from?</h2>
+        </header>
+        <div id="home-levels" class="tracks"></div>
       </div>
 
       <div class="wrap section">
-        <p class="kicker">Methods</p>
-        <h2>How the field measures it</h2>
-        <div id="home-methods" class="mgrid"></div>
+        <header class="section-head">
+          <h2>Topics</h2>
+        </header>
+        <div id="home-topics" class="topic-grid"></div>
       </div>
 
       <div class="wrap section">
-        <p class="kicker">Read carefully</p>
-        <h2>Four things that change how you read a result</h2>
-        <div id="home-cautions" class="pgrid"></div>
+        <header class="section-head">
+          <h2>Read results carefully</h2>
+        </header>
+        <div id="home-cautions" class="cgrid"></div>
       </div>
 
       <div class="wrap section split">
         <div>
-          <p class="kicker">Start here</p>
-          <h2>Recent reviews and meta-analyses</h2>
-          <p class="lead">Summaries are written for this site; open a paper for details and similar work.</p>
+          <h2>Recent reviews</h2>
         </div>
         <ol id="home-reading" class="reading"></ol>
       </div>
 
-      <div class="wrap section">
-        <form id="home-ask" class="ask">
-          <div>
-            <p class="kicker">Try it</p>
-            <h2>Describe an idea, get the closest papers</h2>
-            <p class="lead">Ranked by meaning, not keywords. The model runs in your browser.</p>
-          </div>
-          <label for="home-ask-text" class="sr-only">Your idea or abstract</label>
-          <textarea id="home-ask-text" rows="3" placeholder="e.g. Does compassion training change how the brain responds to others' pain?"></textarea>
-          <button class="btn primary" type="submit">Find papers</button>
-        </form>
+    </section>
+
+    <!-- ============================================================ ROADMAPS -->
+    <section id="view-roadmaps" class="view wrap" aria-labelledby="roadmaps-title" hidden>
+      <header class="page-head">
+        <p class="kicker">Roadmaps</p>
+        <h1 id="roadmaps-title">Reading and skills roadmaps</h1>
+        <p class="lead">Choose a path by experience or by topic. Mark steps as done; your progress is kept in this browser only.</p>
+      </header>
+      <div class="rm-layout">
+        <nav id="rm-tracks" class="rm-tracks" aria-label="Roadmaps"></nav>
+        <div id="rm-body" class="rm-body"></div>
+      </div>
+    </section>
+
+    <!-- ============================================================ METHODS -->
+    <section id="view-methods" class="view wrap" aria-labelledby="methods-title" hidden>
+      <header class="page-head">
+        <p class="kicker">Research methodology</p>
+        <h1 id="methods-title">Methods &amp; courses</h1>
+        <p class="lead">The methodological ideas that decide whether a meditation study can answer its question, and where to learn the skills. For a step-by-step path, follow the <a href="#roadmaps?track=methods">methodology roadmap</a>.</p>
+      </header>
+      <h2 class="h-sub">Core methodological ideas</h2>
+      <div id="methods-concepts" class="cgrid"></div>
+
+      <h2 class="h-sub">Courses, books, tutorials and guidelines</h2>
+      <div class="toolbar">
+        <div class="seg" id="res-level" role="group" aria-label="Level"></div>
+        <label class="inline">Type <select id="res-kind"></select></label>
+        <label class="inline">Cost <select id="res-cost"></select></label>
+      </div>
+      <p id="res-count" class="small muted" aria-live="polite"></p>
+      <div id="res-list" class="cards two-col"></div>
+
+      <div class="contribute compact">
+        <div>
+          <h2>Teach the next cohort</h2>
+          <p>Methodology notes, lecture slides and courses from working researchers are the most useful thing this guide can collect. Add a course or guide to <code>knowledge/resources.yaml</code>, or propose a roadmap step.</p>
+        </div>
+        <div class="contribute-actions">
+          <a class="btn primary" href="https://github.com/cation21/contemplative-neuroscience/blob/main/CONTRIBUTING.md#add-a-course-book-or-guide" target="_blank" rel="noopener">Add a resource</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ INDIA -->
+    <section id="view-india" class="view wrap" aria-labelledby="india-title" hidden>
+      <header class="page-head">
+        <p class="kicker">India</p>
+        <h1 id="india-title">Indian traditions and research</h1>
+        <p class="lead">Many practices studied by neuroscience come from India, and a growing body of research is done there, some of it published in Indian journals, theses and languages that international searches miss. This page brings it together.</p>
+      </header>
+
+      <h2 class="h-sub">Traditions of Indian origin</h2>
+      <div id="india-traditions" class="cards two-col"></div>
+
+      <h2 class="h-sub">Research from Indian institutions</h2>
+      <div id="india-papers" class="cite-list"></div>
+
+      <h2 class="h-sub">Institutions</h2>
+      <div id="india-orgs" class="cards three-col"></div>
+
+      <h2 class="h-sub">Indian sources and learning platforms</h2>
+      <div id="india-sources" class="cards three-col"></div>
+
+      <div class="contribute compact">
+        <div>
+          <h2>Papers in Indian languages</h2>
+          <p>We list papers and theses in Hindi, Telugu, Tamil, Kannada, Bengali, Marathi and other languages, with an English title, and welcome summaries translated from English. Add <code>language: te</code> (or another ISO code) and <code>title_en</code> to a paper entry.</p>
+          <p id="india-langs" class="small muted"></p>
+        </div>
+        <div class="contribute-actions">
+          <a class="btn primary" href="https://github.com/cation21/contemplative-neuroscience/blob/main/CONTRIBUTING.md#papers-in-indian-languages" target="_blank" rel="noopener">Add a paper</a>
+        </div>
       </div>
     </section>
 
     <!-- ============================================================ EXPLORE -->
-    <section id="view-explore" class="view wrap page-ambient" aria-labelledby="explore-title" hidden>
+    <section id="view-explore" class="view wrap" aria-labelledby="explore-title" hidden>
       <header class="page-head">
         <p class="kicker">Knowledge base</p>
-        <h1 id="explore-title">Explore the field</h1>
-        <p class="lead">Curated papers, open datasets, tools and infrastructure. Search everything, then narrow with filters.</p>
+        <h1 id="explore-title">Explore the collection</h1>
+        <p class="lead">Curated papers, concepts, courses, open datasets, tools and institutions. Search everything, then narrow with filters.</p>
       </header>
       <div class="toolbar">
         <label for="kb-search" class="sr-only">Search the knowledge base</label>
-        <input id="kb-search" type="search" placeholder="Search everything (gamma, jhana, OpenNeuro…)" autocomplete="off">
+        <input id="kb-search" type="search" placeholder="Search everything (gamma, amygdala, Vipassana, OpenNeuro…)" autocomplete="off">
         <div class="seg" id="kb-sections" role="group" aria-label="Section"></div>
       </div>
       <div class="explore-grid">
@@ -147,15 +178,15 @@
     </section>
 
     <!-- ============================================================ FIND -->
-    <section id="view-find" class="view wrap page-ambient" aria-labelledby="find-title" hidden>
+    <section id="view-find" class="view wrap" aria-labelledby="find-title" hidden>
       <header class="page-head">
         <p class="kicker">Paper finder</p>
-        <h1 id="find-title">Find related papers</h1>
-        <p class="lead">Paste an abstract or describe an idea. A contrastive language model ranks papers by meaning, on your device. <a href="#how">How it works →</a></p>
+        <h1 id="find-title">Find and rank related papers</h1>
+        <p class="lead">Paste an abstract or describe an idea. A language model trained on this field ranks papers by meaning, on your device. <a href="#how">How the ranking works</a></p>
       </header>
       <form id="finder-form" class="panel finder">
         <label for="query" class="sr-only">Abstract or idea</label>
-        <textarea id="query" rows="6" placeholder="e.g. Aperiodic EEG changes during focused-attention meditation compared with mind wandering in experienced practitioners"></textarea>
+        <textarea id="query" rows="5" placeholder="e.g. Aperiodic EEG changes during focused-attention meditation compared with mind wandering in experienced practitioners"></textarea>
         <div class="examples" id="examples" aria-label="Example queries"></div>
         <div class="finder-controls">
           <button id="run" class="btn primary" type="submit" disabled>Loading model…</button>
@@ -178,6 +209,7 @@
       <div id="find-meta" class="small muted" aria-live="polite"></div>
       <div id="find-results" class="results"></div>
       <div id="find-actions" class="row-actions spaced" hidden>
+        <button id="save-all" class="btn" type="button">Save all to collection</button>
         <button id="export-bib" class="btn ghost" type="button">Export BibTeX</button>
         <button id="export-csv" class="btn ghost" type="button">Export CSV</button>
         <a id="show-on-map" class="btn ghost" href="#map">Show on map</a>
@@ -185,11 +217,11 @@
     </section>
 
     <!-- ============================================================ MAP -->
-    <section id="view-map" class="view wrap page-ambient" aria-labelledby="map-title" hidden>
+    <section id="view-map" class="view wrap" aria-labelledby="map-title" hidden>
       <header class="page-head">
         <p class="kicker">Map</p>
         <h1 id="map-title">The collection, by meaning</h1>
-        <p class="lead">Each dot is a paper placed by embedding similarity; nearby papers are about similar things. Click a dot for details. After a search, your results light up and a star marks roughly where your text would sit.</p>
+        <p class="lead">Each dot is a paper placed by embedding similarity; nearby papers are about similar things. Click a dot for details. After a search, your results are highlighted and a star marks roughly where your text would sit.</p>
       </header>
       <div class="panel map-wrap">
         <canvas id="map" role="img" aria-label="Scatter map of the paper collection, coloured by topic cluster"></canvas>
@@ -199,12 +231,28 @@
       <p id="map-note" class="small muted" aria-live="polite"></p>
     </section>
 
+    <!-- ============================================================ COLLECTION -->
+    <section id="view-collection" class="view wrap" aria-labelledby="collection-title" hidden>
+      <header class="page-head">
+        <p class="kicker">Your collection</p>
+        <h1 id="collection-title">Saved papers</h1>
+        <p class="lead">Save papers from anywhere on the site, follow their earlier and later work, and find papers similar to the whole set. The collection is stored in this browser only.</p>
+      </header>
+      <div id="coll-actions" class="row-actions">
+        <button id="coll-similar" class="btn primary" type="button">Find papers similar to this collection</button>
+        <button id="coll-bib" class="btn ghost" type="button">Export BibTeX</button>
+        <button id="coll-csv" class="btn ghost" type="button">Export CSV</button>
+        <button id="coll-clear" class="btn ghost" type="button">Clear</button>
+      </div>
+      <div id="coll-list" class="cite-list spaced"></div>
+    </section>
+
     <!-- ============================================================ HOW IT WORKS -->
-    <section id="view-how" class="view wrap page-ambient" aria-labelledby="how-title" hidden>
+    <section id="view-how" class="view wrap" aria-labelledby="how-title" hidden>
       <header class="page-head">
         <p class="kicker">Under the hood</p>
-        <h1 id="how-title">How the paper finder works</h1>
-        <p class="lead">A contrastive language model (CLM) turns any text into 384 numbers, chosen so that texts about the same thing point in the same direction. Ranking papers is then just measuring angles. Each step below is live.</p>
+        <h1 id="how-title">How the paper ranking works</h1>
+        <p class="lead">A contrastive language model (CLM) turns any text into 384 numbers, chosen so that texts about the same thing point in the same direction. Ranking papers is then just measuring angles. Each step below runs live.</p>
         <ol class="steps-nav">
           <li><a href="#how-1">Text to vector</a></li><li><a href="#how-2">Similarity</a></li><li><a href="#how-3">Training</a></li><li><a href="#how-4">This project</a></li>
         </ol>
@@ -319,30 +367,32 @@
     </section>
 
     <!-- ============================================================ ABOUT -->
-    <section id="view-about" class="view wrap page-ambient" aria-labelledby="about-title" hidden>
+    <section id="view-about" class="view wrap" aria-labelledby="about-title" hidden>
       <header class="page-head">
         <p class="kicker">About</p>
-        <h1 id="about-title">An open, community-edited map</h1>
+        <h1 id="about-title">An open, community-edited guide</h1>
       </header>
       <div class="prose">
-        <p>This is an open map of contemplative neuroscience: how meditation and related practices relate to brain, body and experience. Everything shown comes from plain YAML files in the repository, so corrections and additions are a pull request away.</p>
+        <p>This guide is for people starting research on meditation and the brain: students meeting the field for the first time, research assistants planning a first study, and PhD researchers looking for the frontier. It collects roadmaps, foundational and recent papers, methodology, courses, open data and tools, and gives extra attention to traditions and research from India.</p>
+        <p>Everything shown comes from plain YAML files in the repository, so corrections and additions are a pull request away. Every paper identifier is checked against Crossref.</p>
         <h2>Privacy</h2>
-        <p>The paper finder downloads a small encoder once and runs it in your browser. What you type is never sent anywhere. The optional live search sends only a few extracted keywords to Europe PMC (or OpenAlex, with your own key) and ranks the results on your device.</p>
+        <p>The paper finder downloads a small encoder once and runs it in your browser. What you type is never sent anywhere. The optional live search sends only a few extracted keywords to Europe PMC (or OpenAlex, with your own key). Opening a paper's earlier or later work asks Europe PMC for that paper's references or citations. Your collection and roadmap progress stay in this browser.</p>
         <h2>Limits</h2>
         <ul>
           <li>The collection is focused, not complete. Use live search, Europe PMC or Semantic Scholar for coverage.</li>
           <li>Similarity is about wording and topic, not quality. A close match can still be a weak study.</li>
           <li>Paper summaries here are short notes written for this site, not the abstracts.</li>
-          <li>Entries marked "unverified" have an identifier not yet confirmed against Crossref.</li>
+          <li>Earlier and later work come from Europe PMC and cover mainly papers indexed there.</li>
         </ul>
         <p id="about-stats" class="small muted"></p>
-        <p><a href="https://github.com/cation21/contemplative-neuroscience">Source, data and training pipeline on GitHub →</a></p>
+        <p><a href="https://github.com/cation21/contemplative-neuroscience">Source, data and training pipeline on GitHub</a></p>
       </div>
     </section>
   </main>
 
   <dialog id="detail" aria-labelledby="detail-title">
     <article id="detail-body"></article>
+    <section id="detail-related" class="related" aria-live="polite"></section>
     <form method="dialog"><button class="btn ghost">Close</button></form>
   </dialog>
 
@@ -350,8 +400,10 @@
     <div class="wrap foot-inner small muted">
       <span>Code MIT · curated content CC BY 4.0</span>
       <span class="foot-links">
+        <a href="#how">How the ranking works</a>
+        <a href="#about">About</a>
+        <a href="https://github.com/cation21/contemplative-neuroscience/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">Contribute</a>
         <a href="https://github.com/cation21/contemplative-neuroscience">Source on GitHub</a>
-        <span aria-hidden="true">·</span>
         <span>An effort powered by <a href="https://avyakt-ehsaas.in/" target="_blank" rel="noopener">Avyakt Ehsaas</a></span>
       </span>
     </div>

@@ -112,3 +112,25 @@ databases:
   coverage: "30,000+ studies with activation coordinates"
   url: https://compose.neurosynth.org
   notes: Basis for custom meta-analyses of meditation fMRI.
+
+- id: researchrabbit
+  name: ResearchRabbit
+  kind: literature
+  auth: account
+  url: https://www.researchrabbit.ai/
+  notes: >
+    Free literature-mapping tool: build collections and follow earlier, later and similar
+    work through the citation graph. This site's collection and earlier/later work follow
+    the same idea for contemplative neuroscience.
+
+- id: shodhganga
+  name: Shodhganga
+  kind: literature
+  auth: none
+  region: [india]
+  coverage: "PhD theses from Indian universities"
+  url: https://shodhganga.inflibnet.ac.in/
+  notes: >
+    INFLIBNET's open repository of Indian PhD theses, including theses written in Hindi and
+    other Indian languages. Much Indian research on yoga, pranayama and meditation appears
+    here and never reaches international journals.

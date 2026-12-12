@@ -5,8 +5,9 @@ import { matchesQuery } from "../lib/search-core.js";
 import { CARDS } from "./cards.js";
 
 const SECTIONS = {
-  papers: { label: "Papers", facets: { type: "Type", practices: "Practice", modalities: "Modality", decade: "Decade" } },
-  concepts: { label: "Concepts", facets: {} },
+  papers: { label: "Papers", facets: { type: "Type", practices: "Practice", modalities: "Modality", traditions: "Tradition", region: "Region", language: "Language", decade: "Decade" } },
+  concepts: { label: "Concepts", facets: { group: "Group" } },
+  resources: { label: "Courses & guides", facets: { kind: "Type", level: "Level", cost: "Cost" } },
   datasets: { label: "Datasets", facets: { modality: "Modality", access: "Access" } },
   tools: { label: "Tools", facets: { category: "Category", modality: "Modality" } },
   databases: { label: "Databases & APIs", facets: { kind: "Kind", auth: "Access" } },
@@ -15,9 +16,12 @@ const SECTIONS = {
 
 function facetValues(item, key) {
   if (key === "decade") return [`${Math.floor(item.year / 10) * 10}s`];
+  if (key === "language") return [LANGS[item.language || "en"] || item.language];
   const v = item[key];
   return Array.isArray(v) ? v : v != null ? [String(v)] : [];
 }
+
+const LANGS = { en: "English", hi: "Hindi", te: "Telugu", ta: "Tamil", kn: "Kannada", ml: "Malayalam", bn: "Bengali", mr: "Marathi", gu: "Gujarati" };
 
 const state = { section: "papers", q: "", filters: {} };
 let deps;
@@ -46,10 +50,14 @@ export function mount(ctx) {
 }
 
 export function show(ctx, params) {
+  let changed = false;
   if (params.section && SECTIONS[params.section] && params.section !== state.section) {
-    state.section = params.section; state.filters = {};
-    renderSections(); render();
+    state.section = params.section; state.filters = {}; changed = true;
   }
+  if (params.q != null && params.q !== state.q) {
+    state.q = params.q; $("#kb-search").value = params.q; changed = true;
+  }
+  if (changed) { renderSections(); render(); }
 }
 
 function renderSections() {

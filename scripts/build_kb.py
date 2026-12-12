@@ -25,10 +25,23 @@ SECTIONS = {
     "tools": ("tools.yaml", ["id", "name", "category", "description", "url"]),
     "databases": ("databases.yaml", ["id", "name", "kind", "auth", "url"]),
     "organizations": ("organizations.yaml", ["id", "name", "kind", "focus", "url"]),
-    "concepts": ("concepts.yaml", ["id", "name", "definition"]),
+    "concepts": ("concepts.yaml", ["id", "name", "definition", "group"]),
+    "resources": ("resources.yaml", ["id", "name", "kind", "provider", "cost", "level", "url", "description"]),
+    "roadmaps": ("roadmaps.yaml", ["id", "kind", "title", "audience", "goal", "steps"]),
 }
 
 PAPER_TYPES = {"empirical", "review", "meta-analysis", "theory", "methods", "dataset", "tool"}
+PRACTICES = {"focused-attention", "open-monitoring", "compassion", "non-dual", "mindfulness-program",
+             "advanced", "mantra", "breathwork", "yoga", "mixed", "none"}
+MODALITIES = {"EEG", "MEG", "fMRI", "sMRI", "PET", "NIBS", "physiology", "behavior", "computational", "none"}
+CONCEPT_GROUPS = {"practice", "tradition", "cognition", "emotion", "self", "methods", "theory"}
+RESOURCE_KINDS = {"course", "book", "tutorial", "programme", "guideline", "platform"}
+COSTS = {"free", "free-to-audit", "paid", "application"}
+LEVELS = {"newcomer", "student", "phd"}
+REGIONS = {"india"}
+# Which knowledge-base section each roadmap-step key points into.
+STEP_REFS = {"papers": "papers", "concepts": "concepts", "resources": "resources", "tools": "tools",
+             "datasets": "datasets", "databases": "databases", "organizations": "organizations"}
 DOI_RE = re.compile(r"^10\.\d{4,9}/\S+$")
 
 
@@ -64,6 +77,43 @@ def validate(data: dict) -> list[str]:
         if not isinstance(p.get("verified"), bool):
             errors.append(f"papers ({p['id']}): 'verified' must be true or false")
 
+    for p in data["papers"]:
+        for field, vocab in (("practices", PRACTICES), ("modalities", MODALITIES), ("region", REGIONS)):
+            for v in p.get(field) or []:
+                if v not in vocab:
+                    errors.append(f"papers ({p['id']}): unknown {field} value '{v}'")
+        if p.get("language") and not re.fullmatch(r"[a-z]{2}", str(p["language"])):
+            errors.append(f"papers ({p['id']}): language must be a two-letter ISO 639-1 code")
+    for c in data["concepts"]:
+        if c.get("group") not in CONCEPT_GROUPS:
+            errors.append(f"concepts ({c['id']}): unknown group '{c.get('group')}'")
+    for r in data["resources"]:
+        where = f"resources ({r['id']})"
+        if r.get("kind") not in RESOURCE_KINDS:
+            errors.append(f"{where}: unknown kind '{r.get('kind')}'")
+        if r.get("cost") not in COSTS:
+            errors.append(f"{where}: unknown cost '{r.get('cost')}'")
+        for v in r.get("level") or []:
+            if v not in LEVELS:
+                errors.append(f"{where}: unknown level '{v}'")
+
+    ids = {key: {x["id"] for x in data[key]} for key in SECTIONS}
+    for rm in data["roadmaps"]:
+        if rm.get("kind") not in ("level", "topic"):
+            errors.append(f"roadmaps ({rm['id']}): kind must be level or topic")
+        for n, step in enumerate(rm.get("steps") or [], 1):
+            where = f"roadmaps ({rm['id']}) step {n}"
+            for field in ("title", "why", "do"):
+                if not step.get(field):
+                    errors.append(f"{where}: missing '{field}'")
+            for key, section in STEP_REFS.items():
+                for ref in step.get(key) or []:
+                    if ref not in ids[section]:
+                        errors.append(f"{where}: unknown {section[:-1]} '{ref}'")
+            unknown = set(step) - set(STEP_REFS) - {"title", "why", "do"}
+            if unknown:
+                errors.append(f"{where}: unknown field(s) {sorted(unknown)}")
+
     for key in ("datasets", "tools"):
         for item in data[key]:
             if item.get("paper") and item["paper"] not in paper_ids:
@@ -85,12 +135,16 @@ def paper_link(p: dict) -> str:
 
 def compile_json(data: dict) -> str:
     out = dict(data)
+    for rm in out["roadmaps"]:
+        for step in rm["steps"]:
+            for field in ("why", "do"):
+                step[field] = " ".join(str(step[field]).split())
     for p in out["papers"]:
         p["link"] = paper_link(p)
         p["summary"] = " ".join(str(p["summary"]).split())
-    for key in ("datasets", "tools", "concepts"):
+    for key in ("datasets", "tools", "concepts", "resources", "databases", "organizations"):
         for item in out[key]:
-            for field in ("description", "definition"):
+            for field in ("description", "definition", "notes", "focus"):
                 if field in item:
                     item[field] = " ".join(str(item[field]).split())
     out["counts"] = {k: len(v) for k, v in data.items() if isinstance(v, list)}
@@ -148,6 +202,7 @@ def tool_groups(tools: list[dict]) -> list[tuple[str, list[dict]]]:
          pick(lambda t: t["category"] == "analysis" and analysis_kind(t) == "ephys")),
         ("Neuroimaging (MRI) analysis", pick(lambda t: t["category"] == "analysis" and analysis_kind(t) == "mri")),
         ("Peripheral physiology", pick(lambda t: t["category"] == "analysis" and analysis_kind(t) == "physiology")),
+        ("Experiment software", pick(lambda t: t["category"] == "experiment")),
         ("Real-time, neurofeedback and hardware", pick(lambda t: t["category"] in ("real-time", "hardware"))),
         ("Machine learning and EEG foundation models", pick(lambda t: t["category"] == "machine-learning")),
         ("Meta-analysis", pick(lambda t: t["category"] == "meta-analysis")),
@@ -160,6 +215,26 @@ def md_lists(data: dict) -> str:
     papers = data["papers"]
     pid = {p["id"]: p for p in papers}
     newest = lambda ps: sorted(ps, key=lambda p: (-int(p["year"]), str(p["title"]).casefold()))
+
+    # ---- Roadmaps
+    L += ["## Roadmaps", "",
+          "Ordered reading and skills paths. Each step has a reason, a task and a short reading list; "
+          "the [site](https://cation21.github.io/contemplative-neuroscience/#roadmaps) shows them with progress tracking.", ""]
+    for kind, title in (("level", "By experience"), ("topic", "By topic")):
+        L += [f"### {title}", ""]
+        for rm in [r for r in data["roadmaps"] if r["kind"] == kind]:
+            L.append(f"- **{rm['title']}** — {flat(rm['goal'])} *({flat(rm['audience'])}; {len(rm['steps'])} steps)*")
+            for n, step in enumerate(rm["steps"], 1):
+                refs = [short_cite(pid[x]) for x in step.get("papers", []) if x in pid]
+                L.append(f"  {n}. {step['title']}" + (f" — {', '.join(refs)}" if refs else ""))
+        L.append("")
+
+    # ---- Courses and guides
+    L += ["## Courses, books and guidelines", ""]
+    cost = {"free": "free", "free-to-audit": "free to audit", "paid": "paid", "application": "by application"}
+    for r in by_name(data["resources"]):
+        L.append(f"- {link(r['name'], r['url'])} — {flat(r['description'])} *({r['provider']}; {cost[r['cost']]})*")
+    L.append("")
 
     # ---- Open data
     L += ["## Open data", "", "### Meditation and contemplative practice datasets", ""]

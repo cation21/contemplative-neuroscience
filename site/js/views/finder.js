@@ -32,6 +32,12 @@ export function mount(c) {
   $("#query").addEventListener("keydown", (e) => { if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) run(); });
   $("#export-bib").addEventListener("click", () => download("papers.bib", results.map((r) => toBibtex(r.paper)).join("\n\n")));
   $("#export-csv").addEventListener("click", exportCsv);
+  $("#save-all").addEventListener("click", () => {
+    const n = ctx.collection.addMany(results.map((r) => r.paper));
+    results.forEach((r) => ctx.ui.syncSaved(r.paper));
+    $("#save-all").textContent = n ? `Saved ${n} new` : "All saved";
+    setTimeout(() => ($("#save-all").textContent = "Save all to collection"), 1600);
+  });
   ctx.actions.on("more", (el) => moreLike(Number(el.dataset.i)));
 
   ctx.models.events.addEventListener("status", ({ detail }) => setStatus(detail));
@@ -125,7 +131,8 @@ function render() {
         <p class="meta">${[p.authors, p.year, p.venue].filter(Boolean).map(esc).join(" · ")}</p>
         ${p.summary || p.abstract ? `<p class="abs">${esc(p.summary || p.abstract)}</p>` : ""}
         <div class="row-actions">
-          <button class="link" data-action="detail" data-ref="${esc(key)}">Details</button>
+          ${ctx.ui.saveBtn(p)}
+          <button class="link" data-action="detail" data-ref="${esc(key)}">Details, earlier and later work</button>
           ${i != null ? `<button class="link" data-action="more" data-i="${i}">More like this</button>` : ""}
           <button class="link" data-action="bibtex" data-ref="${esc(key)}">Copy BibTeX</button>
         </div>

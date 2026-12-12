@@ -2,17 +2,14 @@
 // Highlights and the query star come from the shared store (published by the finder).
 
 import { $, cssVar, esc } from "../core/dom.js";
-import { effectiveTheme } from "../core/theme.js";
 import { mapLayout } from "../services/map-layout.js";
 
 let ctx, index = null, screenPts = [];
 const canvas = () => $("#map");
 
-/** Evenly spaced hues, tuned per theme so dots stay readable on either background. */
-const colour = (c, k) => {
-  const h = Math.round((265 + (c * 360) / Math.max(k, 1)) % 360);
-  return effectiveTheme() === "dark" ? `hsl(${h} 75% 68%)` : `hsl(${h} 60% 42%)`;
-};
+/** A colour-blind-safe categorical palette (Okabe–Ito, with the yellow darkened for white). */
+const PALETTE = ["#0072B2", "#D55E00", "#009E73", "#CC79A7", "#B07D00", "#56B4E9", "#7A5195", "#4D4D4D", "#8C564B", "#2F4B7C"];
+const colour = (c) => PALETTE[c % PALETTE.length];
 
 export function mount(c) {
   ctx = c;
@@ -35,7 +32,6 @@ export function mount(c) {
   cv.addEventListener("click", (ev) => { const { i } = nearest(ev); if (i >= 0) ctx.ui.openDetail(index.papers[i]); });
   ctx.store.subscribe((_, patch) => { if (("highlight" in patch || "queryPoint" in patch) && index) draw(); });
   addEventListener("resize", () => { if (!$("#view-map").hidden && index) draw(); });
-  document.addEventListener("themechange", () => { if (index) draw(); });
   ctx.models.events.addEventListener("status", ({ detail }) => {
     if (detail.state !== "ready") $("#map-note").textContent = detail.message;
   });

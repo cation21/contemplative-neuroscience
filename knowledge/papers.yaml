@@ -10,9 +10,16 @@
 #                 false entries are checked by scripts/verify_dois.py in CI
 #   type          empirical | review | meta-analysis | theory | methods | dataset | tool
 #   practices     focused-attention | open-monitoring | compassion | non-dual | mindfulness-program
-#                 | advanced | mantra | mixed | none
-#   modalities    EEG | MEG | fMRI | sMRI | NIBS | physiology | behavior | computational | none
+#                 | advanced | mantra | breathwork | yoga | mixed | none
+#   modalities    EEG | MEG | fMRI | sMRI | PET | NIBS | physiology | behavior | computational | none
 #   topics        free tags
+#   traditions    optional: named contemplative traditions studied (vipassana, yoga, pranayama,
+#                 sudarshan-kriya, om-mantra, yoga-nidra, heartfulness, transcendental-meditation,
+#                 isha-yoga, himalayan-yoga, zen, tibetan-buddhist)
+#   region        optional: [india] when the research was done at an Indian institution
+#   language      optional ISO 639-1 code of the paper's language; omitted means English.
+#                 Papers in Hindi, Telugu, Tamil and other languages are very welcome; add
+#                 title_en with an English translation of the title.
 #   summary       one or two sentences in our own words (not the abstract)
 
 papers:
@@ -195,6 +202,7 @@ papers:
   practices: [open-monitoring]
   modalities: [EEG]
   topics: [gamma, vipassana, long-term-practitioners]
+  traditions: [vipassana]
   summary: >
     Long-term Vipassana practitioners showed increased occipital gamma power during
     meditation relative to a control thinking state.
@@ -225,6 +233,7 @@ papers:
   practices: [open-monitoring, focused-attention, mantra]
   modalities: [EEG]
   topics: [gamma, vipassana, himalayan-yoga, isha-shoonya]
+  traditions: [vipassana, himalayan-yoga, isha-yoga]
   summary: >
     Compared Vipassana, Himalayan Yoga and Isha Shoonya practitioners with controls and found
     higher parieto-occipital gamma across traditions.
@@ -1264,3 +1273,728 @@ papers:
     Randomised experiment (n = 87) combining executive-function tasks, workload ratings and
     7-channel EEG recorded via LSL under intermittent audiovisual distraction. Error rates
     barely changed; a template for measuring interruption costs neurally, not a meditation study.
+
+# ---------- Types of meditation: definitions and taxonomies ----------
+- id: travis-2010-categories
+  title: "Focused attention, open monitoring and automatic self-transcending: Categories to organize meditations from Vedic, Buddhist and Chinese traditions"
+  authors: "Travis F, et al."
+  year: 2010
+  venue: Consciousness and Cognition
+  doi: 10.1016/j.concog.2010.01.007
+  verified: true
+  type: theory
+  practices: [focused-attention, open-monitoring, mantra]
+  modalities: [EEG]
+  topics: [taxonomy, automatic-self-transcending, EEG-bands]
+  traditions: [transcendental-meditation]
+  summary: >
+    Adds a third category, automatic self-transcending (for example Transcendental
+    Meditation), to focused attention and open monitoring, and proposes a characteristic EEG
+    band for each. A useful map, though the band assignments are a hypothesis, not a finding.
+
+- id: matko-2019-what-is-meditation
+  title: "What Is Meditation? Proposing an Empirically Derived Classification System"
+  authors: "Matko K, et al."
+  year: 2019
+  venue: Frontiers in Psychology
+  doi: 10.3389/fpsyg.2019.02276
+  verified: true
+  type: empirical
+  practices: [mixed]
+  modalities: [behavior]
+  topics: [taxonomy, classification, practitioners]
+  summary: >
+    Builds a classification of meditation techniques from experienced practitioners' ratings
+    of how similar techniques are, rather than from theory. An alternative to the
+    focused-attention / open-monitoring split.
+
+- id: kabat-zinn-1982-mbsr
+  title: "An outpatient program in behavioral medicine for chronic pain patients based on the practice of mindfulness meditation: Theoretical considerations and preliminary results"
+  authors: "Kabat-Zinn J"
+  year: 1982
+  venue: General Hospital Psychiatry
+  doi: 10.1016/0163-8343(82)90026-3
+  verified: true
+  type: empirical
+  practices: [mindfulness-program]
+  modalities: [behavior]
+  topics: [MBSR, pain, history, uncontrolled]
+  summary: >
+    First report of the course that became Mindfulness-Based Stress Reduction (MBSR):
+    mindfulness training for chronic pain patients, with pre–post improvements in pain and
+    mood. Historically central; no control group.
+
+- id: bishop-2004-definition
+  title: "Mindfulness: A proposed operational definition"
+  authors: "Bishop SR, et al."
+  year: 2004
+  venue: "Clinical Psychology: Science and Practice"
+  doi: 10.1093/clipsy.bph077
+  verified: true
+  type: theory
+  practices: [mindfulness-program]
+  modalities: [none]
+  topics: [definitions, self-regulation-of-attention, acceptance]
+  summary: >
+    Proposes an operational definition with two parts: self-regulation of attention to
+    present experience, and an attitude of curiosity, openness and acceptance. Still the
+    starting point for many measures and study designs.
+
+# ---------- Cognitive effects ----------
+- id: jha-2007-attention-subsystems
+  title: "Mindfulness training modifies subsystems of attention"
+  authors: "Jha AP, et al."
+  year: 2007
+  venue: "Cognitive, Affective, & Behavioral Neuroscience"
+  doi: 10.3758/CABN.7.2.109
+  verified: true
+  type: empirical
+  practices: [mindfulness-program, focused-attention]
+  modalities: [behavior]
+  topics: [attention-network-test, alerting, orienting, retreat]
+  summary: >
+    Compared an eight-week MBSR course with a one-month intensive retreat on the Attention
+    Network Test. MBSR improved orienting and the retreat improved alerting, suggesting that
+    different amounts of practice train different parts of attention.
+
+- id: jha-2010-working-memory
+  title: "Examining the protective effects of mindfulness training on working memory capacity and affective experience"
+  authors: "Jha AP, et al."
+  year: 2010
+  venue: Emotion
+  doi: 10.1037/a0018438
+  verified: true
+  type: empirical
+  practices: [mindfulness-program]
+  modalities: [behavior]
+  topics: [working-memory, stress, military, practice-time]
+  summary: >
+    In military cohorts before deployment, participants who practised more kept their working
+    memory capacity and reported less negative affect, while those who practised little
+    declined. Practice time was not randomised.
+
+- id: maclean-2010-shamatha
+  title: "Intensive Meditation Training Improves Perceptual Discrimination and Sustained Attention"
+  authors: "MacLean KA, et al."
+  year: 2010
+  venue: Psychological Science
+  doi: 10.1177/0956797610371339
+  verified: true
+  type: empirical
+  practices: [focused-attention]
+  modalities: [behavior]
+  topics: [sustained-attention, vigilance, retreat, shamatha-project]
+  summary: >
+    Three months of intensive shamatha (calm-abiding) practice improved visual discrimination
+    and sustained attention compared with a wait-list group, who later showed similar gains
+    after their own retreat.
+
+- id: zeidan-2010-brief-training
+  title: "Mindfulness meditation improves cognition: Evidence of brief mental training"
+  authors: "Zeidan F, et al."
+  year: 2010
+  venue: Consciousness and Cognition
+  doi: 10.1016/j.concog.2010.03.014
+  verified: true
+  type: empirical
+  practices: [mindfulness-program, focused-attention]
+  modalities: [behavior]
+  topics: [brief-training, working-memory, executive-function, active-control]
+  summary: >
+    Four short sessions of mindfulness training improved working memory, executive function
+    and visuospatial processing compared with listening to an audiobook. Small sample; often
+    cited for brief-training effects.
+
+- id: chiesa-2011-cognition-review
+  title: "Does mindfulness training improve cognitive abilities? A systematic review of neuropsychological findings"
+  authors: "Chiesa A, et al."
+  year: 2011
+  venue: Clinical Psychology Review
+  doi: 10.1016/j.cpr.2010.11.003
+  verified: true
+  type: review
+  practices: [mindfulness-program, mixed]
+  modalities: [behavior]
+  topics: [cognition, attention, memory, executive-function, systematic-review]
+  summary: >
+    Systematic review of neuropsychological outcomes. Early training was linked mainly to
+    selective and executive attention, later training to sustained, unfocused attention;
+    evidence on memory and executive function was limited and methodologically weak.
+
+- id: lutz-2009-attentional-stability
+  title: "Mental Training Enhances Attentional Stability: Neural and Behavioral Evidence"
+  authors: "Lutz A, et al."
+  year: 2009
+  venue: The Journal of Neuroscience
+  doi: 10.1523/JNEUROSCI.1614-09.2009
+  verified: true
+  type: empirical
+  practices: [focused-attention, open-monitoring]
+  modalities: [EEG, behavior]
+  topics: [sustained-attention, reaction-time-variability, theta, retreat]
+  summary: >
+    After three months of intensive meditation, practitioners showed less trial-to-trial
+    variability in reaction times and more consistent theta-phase responses to target tones,
+    read as more stable attention.
+
+- id: moore-2009-cognitive-flexibility
+  title: "Meditation, mindfulness and cognitive flexibility"
+  authors: "Moore A, et al."
+  year: 2009
+  venue: Consciousness and Cognition
+  doi: 10.1016/j.concog.2008.12.008
+  verified: true
+  type: empirical
+  practices: [mixed]
+  modalities: [behavior]
+  topics: [cognitive-flexibility, Stroop, cross-sectional]
+  summary: >
+    Meditators outperformed non-meditators on Stroop and d2 attention tasks, and self-reported
+    mindfulness tracked attentional performance. Cross-sectional, so it cannot show cause.
+
+- id: sedlmeier-2012-psychological-meta
+  title: "The psychological effects of meditation: A meta-analysis"
+  authors: "Sedlmeier P, et al."
+  year: 2012
+  venue: Psychological Bulletin
+  doi: 10.1037/a0028168
+  verified: true
+  type: meta-analysis
+  practices: [mixed, mindfulness-program, mantra]
+  modalities: [behavior]
+  topics: [meta-analysis, non-clinical, emotion, cognition, practice-comparison]
+  summary: >
+    Meta-analysis of psychological effects in healthy samples. Finds a medium average effect,
+    strongest for emotional and relationship measures, with differences between kinds of
+    meditation and a call for better theory.
+
+# ---------- Emotion regulation ----------
+- id: gross-1998-emotion-regulation
+  title: "The Emerging Field of Emotion Regulation: An Integrative Review"
+  authors: "Gross JJ"
+  year: 1998
+  venue: Review of General Psychology
+  doi: 10.1037/1089-2680.2.3.271
+  verified: true
+  type: theory
+  practices: [none]
+  modalities: [none]
+  topics: [emotion-regulation, process-model, reappraisal, suppression, background]
+  summary: >
+    Defines emotion regulation and the process model (situation selection and modification,
+    attention, cognitive change, response modulation). The framework most meditation studies
+    use to say where their effects act.
+
+- id: chambers-2009-mindful-emotion-regulation
+  title: "Mindful emotion regulation: An integrative review"
+  authors: "Chambers R, et al."
+  year: 2009
+  venue: Clinical Psychology Review
+  doi: 10.1016/j.cpr.2009.06.005
+  verified: true
+  type: review
+  practices: [mindfulness-program]
+  modalities: [behavior, fMRI]
+  topics: [emotion-regulation, acceptance, clinical]
+  summary: >
+    Contrasts mindful emotion regulation (noticing and accepting experience) with strategies
+    that change or suppress emotion, and reviews the early clinical and neural evidence.
+
+- id: creswell-2007-affect-labeling
+  title: "Neural Correlates of Dispositional Mindfulness During Affect Labeling"
+  authors: "Creswell JD, et al."
+  year: 2007
+  venue: Psychosomatic Medicine
+  doi: 10.1097/PSY.0b013e3180f6171f
+  verified: true
+  type: empirical
+  practices: [none]
+  modalities: [fMRI]
+  topics: [trait-mindfulness, affect-labeling, amygdala, prefrontal]
+  summary: >
+    People higher in trait mindfulness showed more prefrontal activity and less amygdala
+    response when naming the emotion in faces. A trait correlation, not a training effect.
+
+- id: goldin-2010-mbsr-social-anxiety
+  title: "Effects of mindfulness-based stress reduction (MBSR) on emotion regulation in social anxiety disorder"
+  authors: "Goldin PR, et al."
+  year: 2010
+  venue: Emotion
+  doi: 10.1037/a0018441
+  verified: true
+  type: empirical
+  practices: [mindfulness-program]
+  modalities: [fMRI]
+  topics: [emotion-regulation, social-anxiety, amygdala, clinical, uncontrolled]
+  summary: >
+    In patients with social anxiety disorder, MBSR was followed by less negative emotion and
+    amygdala activity, and more attention-related activity, during breath focus on negative
+    self-beliefs. Pre–post design without a control group.
+
+- id: taylor-2011-emotional-pictures
+  title: "Impact of mindfulness on the neural responses to emotional pictures in experienced and beginner meditators"
+  authors: "Taylor VA, et al."
+  year: 2011
+  venue: NeuroImage
+  doi: 10.1016/j.neuroimage.2011.06.001
+  verified: true
+  type: empirical
+  practices: [open-monitoring]
+  modalities: [fMRI]
+  topics: [emotion-regulation, expertise, amygdala, default-mode-network]
+  summary: >
+    Experienced and beginner meditators viewed emotional pictures mindfully or normally.
+    Mindful viewing lowered emotional intensity in both groups, through different brain
+    changes in beginners and experts.
+
+- id: desbordes-2012-amygdala
+  title: "Effects of mindful-attention and compassion meditation training on amygdala response to emotional stimuli in an ordinary, non-meditative state"
+  authors: "Desbordes G, et al."
+  year: 2012
+  venue: Frontiers in Human Neuroscience
+  doi: 10.3389/fnhum.2012.00292
+  verified: true
+  type: empirical
+  practices: [focused-attention, compassion]
+  modalities: [fMRI]
+  topics: [amygdala, trait-effects, compassion, active-control]
+  summary: >
+    Eight weeks of mindful-attention training reduced amygdala responses to emotional images
+    even when participants were not meditating; compassion training showed a different
+    pattern. Tests whether effects persist outside practice.
+
+- id: kral-2018-amygdala
+  title: "Impact of short- and long-term mindfulness meditation training on amygdala reactivity to emotional stimuli"
+  authors: "Kral TRA, et al."
+  year: 2018
+  venue: NeuroImage
+  doi: 10.1016/j.neuroimage.2018.07.013
+  verified: true
+  type: empirical
+  practices: [mindfulness-program, mixed]
+  modalities: [fMRI]
+  topics: [amygdala, long-term-practitioners, MBSR, active-control, connectivity]
+  summary: >
+    Long-term meditators and an MBSR course (compared with an active control) were associated
+    with lower amygdala reactivity to emotional pictures, and MBSR with stronger
+    amygdala–prefrontal connectivity. Effects were modest.
+
+- id: guendelman-2017-emotion-regulation-review
+  title: "Mindfulness and Emotion Regulation: Insights from Neurobiological, Psychological, and Clinical Studies"
+  authors: "Guendelman S, et al."
+  year: 2017
+  venue: Frontiers in Psychology
+  doi: 10.3389/fpsyg.2017.00220
+  verified: true
+  type: review
+  practices: [mindfulness-program, mixed]
+  modalities: [fMRI, behavior]
+  topics: [emotion-regulation, mechanisms, clinical]
+  summary: >
+    Integrative review of how mindfulness may regulate emotion through attention, cognitive
+    and acceptance-based routes, linking neural, psychological and clinical findings.
+
+# ---------- Traditions of Indian origin and research from India ----------
+- id: kakumanu-2018-vipassana-eeg
+  title: "Dissociating meditation proficiency and experience dependent EEG changes during traditional Vipassana meditation practice"
+  authors: "Kakumanu RJ, et al."
+  year: 2018
+  venue: Biological Psychology
+  doi: 10.1016/j.biopsycho.2018.03.004
+  verified: true
+  type: empirical
+  practices: [open-monitoring]
+  modalities: [EEG]
+  topics: [vipassana, expertise, proficiency, spectral-power]
+  traditions: [vipassana]
+  region: [india]
+  summary: >
+    EEG from Vipassana practitioners of the S. N. Goenka tradition, separating changes linked
+    to proficiency in the practice from changes linked to accumulated practice hours.
+
+- id: kakumanu-2019-vipassana-p3
+  title: "State-trait influences of Vipassana meditation practice on P3 EEG dynamics"
+  authors: "Kakumanu RJ, et al."
+  year: 2019
+  venue: Progress in Brain Research
+  doi: 10.1016/bs.pbr.2018.10.027
+  verified: true
+  type: empirical
+  practices: [open-monitoring]
+  modalities: [EEG]
+  topics: [vipassana, P3, ERP, state-vs-trait, oddball]
+  traditions: [vipassana]
+  region: [india]
+  summary: >
+    Examines state and trait effects of Vipassana practice on the P3 event-related potential
+    in an auditory oddball task, in practitioners of the Goenka tradition.
+
+- id: nair-2017-just-a-minute
+  title: "Just a minute meditation: Rapid voluntary conscious state shifts in long term meditators"
+  authors: "Nair AK, et al."
+  year: 2017
+  venue: Consciousness and Cognition
+  doi: 10.1016/j.concog.2017.06.002
+  verified: true
+  type: empirical
+  practices: [mixed]
+  modalities: [EEG]
+  topics: [state-shifts, long-term-practitioners, brief-blocks]
+  region: [india]
+  summary: >
+    Tests whether long-term meditators can enter a meditative state within about a minute on
+    instruction, comparing their EEG with controls across short alternating rest and
+    meditation blocks.
+
+- id: telles-2010-om
+  title: "Meditation on OM: Relevance from ancient texts and contemporary science"
+  authors: "Telles S, et al."
+  year: 2010
+  venue: International Journal of Yoga
+  doi: 10.4103/0973-6131.66771
+  verified: true
+  type: review
+  practices: [mantra]
+  modalities: [physiology]
+  topics: [OM, mantra, classical-texts]
+  traditions: [om-mantra]
+  region: [india]
+  summary: >
+    Reads descriptions of OM in classical Indian texts alongside physiological studies of OM
+    meditation and chanting.
+
+- id: kalyani-2011-om-fmri
+  title: "Neurohemodynamic correlates of 'OM' chanting: A pilot functional magnetic resonance imaging study"
+  authors: "Kalyani BG, et al."
+  year: 2011
+  venue: International Journal of Yoga
+  doi: 10.4103/0973-6131.78171
+  verified: true
+  type: empirical
+  practices: [mantra]
+  modalities: [fMRI]
+  topics: [OM, chanting, limbic, pilot]
+  traditions: [om-mantra]
+  region: [india]
+  summary: >
+    Pilot fMRI study: audible OM chanting, compared with a control sound, was associated with
+    reduced activity in limbic regions. Small sample; a starting point, not a firm result.
+
+- id: desai-2015-yoga-eeg-review
+  title: "Effects of yoga on brain waves and structural activation: A review"
+  authors: "Desai R, et al."
+  year: 2015
+  venue: Complementary Therapies in Clinical Practice
+  doi: 10.1016/j.ctcp.2015.02.002
+  verified: true
+  type: review
+  practices: [yoga, mixed]
+  modalities: [EEG, fMRI]
+  topics: [yoga, EEG, neuroimaging, narrative-review]
+  traditions: [yoga]
+  region: [india]
+  summary: >
+    Narrative review of EEG and neuroimaging studies of yoga and meditation and the changes in
+    brain rhythms and regional activity they report.
+
+- id: kjaer-2002-yoga-nidra
+  title: "Increased dopamine tone during meditation-induced change of consciousness"
+  authors: "Kjaer TW, et al."
+  year: 2002
+  venue: Cognitive Brain Research
+  doi: 10.1016/S0926-6410(01)00106-9
+  verified: true
+  type: empirical
+  practices: [yoga]
+  modalities: [PET]
+  topics: [yoga-nidra, dopamine, striatum, raclopride]
+  traditions: [yoga-nidra]
+  summary: >
+    PET with a dopamine tracer showed increased dopamine release in the ventral striatum during
+    Yoga Nidra, together with a reduced desire for action. One of very few
+    neurotransmitter studies of meditation.
+
+- id: brown-2005-sudarshan-kriya
+  title: "Sudarshan Kriya Yogic Breathing in the Treatment of Stress, Anxiety, and Depression: Part I—Neurophysiologic Model"
+  authors: "Brown RP, et al."
+  year: 2005
+  venue: The Journal of Alternative and Complementary Medicine
+  doi: 10.1089/acm.2005.11.189
+  verified: true
+  type: theory
+  practices: [breathwork]
+  modalities: [physiology]
+  topics: [sudarshan-kriya, vagal, autonomic, stress]
+  traditions: [sudarshan-kriya, pranayama]
+  summary: >
+    Proposes that Sudarshan Kriya yogic breathing affects stress and mood through vagal
+    signalling and autonomic balance. A model to test, not an outcome study.
+
+- id: zope-2013-sudarshan-kriya
+  title: "Sudarshan kriya yoga: Breathing for health"
+  authors: "Zope SA, et al."
+  year: 2013
+  venue: International Journal of Yoga
+  doi: 10.4103/0973-6131.105935
+  verified: true
+  type: review
+  practices: [breathwork]
+  modalities: [physiology, behavior]
+  topics: [sudarshan-kriya, stress, depression, narrative-review]
+  traditions: [sudarshan-kriya, pranayama]
+  region: [india]
+  summary: >
+    Overview of Sudarshan Kriya Yoga and studies of its effects on stress, anxiety, depression
+    and physiological markers.
+
+- id: thimmapuram-2017-heartfulness
+  title: "Effect of heartfulness meditation on burnout, emotional wellness, and telomere length in health care professionals"
+  authors: "Thimmapuram J, et al."
+  year: 2017
+  venue: Journal of Community Hospital Internal Medicine Perspectives
+  doi: 10.1080/20009666.2016.1270806
+  verified: true
+  type: empirical
+  practices: [focused-attention]
+  modalities: [physiology, behavior]
+  topics: [heartfulness, burnout, telomeres, health-care-workers, non-randomised]
+  traditions: [heartfulness]
+  summary: >
+    Health-care workers who practised Heartfulness meditation for twelve weeks reported less
+    burnout than a comparison group; telomere length was an exploratory outcome. Not
+    randomised.
+
+- id: gothe-2019-yoga-brain
+  title: "Yoga Effects on Brain Health: A Systematic Review of the Current Literature"
+  authors: "Gothe NP, et al."
+  year: 2019
+  venue: Brain Plasticity
+  doi: 10.3233/BPL-190084
+  verified: true
+  type: review
+  practices: [yoga]
+  modalities: [sMRI, fMRI]
+  topics: [yoga, hippocampus, prefrontal, default-mode-network, systematic-review]
+  traditions: [yoga]
+  summary: >
+    Systematic review of neuroimaging studies of yoga, which report differences in the
+    hippocampus, amygdala, prefrontal and cingulate cortex and default mode network, mostly
+    from small studies.
+
+- id: bhasin-2013-relaxation-response
+  title: "Relaxation Response Induces Temporal Transcriptome Changes in Energy Metabolism, Insulin Secretion and Inflammatory Pathways"
+  authors: "Bhasin MK, et al."
+  year: 2013
+  venue: PLoS ONE
+  doi: 10.1371/journal.pone.0062817
+  verified: true
+  type: empirical
+  practices: [mixed]
+  modalities: [physiology]
+  topics: [gene-expression, inflammation, relaxation-response, long-term-practitioners]
+  summary: >
+    Relaxation-response practice changed gene expression in blood, raising energy-metabolism
+    pathways and lowering inflammatory ones, in novices after eight weeks and in long-term
+    practitioners.
+
+# ---------- Research methodology ----------
+- id: davidson-2015-methodological-issues
+  title: "Conceptual and methodological issues in research on mindfulness and meditation"
+  authors: "Davidson RJ, et al."
+  year: 2015
+  venue: American Psychologist
+  doi: 10.1037/a0039512
+  verified: true
+  type: review
+  practices: [mindfulness-program, mixed]
+  modalities: [none]
+  topics: [methodology, definitions, controls, self-report, adverse-effects]
+  summary: >
+    Sets out the main conceptual and methodological problems: definitions, self-report
+    measures, control conditions, mechanisms and adverse effects. Essential before designing
+    a study.
+
+- id: maccoon-2012-active-control
+  title: "The validation of an active control intervention for Mindfulness Based Stress Reduction (MBSR)"
+  authors: "MacCoon DG, et al."
+  year: 2012
+  venue: Behaviour Research and Therapy
+  doi: 10.1016/j.brat.2011.10.011
+  verified: true
+  type: methods
+  practices: [mindfulness-program]
+  modalities: [behavior]
+  topics: [active-control, health-enhancement-program, study-design]
+  summary: >
+    Builds and validates the Health Enhancement Program, an active control matched to MBSR on
+    everything except mindfulness practice, so that effects can be attributed to mindfulness.
+
+- id: dimidjian-2015-clinical-science
+  title: "Prospects for a clinical science of mindfulness-based intervention"
+  authors: "Dimidjian S, et al."
+  year: 2015
+  venue: American Psychologist
+  doi: 10.1037/a0039589
+  verified: true
+  type: review
+  practices: [mindfulness-program]
+  modalities: [none]
+  topics: [methodology, stage-model, clinical-trials, implementation]
+  summary: >
+    Proposes a stage model for developing and testing mindfulness-based interventions, from
+    basic science through efficacy trials to implementation.
+
+- id: britton-2019-middle-way
+  title: "Can mindfulness be too much of a good thing? The value of a middle way"
+  authors: "Britton WB"
+  year: 2019
+  venue: Current Opinion in Psychology
+  doi: 10.1016/j.copsyc.2018.12.011
+  verified: true
+  type: review
+  practices: [mindfulness-program, mixed]
+  modalities: [none]
+  topics: [adverse-effects, inverted-u, non-linear, dose]
+  summary: >
+    Argues that effects of mindfulness can be non-linear, so more practice is not always
+    better, and that studies should measure possible harms.
+
+- id: lindahl-2017-challenges
+  title: "The varieties of contemplative experience: A mixed-methods study of meditation-related challenges in Western Buddhists"
+  authors: "Lindahl JR, et al."
+  year: 2017
+  venue: PLOS ONE
+  doi: 10.1371/journal.pone.0176239
+  verified: true
+  type: empirical
+  practices: [mixed]
+  modalities: [behavior]
+  topics: [adverse-effects, qualitative, phenomenology, interviews]
+  summary: >
+    Interviews with 60 Western Buddhist practitioners and teachers documented a wide range of
+    difficult meditation experiences, from anxiety to changes in the sense of self, and what
+    shaped them.
+
+- id: baer-2006-ffmq
+  title: "Using Self-Report Assessment Methods to Explore Facets of Mindfulness"
+  authors: "Baer RA, et al."
+  year: 2006
+  venue: Assessment
+  doi: 10.1177/1073191105283504
+  verified: true
+  type: methods
+  practices: [none]
+  modalities: [behavior]
+  topics: [questionnaire, FFMQ, trait-mindfulness, psychometrics]
+  summary: >
+    Factor analysis of five mindfulness questionnaires yielded five facets (observing,
+    describing, acting with awareness, non-judging, non-reactivity): the basis of the Five
+    Facet Mindfulness Questionnaire.
+
+- id: petitmengin-2006-second-person
+  title: "Describing one's subjective experience in the second person: An interview method for the science of consciousness"
+  authors: "Petitmengin C"
+  year: 2006
+  venue: Phenomenology and the Cognitive Sciences
+  doi: 10.1007/s11097-006-9022-2
+  verified: true
+  type: methods
+  practices: [none]
+  modalities: [behavior]
+  topics: [micro-phenomenology, interviews, first-person-methods]
+  summary: >
+    Describes a second-person interview method, later called micro-phenomenology, for
+    eliciting precise descriptions of lived experience that can be paired with neural data.
+
+- id: button-2013-power-failure
+  title: "Power failure: why small sample size undermines the reliability of neuroscience"
+  authors: "Button KS, et al."
+  year: 2013
+  venue: Nature Reviews Neuroscience
+  doi: 10.1038/nrn3475
+  verified: true
+  type: methods
+  practices: [none]
+  modalities: [none]
+  topics: [statistical-power, sample-size, replication]
+  summary: >
+    Shows that typical neuroscience studies have low statistical power, which inflates effect
+    sizes and lowers the chance that a significant finding is true. Directly relevant to
+    small meditation studies.
+
+- id: nosek-2018-preregistration
+  title: "The preregistration revolution"
+  authors: "Nosek BA, et al."
+  year: 2018
+  venue: PNAS
+  doi: 10.1073/pnas.1708274114
+  verified: true
+  type: methods
+  practices: [none]
+  modalities: [none]
+  topics: [preregistration, open-science, confirmatory-vs-exploratory]
+  summary: >
+    Explains how writing down hypotheses and analysis plans before seeing data separates
+    confirmatory from exploratory research, and how to do it in practice.
+
+- id: keil-2014-eeg-guidelines
+  title: "Committee report: Publication guidelines and recommendations for studies using electroencephalography and magnetoencephalography"
+  authors: "Keil A, et al."
+  year: 2014
+  venue: Psychophysiology
+  doi: 10.1111/psyp.12147
+  verified: true
+  type: methods
+  practices: [none]
+  modalities: [EEG, MEG]
+  topics: [reporting-guidelines, EEG, MEG, preprocessing, statistics]
+  summary: >
+    Society for Psychophysiological Research guidelines on recording, preprocessing, analysing
+    and reporting EEG and MEG studies. A checklist for any EEG meditation paper.
+
+- id: poldrack-2017-scanning-horizon
+  title: "Scanning the horizon: towards transparent and reproducible neuroimaging research"
+  authors: "Poldrack RA, et al."
+  year: 2017
+  venue: Nature Reviews Neuroscience
+  doi: 10.1038/nrn.2016.167
+  verified: true
+  type: methods
+  practices: [none]
+  modalities: [fMRI]
+  topics: [reproducibility, power, analytic-flexibility, open-science]
+  summary: >
+    Reviews threats to reproducibility in neuroimaging, such as low power, flexible analysis
+    and multiple comparisons, with practical fixes.
+
+- id: biswal-1995-resting-state
+  title: "Functional connectivity in the motor cortex of resting human brain using echo-planar MRI"
+  authors: "Biswal B, et al."
+  year: 1995
+  venue: Magnetic Resonance in Medicine
+  doi: 10.1002/mrm.1910340409
+  verified: true
+  type: empirical
+  practices: [none]
+  modalities: [fMRI]
+  topics: [resting-state, functional-connectivity, background]
+  summary: >
+    Found that slow fluctuations in the resting fMRI signal are correlated across motor
+    regions: the founding observation of resting-state functional connectivity, used in most
+    meditation connectivity studies.
+
+- id: menon-2010-salience-network
+  title: "Saliency, switching, attention and control: a network model of insula function"
+  authors: "Menon V, et al."
+  year: 2010
+  venue: Brain Structure and Function
+  doi: 10.1007/s00429-010-0262-0
+  verified: true
+  type: theory
+  practices: [none]
+  modalities: [fMRI]
+  topics: [salience-network, insula, network-switching, background]
+  summary: >
+    Network model in which the insula detects salient events and switches between the default
+    mode and executive networks. Often used to interpret the moment a meditator notices that
+    the mind has wandered.

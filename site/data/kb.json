@@ -297,6 +297,9 @@
     "vipassana",
     "long-term-practitioners"
    ],
+   "traditions": [
+    "vipassana"
+   ],
    "summary": "Long-term Vipassana practitioners showed increased occipital gamma power during meditation relative to a control thinking state.",
    "link": "https://doi.org/10.1007/s10339-009-0352-1"
   },
@@ -346,6 +349,11 @@
     "vipassana",
     "himalayan-yoga",
     "isha-shoonya"
+   ],
+   "traditions": [
+    "vipassana",
+    "himalayan-yoga",
+    "isha-yoga"
    ],
    "summary": "Compared Vipassana, Himalayan Yoga and Isha Shoonya practitioners with controls and found higher parieto-occipital gamma across traditions.",
    "link": "https://doi.org/10.1371/journal.pone.0170647"
@@ -2014,6 +2022,1161 @@
    ],
    "summary": "Randomised experiment (n = 87) combining executive-function tasks, workload ratings and 7-channel EEG recorded via LSL under intermittent audiovisual distraction. Error rates barely changed; a template for measuring interruption costs neurally, not a meditation study.",
    "link": "https://doi.org/10.3389/fpsyg.2026.1873941"
+  },
+  {
+   "id": "travis-2010-categories",
+   "title": "Focused attention, open monitoring and automatic self-transcending: Categories to organize meditations from Vedic, Buddhist and Chinese traditions",
+   "authors": "Travis F, et al.",
+   "year": 2010,
+   "venue": "Consciousness and Cognition",
+   "doi": "10.1016/j.concog.2010.01.007",
+   "verified": true,
+   "type": "theory",
+   "practices": [
+    "focused-attention",
+    "open-monitoring",
+    "mantra"
+   ],
+   "modalities": [
+    "EEG"
+   ],
+   "topics": [
+    "taxonomy",
+    "automatic-self-transcending",
+    "EEG-bands"
+   ],
+   "traditions": [
+    "transcendental-meditation"
+   ],
+   "summary": "Adds a third category, automatic self-transcending (for example Transcendental Meditation), to focused attention and open monitoring, and proposes a characteristic EEG band for each. A useful map, though the band assignments are a hypothesis, not a finding.",
+   "link": "https://doi.org/10.1016/j.concog.2010.01.007"
+  },
+  {
+   "id": "matko-2019-what-is-meditation",
+   "title": "What Is Meditation? Proposing an Empirically Derived Classification System",
+   "authors": "Matko K, et al.",
+   "year": 2019,
+   "venue": "Frontiers in Psychology",
+   "doi": "10.3389/fpsyg.2019.02276",
+   "verified": true,
+   "type": "empirical",
+   "practices": [
+    "mixed"
+   ],
+   "modalities": [
+    "behavior"
+   ],
+   "topics": [
+    "taxonomy",
+    "classification",
+    "practitioners"
+   ],
+   "summary": "Builds a classification of meditation techniques from experienced practitioners' ratings of how similar techniques are, rather than from theory. An alternative to the focused-attention / open-monitoring split.",
+   "link": "https://doi.org/10.3389/fpsyg.2019.02276"
+  },
+  {
+   "id": "kabat-zinn-1982-mbsr",
+   "title": "An outpatient program in behavioral medicine for chronic pain patients based on the practice of mindfulness meditation: Theoretical considerations and preliminary results",
+   "authors": "Kabat-Zinn J",
+   "year": 1982,
+   "venue": "General Hospital Psychiatry",
+   "doi": "10.1016/0163-8343(82)90026-3",
+   "verified": true,
+   "type": "empirical",
+   "practices": [
+    "mindfulness-program"
+   ],
+   "modalities": [
+    "behavior"
+   ],
+   "topics": [
+    "MBSR",
+    "pain",
+    "history",
+    "uncontrolled"
+   ],
+   "summary": "First report of the course that became Mindfulness-Based Stress Reduction (MBSR): mindfulness training for chronic pain patients, with pre–post improvements in pain and mood. Historically central; no control group.",
+   "link": "https://doi.org/10.1016/0163-8343(82)90026-3"
+  },
+  {
+   "id": "bishop-2004-definition",
+   "title": "Mindfulness: A proposed operational definition",
+   "authors": "Bishop SR, et al.",
+   "year": 2004,
+   "venue": "Clinical Psychology: Science and Practice",
+   "doi": "10.1093/clipsy.bph077",
+   "verified": true,
+   "type": "theory",
+   "practices": [
+    "mindfulness-program"
+   ],
+   "modalities": [
+    "none"
+   ],
+   "topics": [
+    "definitions",
+    "self-regulation-of-attention",
+    "acceptance"
+   ],
+   "summary": "Proposes an operational definition with two parts: self-regulation of attention to present experience, and an attitude of curiosity, openness and acceptance. Still the starting point for many measures and study designs.",
+   "link": "https://doi.org/10.1093/clipsy.bph077"
+  },
+  {
+   "id": "jha-2007-attention-subsystems",
+   "title": "Mindfulness training modifies subsystems of attention",
+   "authors": "Jha AP, et al.",
+   "year": 2007,
+   "venue": "Cognitive, Affective, & Behavioral Neuroscience",
+   "doi": "10.3758/CABN.7.2.109",
+   "verified": true,
+   "type": "empirical",
+   "practices": [
+    "mindfulness-program",
+    "focused-attention"
+   ],
+   "modalities": [
+    "behavior"
+   ],
+   "topics": [
+    "attention-network-test",
+    "alerting",
+    "orienting",
+    "retreat"
+   ],
+   "summary": "Compared an eight-week MBSR course with a one-month intensive retreat on the Attention Network Test. MBSR improved orienting and the retreat improved alerting, suggesting that different amounts of practice train different parts of attention.",
+   "link": "https://doi.org/10.3758/CABN.7.2.109"
+  },
+  {
+   "id": "jha-2010-working-memory",
+   "title": "Examining the protective effects of mindfulness training on working memory capacity and affective experience",
+   "authors": "Jha AP, et al.",
+   "year": 2010,
+   "venue": "Emotion",
+   "doi": "10.1037/a0018438",
+   "verified": true,
+   "type": "empirical",
+   "practices": [
+    "mindfulness-program"
+   ],
+   "modalities": [
+    "behavior"
+   ],
+   "topics": [
+    "working-memory",
+    "stress",
+    "military",
+    "practice-time"
+   ],
+   "summary": "In military cohorts before deployment, participants who practised more kept their working memory capacity and reported less negative affect, while those who practised little declined. Practice time was not randomised.",
+   "link": "https://doi.org/10.1037/a0018438"
+  },
+  {
+   "id": "maclean-2010-shamatha",
+   "title": "Intensive Meditation Training Improves Perceptual Discrimination and Sustained Attention",
+   "authors": "MacLean KA, et al.",
+   "year": 2010,
+   "venue": "Psychological Science",
+   "doi": "10.1177/0956797610371339",
+   "verified": true,
+   "type": "empirical",
+   "practices": [
+    "focused-attention"
+   ],
+   "modalities": [
+    "behavior"
+   ],
+   "topics": [
+    "sustained-attention",
+    "vigilance",
+    "retreat",
+    "shamatha-project"
+   ],
+   "summary": "Three months of intensive shamatha (calm-abiding) practice improved visual discrimination and sustained attention compared with a wait-list group, who later showed similar gains after their own retreat.",
+   "link": "https://doi.org/10.1177/0956797610371339"
+  },
+  {
+   "id": "zeidan-2010-brief-training",
+   "title": "Mindfulness meditation improves cognition: Evidence of brief mental training",
+   "authors": "Zeidan F, et al.",
+   "year": 2010,
+   "venue": "Consciousness and Cognition",
+   "doi": "10.1016/j.concog.2010.03.014",
+   "verified": true,
+   "type": "empirical",
+   "practices": [
+    "mindfulness-program",
+    "focused-attention"
+   ],
+   "modalities": [
+    "behavior"
+   ],
+   "topics": [
+    "brief-training",
+    "working-memory",
+    "executive-function",
+    "active-control"
+   ],
+   "summary": "Four short sessions of mindfulness training improved working memory, executive function and visuospatial processing compared with listening to an audiobook. Small sample; often cited for brief-training effects.",
+   "link": "https://doi.org/10.1016/j.concog.2010.03.014"
+  },
+  {
+   "id": "chiesa-2011-cognition-review",
+   "title": "Does mindfulness training improve cognitive abilities? A systematic review of neuropsychological findings",
+   "authors": "Chiesa A, et al.",
+   "year": 2011,
+   "venue": "Clinical Psychology Review",
+   "doi": "10.1016/j.cpr.2010.11.003",
+   "verified": true,
+   "type": "review",
+   "practices": [
+    "mindfulness-program",
+    "mixed"
+   ],
+   "modalities": [
+    "behavior"
+   ],
+   "topics": [
+    "cognition",
+    "attention",
+    "memory",
+    "executive-function",
+    "systematic-review"
+   ],
+   "summary": "Systematic review of neuropsychological outcomes. Early training was linked mainly to selective and executive attention, later training to sustained, unfocused attention; evidence on memory and executive function was limited and methodologically weak.",
+   "link": "https://doi.org/10.1016/j.cpr.2010.11.003"
+  },
+  {
+   "id": "lutz-2009-attentional-stability",
+   "title": "Mental Training Enhances Attentional Stability: Neural and Behavioral Evidence",
+   "authors": "Lutz A, et al.",
+   "year": 2009,
+   "venue": "The Journal of Neuroscience",
+   "doi": "10.1523/JNEUROSCI.1614-09.2009",
+   "verified": true,
+   "type": "empirical",
+   "practices": [
+    "focused-attention",
+    "open-monitoring"
+   ],
+   "modalities": [
+    "EEG",
+    "behavior"
+   ],
+   "topics": [
+    "sustained-attention",
+    "reaction-time-variability",
+    "theta",
+    "retreat"
+   ],
+   "summary": "After three months of intensive meditation, practitioners showed less trial-to-trial variability in reaction times and more consistent theta-phase responses to target tones, read as more stable attention.",
+   "link": "https://doi.org/10.1523/JNEUROSCI.1614-09.2009"
+  },
+  {
+   "id": "moore-2009-cognitive-flexibility",
+   "title": "Meditation, mindfulness and cognitive flexibility",
+   "authors": "Moore A, et al.",
+   "year": 2009,
+   "venue": "Consciousness and Cognition",
+   "doi": "10.1016/j.concog.2008.12.008",
+   "verified": true,
+   "type": "empirical",
+   "practices": [
+    "mixed"
+   ],
+   "modalities": [
+    "behavior"
+   ],
+   "topics": [
+    "cognitive-flexibility",
+    "Stroop",
+    "cross-sectional"
+   ],
+   "summary": "Meditators outperformed non-meditators on Stroop and d2 attention tasks, and self-reported mindfulness tracked attentional performance. Cross-sectional, so it cannot show cause.",
+   "link": "https://doi.org/10.1016/j.concog.2008.12.008"
+  },
+  {
+   "id": "sedlmeier-2012-psychological-meta",
+   "title": "The psychological effects of meditation: A meta-analysis",
+   "authors": "Sedlmeier P, et al.",
+   "year": 2012,
+   "venue": "Psychological Bulletin",
+   "doi": "10.1037/a0028168",
+   "verified": true,
+   "type": "meta-analysis",
+   "practices": [
+    "mixed",
+    "mindfulness-program",
+    "mantra"
+   ],
+   "modalities": [
+    "behavior"
+   ],
+   "topics": [
+    "meta-analysis",
+    "non-clinical",
+    "emotion",
+    "cognition",
+    "practice-comparison"
+   ],
+   "summary": "Meta-analysis of psychological effects in healthy samples. Finds a medium average effect, strongest for emotional and relationship measures, with differences between kinds of meditation and a call for better theory.",
+   "link": "https://doi.org/10.1037/a0028168"
+  },
+  {
+   "id": "gross-1998-emotion-regulation",
+   "title": "The Emerging Field of Emotion Regulation: An Integrative Review",
+   "authors": "Gross JJ",
+   "year": 1998,
+   "venue": "Review of General Psychology",
+   "doi": "10.1037/1089-2680.2.3.271",
+   "verified": true,
+   "type": "theory",
+   "practices": [
+    "none"
+   ],
+   "modalities": [
+    "none"
+   ],
+   "topics": [
+    "emotion-regulation",
+    "process-model",
+    "reappraisal",
+    "suppression",
+    "background"
+   ],
+   "summary": "Defines emotion regulation and the process model (situation selection and modification, attention, cognitive change, response modulation). The framework most meditation studies use to say where their effects act.",
+   "link": "https://doi.org/10.1037/1089-2680.2.3.271"
+  },
+  {
+   "id": "chambers-2009-mindful-emotion-regulation",
+   "title": "Mindful emotion regulation: An integrative review",
+   "authors": "Chambers R, et al.",
+   "year": 2009,
+   "venue": "Clinical Psychology Review",
+   "doi": "10.1016/j.cpr.2009.06.005",
+   "verified": true,
+   "type": "review",
+   "practices": [
+    "mindfulness-program"
+   ],
+   "modalities": [
+    "behavior",
+    "fMRI"
+   ],
+   "topics": [
+    "emotion-regulation",
+    "acceptance",
+    "clinical"
+   ],
+   "summary": "Contrasts mindful emotion regulation (noticing and accepting experience) with strategies that change or suppress emotion, and reviews the early clinical and neural evidence.",
+   "link": "https://doi.org/10.1016/j.cpr.2009.06.005"
+  },
+  {
+   "id": "creswell-2007-affect-labeling",
+   "title": "Neural Correlates of Dispositional Mindfulness During Affect Labeling",
+   "authors": "Creswell JD, et al.",
+   "year": 2007,
+   "venue": "Psychosomatic Medicine",
+   "doi": "10.1097/PSY.0b013e3180f6171f",
+   "verified": true,
+   "type": "empirical",
+   "practices": [
+    "none"
+   ],
+   "modalities": [
+    "fMRI"
+   ],
+   "topics": [
+    "trait-mindfulness",
+    "affect-labeling",
+    "amygdala",
+    "prefrontal"
+   ],
+   "summary": "People higher in trait mindfulness showed more prefrontal activity and less amygdala response when naming the emotion in faces. A trait correlation, not a training effect.",
+   "link": "https://doi.org/10.1097/PSY.0b013e3180f6171f"
+  },
+  {
+   "id": "goldin-2010-mbsr-social-anxiety",
+   "title": "Effects of mindfulness-based stress reduction (MBSR) on emotion regulation in social anxiety disorder",
+   "authors": "Goldin PR, et al.",
+   "year": 2010,
+   "venue": "Emotion",
+   "doi": "10.1037/a0018441",
+   "verified": true,
+   "type": "empirical",
+   "practices": [
+    "mindfulness-program"
+   ],
+   "modalities": [
+    "fMRI"
+   ],
+   "topics": [
+    "emotion-regulation",
+    "social-anxiety",
+    "amygdala",
+    "clinical",
+    "uncontrolled"
+   ],
+   "summary": "In patients with social anxiety disorder, MBSR was followed by less negative emotion and amygdala activity, and more attention-related activity, during breath focus on negative self-beliefs. Pre–post design without a control group.",
+   "link": "https://doi.org/10.1037/a0018441"
+  },
+  {
+   "id": "taylor-2011-emotional-pictures",
+   "title": "Impact of mindfulness on the neural responses to emotional pictures in experienced and beginner meditators",
+   "authors": "Taylor VA, et al.",
+   "year": 2011,
+   "venue": "NeuroImage",
+   "doi": "10.1016/j.neuroimage.2011.06.001",
+   "verified": true,
+   "type": "empirical",
+   "practices": [
+    "open-monitoring"
+   ],
+   "modalities": [
+    "fMRI"
+   ],
+   "topics": [
+    "emotion-regulation",
+    "expertise",
+    "amygdala",
+    "default-mode-network"
+   ],
+   "summary": "Experienced and beginner meditators viewed emotional pictures mindfully or normally. Mindful viewing lowered emotional intensity in both groups, through different brain changes in beginners and experts.",
+   "link": "https://doi.org/10.1016/j.neuroimage.2011.06.001"
+  },
+  {
+   "id": "desbordes-2012-amygdala",
+   "title": "Effects of mindful-attention and compassion meditation training on amygdala response to emotional stimuli in an ordinary, non-meditative state",
+   "authors": "Desbordes G, et al.",
+   "year": 2012,
+   "venue": "Frontiers in Human Neuroscience",
+   "doi": "10.3389/fnhum.2012.00292",
+   "verified": true,
+   "type": "empirical",
+   "practices": [
+    "focused-attention",
+    "compassion"
+   ],
+   "modalities": [
+    "fMRI"
+   ],
+   "topics": [
+    "amygdala",
+    "trait-effects",
+    "compassion",
+    "active-control"
+   ],
+   "summary": "Eight weeks of mindful-attention training reduced amygdala responses to emotional images even when participants were not meditating; compassion training showed a different pattern. Tests whether effects persist outside practice.",
+   "link": "https://doi.org/10.3389/fnhum.2012.00292"
+  },
+  {
+   "id": "kral-2018-amygdala",
+   "title": "Impact of short- and long-term mindfulness meditation training on amygdala reactivity to emotional stimuli",
+   "authors": "Kral TRA, et al.",
+   "year": 2018,
+   "venue": "NeuroImage",
+   "doi": "10.1016/j.neuroimage.2018.07.013",
+   "verified": true,
+   "type": "empirical",
+   "practices": [
+    "mindfulness-program",
+    "mixed"
+   ],
+   "modalities": [
+    "fMRI"
+   ],
+   "topics": [
+    "amygdala",
+    "long-term-practitioners",
+    "MBSR",
+    "active-control",
+    "connectivity"
+   ],
+   "summary": "Long-term meditators and an MBSR course (compared with an active control) were associated with lower amygdala reactivity to emotional pictures, and MBSR with stronger amygdala–prefrontal connectivity. Effects were modest.",
+   "link": "https://doi.org/10.1016/j.neuroimage.2018.07.013"
+  },
+  {
+   "id": "guendelman-2017-emotion-regulation-review",
+   "title": "Mindfulness and Emotion Regulation: Insights from Neurobiological, Psychological, and Clinical Studies",
+   "authors": "Guendelman S, et al.",
+   "year": 2017,
+   "venue": "Frontiers in Psychology",
+   "doi": "10.3389/fpsyg.2017.00220",
+   "verified": true,
+   "type": "review",
+   "practices": [
+    "mindfulness-program",
+    "mixed"
+   ],
+   "modalities": [
+    "fMRI",
+    "behavior"
+   ],
+   "topics": [
+    "emotion-regulation",
+    "mechanisms",
+    "clinical"
+   ],
+   "summary": "Integrative review of how mindfulness may regulate emotion through attention, cognitive and acceptance-based routes, linking neural, psychological and clinical findings.",
+   "link": "https://doi.org/10.3389/fpsyg.2017.00220"
+  },
+  {
+   "id": "kakumanu-2018-vipassana-eeg",
+   "title": "Dissociating meditation proficiency and experience dependent EEG changes during traditional Vipassana meditation practice",
+   "authors": "Kakumanu RJ, et al.",
+   "year": 2018,
+   "venue": "Biological Psychology",
+   "doi": "10.1016/j.biopsycho.2018.03.004",
+   "verified": true,
+   "type": "empirical",
+   "practices": [
+    "open-monitoring"
+   ],
+   "modalities": [
+    "EEG"
+   ],
+   "topics": [
+    "vipassana",
+    "expertise",
+    "proficiency",
+    "spectral-power"
+   ],
+   "traditions": [
+    "vipassana"
+   ],
+   "region": [
+    "india"
+   ],
+   "summary": "EEG from Vipassana practitioners of the S. N. Goenka tradition, separating changes linked to proficiency in the practice from changes linked to accumulated practice hours.",
+   "link": "https://doi.org/10.1016/j.biopsycho.2018.03.004"
+  },
+  {
+   "id": "kakumanu-2019-vipassana-p3",
+   "title": "State-trait influences of Vipassana meditation practice on P3 EEG dynamics",
+   "authors": "Kakumanu RJ, et al.",
+   "year": 2019,
+   "venue": "Progress in Brain Research",
+   "doi": "10.1016/bs.pbr.2018.10.027",
+   "verified": true,
+   "type": "empirical",
+   "practices": [
+    "open-monitoring"
+   ],
+   "modalities": [
+    "EEG"
+   ],
+   "topics": [
+    "vipassana",
+    "P3",
+    "ERP",
+    "state-vs-trait",
+    "oddball"
+   ],
+   "traditions": [
+    "vipassana"
+   ],
+   "region": [
+    "india"
+   ],
+   "summary": "Examines state and trait effects of Vipassana practice on the P3 event-related potential in an auditory oddball task, in practitioners of the Goenka tradition.",
+   "link": "https://doi.org/10.1016/bs.pbr.2018.10.027"
+  },
+  {
+   "id": "nair-2017-just-a-minute",
+   "title": "Just a minute meditation: Rapid voluntary conscious state shifts in long term meditators",
+   "authors": "Nair AK, et al.",
+   "year": 2017,
+   "venue": "Consciousness and Cognition",
+   "doi": "10.1016/j.concog.2017.06.002",
+   "verified": true,
+   "type": "empirical",
+   "practices": [
+    "mixed"
+   ],
+   "modalities": [
+    "EEG"
+   ],
+   "topics": [
+    "state-shifts",
+    "long-term-practitioners",
+    "brief-blocks"
+   ],
+   "region": [
+    "india"
+   ],
+   "summary": "Tests whether long-term meditators can enter a meditative state within about a minute on instruction, comparing their EEG with controls across short alternating rest and meditation blocks.",
+   "link": "https://doi.org/10.1016/j.concog.2017.06.002"
+  },
+  {
+   "id": "telles-2010-om",
+   "title": "Meditation on OM: Relevance from ancient texts and contemporary science",
+   "authors": "Telles S, et al.",
+   "year": 2010,
+   "venue": "International Journal of Yoga",
+   "doi": "10.4103/0973-6131.66771",
+   "verified": true,
+   "type": "review",
+   "practices": [
+    "mantra"
+   ],
+   "modalities": [
+    "physiology"
+   ],
+   "topics": [
+    "OM",
+    "mantra",
+    "classical-texts"
+   ],
+   "traditions": [
+    "om-mantra"
+   ],
+   "region": [
+    "india"
+   ],
+   "summary": "Reads descriptions of OM in classical Indian texts alongside physiological studies of OM meditation and chanting.",
+   "link": "https://doi.org/10.4103/0973-6131.66771"
+  },
+  {
+   "id": "kalyani-2011-om-fmri",
+   "title": "Neurohemodynamic correlates of 'OM' chanting: A pilot functional magnetic resonance imaging study",
+   "authors": "Kalyani BG, et al.",
+   "year": 2011,
+   "venue": "International Journal of Yoga",
+   "doi": "10.4103/0973-6131.78171",
+   "verified": true,
+   "type": "empirical",
+   "practices": [
+    "mantra"
+   ],
+   "modalities": [
+    "fMRI"
+   ],
+   "topics": [
+    "OM",
+    "chanting",
+    "limbic",
+    "pilot"
+   ],
+   "traditions": [
+    "om-mantra"
+   ],
+   "region": [
+    "india"
+   ],
+   "summary": "Pilot fMRI study: audible OM chanting, compared with a control sound, was associated with reduced activity in limbic regions. Small sample; a starting point, not a firm result.",
+   "link": "https://doi.org/10.4103/0973-6131.78171"
+  },
+  {
+   "id": "desai-2015-yoga-eeg-review",
+   "title": "Effects of yoga on brain waves and structural activation: A review",
+   "authors": "Desai R, et al.",
+   "year": 2015,
+   "venue": "Complementary Therapies in Clinical Practice",
+   "doi": "10.1016/j.ctcp.2015.02.002",
+   "verified": true,
+   "type": "review",
+   "practices": [
+    "yoga",
+    "mixed"
+   ],
+   "modalities": [
+    "EEG",
+    "fMRI"
+   ],
+   "topics": [
+    "yoga",
+    "EEG",
+    "neuroimaging",
+    "narrative-review"
+   ],
+   "traditions": [
+    "yoga"
+   ],
+   "region": [
+    "india"
+   ],
+   "summary": "Narrative review of EEG and neuroimaging studies of yoga and meditation and the changes in brain rhythms and regional activity they report.",
+   "link": "https://doi.org/10.1016/j.ctcp.2015.02.002"
+  },
+  {
+   "id": "kjaer-2002-yoga-nidra",
+   "title": "Increased dopamine tone during meditation-induced change of consciousness",
+   "authors": "Kjaer TW, et al.",
+   "year": 2002,
+   "venue": "Cognitive Brain Research",
+   "doi": "10.1016/S0926-6410(01)00106-9",
+   "verified": true,
+   "type": "empirical",
+   "practices": [
+    "yoga"
+   ],
+   "modalities": [
+    "PET"
+   ],
+   "topics": [
+    "yoga-nidra",
+    "dopamine",
+    "striatum",
+    "raclopride"
+   ],
+   "traditions": [
+    "yoga-nidra"
+   ],
+   "summary": "PET with a dopamine tracer showed increased dopamine release in the ventral striatum during Yoga Nidra, together with a reduced desire for action. One of very few neurotransmitter studies of meditation.",
+   "link": "https://doi.org/10.1016/S0926-6410(01)00106-9"
+  },
+  {
+   "id": "brown-2005-sudarshan-kriya",
+   "title": "Sudarshan Kriya Yogic Breathing in the Treatment of Stress, Anxiety, and Depression: Part I—Neurophysiologic Model",
+   "authors": "Brown RP, et al.",
+   "year": 2005,
+   "venue": "The Journal of Alternative and Complementary Medicine",
+   "doi": "10.1089/acm.2005.11.189",
+   "verified": true,
+   "type": "theory",
+   "practices": [
+    "breathwork"
+   ],
+   "modalities": [
+    "physiology"
+   ],
+   "topics": [
+    "sudarshan-kriya",
+    "vagal",
+    "autonomic",
+    "stress"
+   ],
+   "traditions": [
+    "sudarshan-kriya",
+    "pranayama"
+   ],
+   "summary": "Proposes that Sudarshan Kriya yogic breathing affects stress and mood through vagal signalling and autonomic balance. A model to test, not an outcome study.",
+   "link": "https://doi.org/10.1089/acm.2005.11.189"
+  },
+  {
+   "id": "zope-2013-sudarshan-kriya",
+   "title": "Sudarshan kriya yoga: Breathing for health",
+   "authors": "Zope SA, et al.",
+   "year": 2013,
+   "venue": "International Journal of Yoga",
+   "doi": "10.4103/0973-6131.105935",
+   "verified": true,
+   "type": "review",
+   "practices": [
+    "breathwork"
+   ],
+   "modalities": [
+    "physiology",
+    "behavior"
+   ],
+   "topics": [
+    "sudarshan-kriya",
+    "stress",
+    "depression",
+    "narrative-review"
+   ],
+   "traditions": [
+    "sudarshan-kriya",
+    "pranayama"
+   ],
+   "region": [
+    "india"
+   ],
+   "summary": "Overview of Sudarshan Kriya Yoga and studies of its effects on stress, anxiety, depression and physiological markers.",
+   "link": "https://doi.org/10.4103/0973-6131.105935"
+  },
+  {
+   "id": "thimmapuram-2017-heartfulness",
+   "title": "Effect of heartfulness meditation on burnout, emotional wellness, and telomere length in health care professionals",
+   "authors": "Thimmapuram J, et al.",
+   "year": 2017,
+   "venue": "Journal of Community Hospital Internal Medicine Perspectives",
+   "doi": "10.1080/20009666.2016.1270806",
+   "verified": true,
+   "type": "empirical",
+   "practices": [
+    "focused-attention"
+   ],
+   "modalities": [
+    "physiology",
+    "behavior"
+   ],
+   "topics": [
+    "heartfulness",
+    "burnout",
+    "telomeres",
+    "health-care-workers",
+    "non-randomised"
+   ],
+   "traditions": [
+    "heartfulness"
+   ],
+   "summary": "Health-care workers who practised Heartfulness meditation for twelve weeks reported less burnout than a comparison group; telomere length was an exploratory outcome. Not randomised.",
+   "link": "https://doi.org/10.1080/20009666.2016.1270806"
+  },
+  {
+   "id": "gothe-2019-yoga-brain",
+   "title": "Yoga Effects on Brain Health: A Systematic Review of the Current Literature",
+   "authors": "Gothe NP, et al.",
+   "year": 2019,
+   "venue": "Brain Plasticity",
+   "doi": "10.3233/BPL-190084",
+   "verified": true,
+   "type": "review",
+   "practices": [
+    "yoga"
+   ],
+   "modalities": [
+    "sMRI",
+    "fMRI"
+   ],
+   "topics": [
+    "yoga",
+    "hippocampus",
+    "prefrontal",
+    "default-mode-network",
+    "systematic-review"
+   ],
+   "traditions": [
+    "yoga"
+   ],
+   "summary": "Systematic review of neuroimaging studies of yoga, which report differences in the hippocampus, amygdala, prefrontal and cingulate cortex and default mode network, mostly from small studies.",
+   "link": "https://doi.org/10.3233/BPL-190084"
+  },
+  {
+   "id": "bhasin-2013-relaxation-response",
+   "title": "Relaxation Response Induces Temporal Transcriptome Changes in Energy Metabolism, Insulin Secretion and Inflammatory Pathways",
+   "authors": "Bhasin MK, et al.",
+   "year": 2013,
+   "venue": "PLoS ONE",
+   "doi": "10.1371/journal.pone.0062817",
+   "verified": true,
+   "type": "empirical",
+   "practices": [
+    "mixed"
+   ],
+   "modalities": [
+    "physiology"
+   ],
+   "topics": [
+    "gene-expression",
+    "inflammation",
+    "relaxation-response",
+    "long-term-practitioners"
+   ],
+   "summary": "Relaxation-response practice changed gene expression in blood, raising energy-metabolism pathways and lowering inflammatory ones, in novices after eight weeks and in long-term practitioners.",
+   "link": "https://doi.org/10.1371/journal.pone.0062817"
+  },
+  {
+   "id": "davidson-2015-methodological-issues",
+   "title": "Conceptual and methodological issues in research on mindfulness and meditation",
+   "authors": "Davidson RJ, et al.",
+   "year": 2015,
+   "venue": "American Psychologist",
+   "doi": "10.1037/a0039512",
+   "verified": true,
+   "type": "review",
+   "practices": [
+    "mindfulness-program",
+    "mixed"
+   ],
+   "modalities": [
+    "none"
+   ],
+   "topics": [
+    "methodology",
+    "definitions",
+    "controls",
+    "self-report",
+    "adverse-effects"
+   ],
+   "summary": "Sets out the main conceptual and methodological problems: definitions, self-report measures, control conditions, mechanisms and adverse effects. Essential before designing a study.",
+   "link": "https://doi.org/10.1037/a0039512"
+  },
+  {
+   "id": "maccoon-2012-active-control",
+   "title": "The validation of an active control intervention for Mindfulness Based Stress Reduction (MBSR)",
+   "authors": "MacCoon DG, et al.",
+   "year": 2012,
+   "venue": "Behaviour Research and Therapy",
+   "doi": "10.1016/j.brat.2011.10.011",
+   "verified": true,
+   "type": "methods",
+   "practices": [
+    "mindfulness-program"
+   ],
+   "modalities": [
+    "behavior"
+   ],
+   "topics": [
+    "active-control",
+    "health-enhancement-program",
+    "study-design"
+   ],
+   "summary": "Builds and validates the Health Enhancement Program, an active control matched to MBSR on everything except mindfulness practice, so that effects can be attributed to mindfulness.",
+   "link": "https://doi.org/10.1016/j.brat.2011.10.011"
+  },
+  {
+   "id": "dimidjian-2015-clinical-science",
+   "title": "Prospects for a clinical science of mindfulness-based intervention",
+   "authors": "Dimidjian S, et al.",
+   "year": 2015,
+   "venue": "American Psychologist",
+   "doi": "10.1037/a0039589",
+   "verified": true,
+   "type": "review",
+   "practices": [
+    "mindfulness-program"
+   ],
+   "modalities": [
+    "none"
+   ],
+   "topics": [
+    "methodology",
+    "stage-model",
+    "clinical-trials",
+    "implementation"
+   ],
+   "summary": "Proposes a stage model for developing and testing mindfulness-based interventions, from basic science through efficacy trials to implementation.",
+   "link": "https://doi.org/10.1037/a0039589"
+  },
+  {
+   "id": "britton-2019-middle-way",
+   "title": "Can mindfulness be too much of a good thing? The value of a middle way",
+   "authors": "Britton WB",
+   "year": 2019,
+   "venue": "Current Opinion in Psychology",
+   "doi": "10.1016/j.copsyc.2018.12.011",
+   "verified": true,
+   "type": "review",
+   "practices": [
+    "mindfulness-program",
+    "mixed"
+   ],
+   "modalities": [
+    "none"
+   ],
+   "topics": [
+    "adverse-effects",
+    "inverted-u",
+    "non-linear",
+    "dose"
+   ],
+   "summary": "Argues that effects of mindfulness can be non-linear, so more practice is not always better, and that studies should measure possible harms.",
+   "link": "https://doi.org/10.1016/j.copsyc.2018.12.011"
+  },
+  {
+   "id": "lindahl-2017-challenges",
+   "title": "The varieties of contemplative experience: A mixed-methods study of meditation-related challenges in Western Buddhists",
+   "authors": "Lindahl JR, et al.",
+   "year": 2017,
+   "venue": "PLOS ONE",
+   "doi": "10.1371/journal.pone.0176239",
+   "verified": true,
+   "type": "empirical",
+   "practices": [
+    "mixed"
+   ],
+   "modalities": [
+    "behavior"
+   ],
+   "topics": [
+    "adverse-effects",
+    "qualitative",
+    "phenomenology",
+    "interviews"
+   ],
+   "summary": "Interviews with 60 Western Buddhist practitioners and teachers documented a wide range of difficult meditation experiences, from anxiety to changes in the sense of self, and what shaped them.",
+   "link": "https://doi.org/10.1371/journal.pone.0176239"
+  },
+  {
+   "id": "baer-2006-ffmq",
+   "title": "Using Self-Report Assessment Methods to Explore Facets of Mindfulness",
+   "authors": "Baer RA, et al.",
+   "year": 2006,
+   "venue": "Assessment",
+   "doi": "10.1177/1073191105283504",
+   "verified": true,
+   "type": "methods",
+   "practices": [
+    "none"
+   ],
+   "modalities": [
+    "behavior"
+   ],
+   "topics": [
+    "questionnaire",
+    "FFMQ",
+    "trait-mindfulness",
+    "psychometrics"
+   ],
+   "summary": "Factor analysis of five mindfulness questionnaires yielded five facets (observing, describing, acting with awareness, non-judging, non-reactivity): the basis of the Five Facet Mindfulness Questionnaire.",
+   "link": "https://doi.org/10.1177/1073191105283504"
+  },
+  {
+   "id": "petitmengin-2006-second-person",
+   "title": "Describing one's subjective experience in the second person: An interview method for the science of consciousness",
+   "authors": "Petitmengin C",
+   "year": 2006,
+   "venue": "Phenomenology and the Cognitive Sciences",
+   "doi": "10.1007/s11097-006-9022-2",
+   "verified": true,
+   "type": "methods",
+   "practices": [
+    "none"
+   ],
+   "modalities": [
+    "behavior"
+   ],
+   "topics": [
+    "micro-phenomenology",
+    "interviews",
+    "first-person-methods"
+   ],
+   "summary": "Describes a second-person interview method, later called micro-phenomenology, for eliciting precise descriptions of lived experience that can be paired with neural data.",
+   "link": "https://doi.org/10.1007/s11097-006-9022-2"
+  },
+  {
+   "id": "button-2013-power-failure",
+   "title": "Power failure: why small sample size undermines the reliability of neuroscience",
+   "authors": "Button KS, et al.",
+   "year": 2013,
+   "venue": "Nature Reviews Neuroscience",
+   "doi": "10.1038/nrn3475",
+   "verified": true,
+   "type": "methods",
+   "practices": [
+    "none"
+   ],
+   "modalities": [
+    "none"
+   ],
+   "topics": [
+    "statistical-power",
+    "sample-size",
+    "replication"
+   ],
+   "summary": "Shows that typical neuroscience studies have low statistical power, which inflates effect sizes and lowers the chance that a significant finding is true. Directly relevant to small meditation studies.",
+   "link": "https://doi.org/10.1038/nrn3475"
+  },
+  {
+   "id": "nosek-2018-preregistration",
+   "title": "The preregistration revolution",
+   "authors": "Nosek BA, et al.",
+   "year": 2018,
+   "venue": "PNAS",
+   "doi": "10.1073/pnas.1708274114",
+   "verified": true,
+   "type": "methods",
+   "practices": [
+    "none"
+   ],
+   "modalities": [
+    "none"
+   ],
+   "topics": [
+    "preregistration",
+    "open-science",
+    "confirmatory-vs-exploratory"
+   ],
+   "summary": "Explains how writing down hypotheses and analysis plans before seeing data separates confirmatory from exploratory research, and how to do it in practice.",
+   "link": "https://doi.org/10.1073/pnas.1708274114"
+  },
+  {
+   "id": "keil-2014-eeg-guidelines",
+   "title": "Committee report: Publication guidelines and recommendations for studies using electroencephalography and magnetoencephalography",
+   "authors": "Keil A, et al.",
+   "year": 2014,
+   "venue": "Psychophysiology",
+   "doi": "10.1111/psyp.12147",
+   "verified": true,
+   "type": "methods",
+   "practices": [
+    "none"
+   ],
+   "modalities": [
+    "EEG",
+    "MEG"
+   ],
+   "topics": [
+    "reporting-guidelines",
+    "EEG",
+    "MEG",
+    "preprocessing",
+    "statistics"
+   ],
+   "summary": "Society for Psychophysiological Research guidelines on recording, preprocessing, analysing and reporting EEG and MEG studies. A checklist for any EEG meditation paper.",
+   "link": "https://doi.org/10.1111/psyp.12147"
+  },
+  {
+   "id": "poldrack-2017-scanning-horizon",
+   "title": "Scanning the horizon: towards transparent and reproducible neuroimaging research",
+   "authors": "Poldrack RA, et al.",
+   "year": 2017,
+   "venue": "Nature Reviews Neuroscience",
+   "doi": "10.1038/nrn.2016.167",
+   "verified": true,
+   "type": "methods",
+   "practices": [
+    "none"
+   ],
+   "modalities": [
+    "fMRI"
+   ],
+   "topics": [
+    "reproducibility",
+    "power",
+    "analytic-flexibility",
+    "open-science"
+   ],
+   "summary": "Reviews threats to reproducibility in neuroimaging, such as low power, flexible analysis and multiple comparisons, with practical fixes.",
+   "link": "https://doi.org/10.1038/nrn.2016.167"
+  },
+  {
+   "id": "biswal-1995-resting-state",
+   "title": "Functional connectivity in the motor cortex of resting human brain using echo-planar MRI",
+   "authors": "Biswal B, et al.",
+   "year": 1995,
+   "venue": "Magnetic Resonance in Medicine",
+   "doi": "10.1002/mrm.1910340409",
+   "verified": true,
+   "type": "empirical",
+   "practices": [
+    "none"
+   ],
+   "modalities": [
+    "fMRI"
+   ],
+   "topics": [
+    "resting-state",
+    "functional-connectivity",
+    "background"
+   ],
+   "summary": "Found that slow fluctuations in the resting fMRI signal are correlated across motor regions: the founding observation of resting-state functional connectivity, used in most meditation connectivity studies.",
+   "link": "https://doi.org/10.1002/mrm.1910340409"
+  },
+  {
+   "id": "menon-2010-salience-network",
+   "title": "Saliency, switching, attention and control: a network model of insula function",
+   "authors": "Menon V, et al.",
+   "year": 2010,
+   "venue": "Brain Structure and Function",
+   "doi": "10.1007/s00429-010-0262-0",
+   "verified": true,
+   "type": "theory",
+   "practices": [
+    "none"
+   ],
+   "modalities": [
+    "fMRI"
+   ],
+   "topics": [
+    "salience-network",
+    "insula",
+    "network-switching",
+    "background"
+   ],
+   "summary": "Network model in which the insula detects salient events and switches between the default mode and executive networks. Often used to interpret the moment a meditator notices that the mind has wandered.",
+   "link": "https://doi.org/10.1007/s00429-010-0262-0"
   }
  ],
  "datasets": [
@@ -2440,6 +3603,18 @@
    "description": "Scientific paper embeddings trained on citation triplets; a heavier but stronger alternative encoder.",
    "url": "https://github.com/allenai/SPECTER2",
    "paper": "singh-2022-scirepeval"
+  },
+  {
+   "id": "psychopy",
+   "name": "PsychoPy",
+   "category": "experiment",
+   "modality": [
+    "behavior",
+    "EEG"
+   ],
+   "language": "Python",
+   "description": "Open-source software for building and running behavioural experiments with precise timing, with a graphical builder for people new to coding. Sends event markers to EEG.",
+   "url": "https://psychopy.org/"
   }
  ],
  "databases": [
@@ -2451,7 +3626,7 @@
    "coverage": "40M+ life-science records, ~8M full texts",
    "api": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
    "url": "https://europepmc.org",
-   "notes": "No key needed. resultType=core returns abstracts, MeSH terms and licence info. Used by the finder's live search and the corpus builder.\n"
+   "notes": "No key needed. resultType=core returns abstracts, MeSH terms and licence info. Used by the finder's live search and the corpus builder."
   },
   {
    "id": "openalex",
@@ -2461,7 +3636,7 @@
    "coverage": "250M+ works, CC0 metadata and citation graph",
    "api": "https://api.openalex.org",
    "url": "https://openalex.org",
-   "notes": "Since 13 Feb 2026 the API needs a free key (about $1/day of free usage; keyless is a small demo quota). Abstracts come as an inverted index. Best for citation pairs. Bulk snapshot remains free on S3.\n"
+   "notes": "Since 13 Feb 2026 the API needs a free key (about $1/day of free usage; keyless is a small demo quota). Abstracts come as an inverted index. Best for citation pairs. Bulk snapshot remains free on S3."
   },
   {
    "id": "semantic-scholar",
@@ -2471,7 +3646,7 @@
    "coverage": "200M+ papers, citations, SPECTER embeddings",
    "api": "https://api.semanticscholar.org",
    "url": "https://www.semanticscholar.org",
-   "notes": "Recommendations endpoint suggests recent papers from positive/negative seed papers. Low anonymous rate limits; request a key for heavy use.\n"
+   "notes": "Recommendations endpoint suggests recent papers from positive/negative seed papers. Low anonymous rate limits; request a key for heavy use."
   },
   {
    "id": "pubmed",
@@ -2557,6 +3732,26 @@
    "coverage": "30,000+ studies with activation coordinates",
    "url": "https://compose.neurosynth.org",
    "notes": "Basis for custom meta-analyses of meditation fMRI."
+  },
+  {
+   "id": "researchrabbit",
+   "name": "ResearchRabbit",
+   "kind": "literature",
+   "auth": "account",
+   "url": "https://www.researchrabbit.ai/",
+   "notes": "Free literature-mapping tool: build collections and follow earlier, later and similar work through the citation graph. This site's collection and earlier/later work follow the same idea for contemplative neuroscience."
+  },
+  {
+   "id": "shodhganga",
+   "name": "Shodhganga",
+   "kind": "literature",
+   "auth": "none",
+   "region": [
+    "india"
+   ],
+   "coverage": "PhD theses from Indian universities",
+   "url": "https://shodhganga.inflibnet.ac.in/",
+   "notes": "INFLIBNET's open repository of Indian PhD theses, including theses written in Hindi and other Indian languages. Much Indian research on yoga, pranayama and meditation appears here and never reaches international journals."
   }
  ],
  "organizations": [
@@ -2613,7 +3808,7 @@
    "name": "Mind & Life Institute",
    "kind": "funder",
    "location": "Charlottesville, USA",
-   "focus": "Founded 1991. Summer Research Institute and research grants (Varela and others, up to $25,000) for early-career researchers who attended the Summer Research Institute.\n",
+   "focus": "Founded 1991. Summer Research Institute and research grants (Varela and others, up to $25,000) for early-career researchers who attended the Summer Research Institute.",
    "url": "https://www.mindandlife.org/grants/"
   },
   {
@@ -2647,11 +3842,45 @@
    "location": "International (online)",
    "focus": "Neurotech community, hackathons, EEG-ExPy; useful for BCI-flavoured meditation projects",
    "url": "https://neurotechx.com"
+  },
+  {
+   "id": "nimhans",
+   "name": "National Institute of Mental Health and Neurosciences (NIMHANS)",
+   "kind": "centre",
+   "location": "Bengaluru, India",
+   "region": [
+    "india"
+   ],
+   "focus": "National mental-health and neuroscience institute; its researchers have published EEG and fMRI studies of Vipassana, OM chanting and yoga.",
+   "url": "https://nimhans.ac.in/"
+  },
+  {
+   "id": "svyasa",
+   "name": "Swami Vivekananda Yoga Anusandhana Samsthana (S-VYASA)",
+   "kind": "centre",
+   "location": "Bengaluru, India",
+   "region": [
+    "india"
+   ],
+   "focus": "Yoga university with research programmes on yoga, pranayama and meditation.",
+   "url": "https://svyasa.edu.in/"
+  },
+  {
+   "id": "nbrc",
+   "name": "National Brain Research Centre (NBRC)",
+   "kind": "centre",
+   "location": "Manesar, India",
+   "region": [
+    "india"
+   ],
+   "focus": "India's national neuroscience institute; a place to train in neuroimaging and cognitive neuroscience methods.",
+   "url": "https://www.nbrc.ac.in/"
   }
  ],
  "concepts": [
   {
    "id": "focused-attention",
+   "group": "practice",
    "name": "Focused attention (FA)",
    "definition": "Holding attention on one object (often the breath), noticing when it drifts and bringing it back. The cycle of wandering, noticing and returning is itself a common study target.",
    "papers": [
@@ -2662,6 +3891,7 @@
   },
   {
    "id": "open-monitoring",
+   "group": "practice",
    "name": "Open monitoring (OM)",
    "definition": "Non-selective awareness of whatever arises, without fixing on an object. Vipassana and many \"open presence\" practices fall here.",
    "papers": [
@@ -2672,6 +3902,7 @@
   },
   {
    "id": "compassion",
+   "group": "practice",
    "name": "Compassion and loving-kindness",
    "definition": "Constructive practices that cultivate care for others' suffering or wishes for their well-being. Distinct in brain and behaviour from empathic distress.",
    "papers": [
@@ -2682,6 +3913,7 @@
   },
   {
    "id": "non-dual",
+   "group": "practice",
    "name": "Non-dual awareness",
    "definition": "Practices aiming at awareness without a felt split between observer and observed. Studied mostly in very experienced practitioners.",
    "papers": [
@@ -2691,6 +3923,7 @@
   },
   {
    "id": "mind-wandering",
+   "group": "cognition",
    "name": "Mind wandering",
    "definition": "Thought that drifts away from the current task. Meditation studies use it both as the thing being trained and as a control state.",
    "papers": [
@@ -2701,6 +3934,7 @@
   },
   {
    "id": "default-mode-network",
+   "group": "self",
    "name": "Default mode network (DMN)",
    "definition": "Medial prefrontal, posterior cingulate and parietal regions active during rest and self-related thought. Reduced DMN activity is one of the most reported meditation findings.",
    "papers": [
@@ -2711,6 +3945,7 @@
   },
   {
    "id": "neurophenomenology",
+   "group": "methods",
    "name": "Neurophenomenology",
    "definition": "Pairing careful first-person reports with neural data so experience constrains the analysis. Proposed by Varela in 1996; now central to advanced-meditation research.",
    "papers": [
@@ -2721,6 +3956,7 @@
   },
   {
    "id": "advanced-meditation",
+   "group": "practice",
    "name": "Advanced meditation (jhana, cessation)",
    "definition": "States and stages reported by highly experienced practitioners, such as the absorptions (jhanas) or cessation events where experience briefly stops. Usually studied with intensive sampling of one or a few adepts.",
    "papers": [
@@ -2732,6 +3968,7 @@
   },
   {
    "id": "predictive-processing",
+   "group": "theory",
    "name": "Predictive processing and active inference",
    "definition": "Frameworks in which the brain minimises prediction error. Meditation is modelled as changing the precision (confidence) given to predictions and sensations.",
    "papers": [
@@ -2741,6 +3978,7 @@
   },
   {
    "id": "aperiodic-activity",
+   "group": "methods",
    "name": "Aperiodic (1/f) EEG activity",
    "definition": "The broadband, non-oscillatory part of the power spectrum. Changes in it can masquerade as band-power changes, so newer analyses separate the two.",
    "papers": [
@@ -2750,6 +3988,7 @@
   },
   {
    "id": "state-vs-trait",
+   "group": "methods",
    "name": "State versus trait effects",
    "definition": "State effects occur during practice; trait effects persist outside it, e.g. at rest or in sleep. Long-term-practitioner studies try to separate them.",
    "papers": [
@@ -2759,6 +3998,7 @@
   },
   {
    "id": "active-control",
+   "group": "methods",
    "name": "Active control groups",
    "definition": "Comparison programmes matched for expectation and effort but without meditation (e.g. the Health Enhancement Program). Needed to attribute effects to meditation itself.",
    "papers": [
@@ -2768,6 +4008,7 @@
   },
   {
    "id": "attention-residue",
+   "group": "cognition",
    "name": "Attention residue",
    "definition": "Sophie Leroy's term for the part of attention that stays on a previous task after switching to a new one, lowering performance on the new task; it is larger when the first task is unfinished or will be resumed under time pressure. Cognitive psychology studies the same carryover as task-set inertia. Brief mindfulness practice may clear it, though evidence is still behavioural and there is little neuroimaging work yet.",
    "papers": [
@@ -2775,14 +4016,1243 @@
     "leroy-2018-tasks-interrupted",
     "kuo-2015-reset-task-set"
    ]
+  },
+  {
+   "id": "mindfulness",
+   "group": "practice",
+   "name": "Mindfulness (three meanings)",
+   "definition": "In research the word means three different things: a way of attending (present-moment attention with curiosity and acceptance), a trait measured by questionnaires, and structured courses such as MBSR. Check which one a paper means before comparing results.",
+   "papers": [
+    "bishop-2004-definition",
+    "kabat-zinn-1982-mbsr",
+    "baer-2006-ffmq"
+   ]
+  },
+  {
+   "id": "automatic-self-transcending",
+   "group": "practice",
+   "name": "Automatic self-transcending",
+   "definition": "A third category proposed beside focused attention and open monitoring, for practices such as Transcendental Meditation that aim to move beyond the meditation object without effort.",
+   "papers": [
+    "travis-2010-categories",
+    "matko-2019-what-is-meditation"
+   ]
+  },
+  {
+   "id": "attention-networks",
+   "group": "cognition",
+   "name": "Attention networks (alerting, orienting, executive)",
+   "definition": "Posner's model of three attention subsystems, measured with the Attention Network Test. Different practices, and different amounts of practice, may train different subsystems.",
+   "papers": [
+    "jha-2007-attention-subsystems",
+    "tang-2007-ibmt"
+   ]
+  },
+  {
+   "id": "sustained-attention",
+   "group": "cognition",
+   "name": "Sustained attention",
+   "definition": "Keeping attention on a task over time, measured with vigilance and continuous-performance tasks. One of the more consistent behavioural effects of intensive practice.",
+   "papers": [
+    "maclean-2010-shamatha",
+    "lutz-2009-attentional-stability",
+    "slagter-2007-attentional-blink"
+   ]
+  },
+  {
+   "id": "working-memory",
+   "group": "cognition",
+   "name": "Working memory and executive function",
+   "definition": "Holding and using information for a short time, and controlling behaviour toward goals. Some studies report that mindfulness protects working memory under stress; effects are smaller and less consistent than for attention.",
+   "papers": [
+    "jha-2010-working-memory",
+    "zeidan-2010-brief-training",
+    "mrazek-2013-gre"
+   ]
+  },
+  {
+   "id": "emotion-regulation",
+   "group": "emotion",
+   "name": "Emotion regulation",
+   "definition": "How people influence which emotions they have and how they experience and express them. Mindfulness is thought to work less by changing situations or reinterpreting them and more by changing one's relationship to experience: noticing, labelling and allowing.",
+   "papers": [
+    "gross-1998-emotion-regulation",
+    "chambers-2009-mindful-emotion-regulation",
+    "guendelman-2017-emotion-regulation-review"
+   ]
+  },
+  {
+   "id": "amygdala-reactivity",
+   "group": "emotion",
+   "name": "Amygdala reactivity",
+   "definition": "How strongly the amygdala responds to emotional stimuli, a common fMRI outcome in mindfulness studies. Lower reactivity is read as less automatic emotional reaction; effects are small and depend on the stimuli and control group.",
+   "papers": [
+    "creswell-2007-affect-labeling",
+    "desbordes-2012-amygdala",
+    "kral-2018-amygdala"
+   ]
+  },
+  {
+   "id": "salience-network",
+   "group": "self",
+   "name": "Salience network",
+   "definition": "Insula and anterior cingulate regions that detect important events and switch between the default mode and executive networks; implicated when a meditator notices the mind has wandered.",
+   "papers": [
+    "menon-2010-salience-network",
+    "hasenkamp-2012-mind-wandering"
+   ]
+  },
+  {
+   "id": "micro-phenomenology",
+   "group": "methods",
+   "name": "Micro-phenomenology",
+   "definition": "A structured interview method for getting precise descriptions of a specific moment of experience, used to give first-person reports the same care as neural data.",
+   "papers": [
+    "petitmengin-2006-second-person",
+    "lutz-2015-phenomenological-matrix"
+   ]
+  },
+  {
+   "id": "statistical-power",
+   "group": "methods",
+   "name": "Statistical power and preregistration",
+   "definition": "Small samples miss real effects and exaggerate the ones they find. Planning the sample size and registering hypotheses and analyses in advance are the two cheapest fixes.",
+   "papers": [
+    "button-2013-power-failure",
+    "nosek-2018-preregistration",
+    "poldrack-2017-scanning-horizon"
+   ]
+  },
+  {
+   "id": "adverse-effects",
+   "group": "methods",
+   "name": "Adverse effects of meditation",
+   "definition": "Difficult or harmful experiences linked to practice, from anxiety and insomnia to changes in the sense of self. They are rarely reported unless studies ask about them directly.",
+   "papers": [
+    "lindahl-2017-challenges",
+    "britton-2019-middle-way"
+   ]
+  },
+  {
+   "id": "vipassana",
+   "group": "tradition",
+   "origin": "India",
+   "name": "Vipassana",
+   "definition": "Insight meditation from the Theravada Buddhist tradition, taught widely in India through S. N. Goenka's ten-day residential courses, which move from breath awareness to systematic attention to bodily sensations. Usually classed as open monitoring.",
+   "papers": [
+    "cahn-2010-vipassana-gamma",
+    "braboszcz-2017-gamma-traditions",
+    "kakumanu-2018-vipassana-eeg",
+    "kakumanu-2019-vipassana-p3"
+   ]
+  },
+  {
+   "id": "om-mantra",
+   "group": "tradition",
+   "origin": "India",
+   "name": "OM and mantra meditation",
+   "definition": "Repeating or chanting a sound such as OM as the object of attention. Classed as focused attention in some schemes and, for practices like Transcendental Meditation, as automatic self-transcending in others.",
+   "papers": [
+    "telles-2010-om",
+    "kalyani-2011-om-fmri",
+    "travis-2010-categories"
+   ]
+  },
+  {
+   "id": "pranayama",
+   "group": "tradition",
+   "origin": "India",
+   "name": "Pranayama and Sudarshan Kriya",
+   "definition": "Yogic breath regulation: slowed, paced or rhythmic breathing, holds and alternate-nostril breathing. Because breathing changes physiology directly, studies need breath-matched controls to show more than a breathing effect.",
+   "papers": [
+    "brown-2005-sudarshan-kriya",
+    "zope-2013-sudarshan-kriya"
+   ]
+  },
+  {
+   "id": "yoga",
+   "group": "tradition",
+   "origin": "India",
+   "name": "Yoga",
+   "definition": "Postures, breathing and meditation practised together. Brain studies of yoga usually combine all three, so it is hard to tell which part drives an effect.",
+   "papers": [
+    "gothe-2019-yoga-brain",
+    "desai-2015-yoga-eeg-review",
+    "braboszcz-2017-gamma-traditions"
+   ]
+  },
+  {
+   "id": "yoga-nidra",
+   "group": "tradition",
+   "origin": "India",
+   "name": "Yoga Nidra",
+   "definition": "\"Yogic sleep\": guided relaxation lying down with body awareness, aiming to stay aware while deeply relaxed.",
+   "papers": [
+    "kjaer-2002-yoga-nidra"
+   ]
+  },
+  {
+   "id": "heartfulness",
+   "group": "tradition",
+   "origin": "India",
+   "name": "Heartfulness",
+   "definition": "A heart-centred meditation from the Sahaj Marg tradition, now taught internationally; studied so far mainly with well-being and physiological outcomes.",
+   "papers": [
+    "thimmapuram-2017-heartfulness"
+   ]
+  }
+ ],
+ "resources": [
+  {
+   "id": "neural-data-science",
+   "name": "Neural Data Science in Python",
+   "provider": "Aaron J. Newman (Dalhousie University)",
+   "kind": "tutorial",
+   "cost": "free",
+   "level": [
+    "newcomer",
+    "student"
+   ],
+   "topics": [
+    "python",
+    "EEG",
+    "data-analysis"
+   ],
+   "url": "https://neuraldatascience.io/",
+   "description": "Free online textbook that teaches Python from scratch through neuroscience data, including EEG. A gentle first step before MNE-Python."
+  },
+  {
+   "id": "science-of-wellbeing",
+   "name": "The Science of Well-Being",
+   "provider": "Yale University (Coursera)",
+   "kind": "course",
+   "cost": "free-to-audit",
+   "level": [
+    "newcomer"
+   ],
+   "topics": [
+    "psychology",
+    "well-being",
+    "background"
+   ],
+   "url": "https://www.coursera.org/learn/the-science-of-well-being",
+   "description": "Introductory psychology of well-being and habit change. Background for why contemplative practices are studied, not a neuroscience course."
+  },
+  {
+   "id": "mne-tutorials",
+   "name": "MNE-Python tutorials",
+   "provider": "MNE developers",
+   "kind": "tutorial",
+   "cost": "free",
+   "level": [
+    "student",
+    "phd"
+   ],
+   "topics": [
+    "EEG",
+    "MEG",
+    "preprocessing",
+    "time-frequency",
+    "python"
+   ],
+   "url": "https://mne.tools/stable/auto_tutorials/index.html",
+   "description": "Worked examples from loading raw data to source analysis. Work through the preprocessing and time-frequency sections before analysing a meditation dataset."
+  },
+  {
+   "id": "cohen-2014-book",
+   "name": "Analyzing Neural Time Series Data: Theory and Practice",
+   "provider": "Mike X Cohen (MIT Press, 2014)",
+   "kind": "book",
+   "cost": "paid",
+   "level": [
+    "student",
+    "phd"
+   ],
+   "topics": [
+    "EEG",
+    "time-frequency",
+    "connectivity",
+    "statistics"
+   ],
+   "url": "https://doi.org/10.7551/mitpress/9609.001.0001",
+   "description": "The standard textbook on time-frequency analysis of EEG: filtering, wavelets, connectivity and statistics, explained from first principles."
+  },
+  {
+   "id": "neuromatch-compneuro",
+   "name": "Neuromatch Academy, Computational Neuroscience",
+   "provider": "Neuromatch",
+   "kind": "course",
+   "cost": "free",
+   "level": [
+    "student",
+    "phd"
+   ],
+   "topics": [
+    "computational-neuroscience",
+    "modelling",
+    "python",
+    "machine-learning"
+   ],
+   "url": "https://compneuro.neuromatch.io/",
+   "description": "Free, open course materials (notebooks and videos) covering models, dynamical systems, decoding and machine learning for neuroscience. Live cohorts run each summer."
+  },
+  {
+   "id": "principles-of-fmri",
+   "name": "Principles of fMRI",
+   "provider": "Johns Hopkins University (Coursera)",
+   "kind": "course",
+   "cost": "free-to-audit",
+   "level": [
+    "student"
+   ],
+   "topics": [
+    "fMRI",
+    "experimental-design",
+    "statistics"
+   ],
+   "url": "https://www.coursera.org/learn/functional-mri",
+   "description": "Physics, experimental design, preprocessing and statistical analysis of fMRI, at the level needed to read and plan imaging studies."
+  },
+  {
+   "id": "andys-brain-book",
+   "name": "Andy's Brain Book",
+   "provider": "Andrew Jahn",
+   "kind": "tutorial",
+   "cost": "free",
+   "level": [
+    "newcomer",
+    "student"
+   ],
+   "topics": [
+    "fMRI",
+    "sMRI",
+    "FSL",
+    "SPM",
+    "AFNI"
+   ],
+   "url": "https://andysbrainbook.readthedocs.io/",
+   "description": "Step-by-step tutorials and videos for fMRI and structural MRI analysis with the main software packages, written for beginners."
+  },
+  {
+   "id": "dartbrains",
+   "name": "DartBrains",
+   "provider": "Luke Chang (Dartmouth College)",
+   "kind": "course",
+   "cost": "free",
+   "level": [
+    "student"
+   ],
+   "topics": [
+    "fMRI",
+    "python",
+    "statistics",
+    "open-science"
+   ],
+   "url": "https://dartbrains.org/",
+   "description": "Open course on fMRI analysis in Python with Jupyter notebooks, from signal basics to multivariate analysis."
+  },
+  {
+   "id": "lakens-statistical-inferences",
+   "name": "Improving Your Statistical Inferences (course)",
+   "provider": "Daniël Lakens, Eindhoven University of Technology (Coursera)",
+   "kind": "course",
+   "cost": "free-to-audit",
+   "level": [
+    "student",
+    "phd"
+   ],
+   "topics": [
+    "statistics",
+    "power",
+    "effect-sizes",
+    "preregistration"
+   ],
+   "url": "https://www.coursera.org/learn/statistical-inferences",
+   "description": "p-values, effect sizes, power analysis, equivalence tests and preregistration: what you need to design a meditation study that can actually answer its question."
+  },
+  {
+   "id": "lakens-book",
+   "name": "Improving Your Statistical Inferences (open textbook)",
+   "provider": "Daniël Lakens",
+   "kind": "book",
+   "cost": "free",
+   "level": [
+    "student",
+    "phd"
+   ],
+   "topics": [
+    "statistics",
+    "power",
+    "sample-size",
+    "open-science"
+   ],
+   "url": "https://lakens.github.io/statistical_inferences/",
+   "description": "Free online book that accompanies the course, with interactive examples on sample-size justification and error control."
+  },
+  {
+   "id": "osf-prereg",
+   "name": "OSF Preregistration",
+   "provider": "Center for Open Science",
+   "kind": "platform",
+   "cost": "free",
+   "level": [
+    "student",
+    "phd"
+   ],
+   "topics": [
+    "preregistration",
+    "open-science"
+   ],
+   "url": "https://osf.io/prereg/",
+   "description": "Free registry with templates for registering hypotheses, sample size and analysis plans before collecting or analysing data."
+  },
+  {
+   "id": "registered-reports",
+   "name": "Registered Reports",
+   "provider": "Center for Open Science",
+   "kind": "guideline",
+   "cost": "free",
+   "level": [
+    "phd"
+   ],
+   "topics": [
+    "registered-reports",
+    "publishing",
+    "open-science"
+   ],
+   "url": "https://cos.io/rr/",
+   "description": "A publishing format in which the journal reviews the methods before results exist and commits to publish regardless of outcome. Lists participating journals."
+  },
+  {
+   "id": "consort",
+   "name": "CONSORT reporting guideline",
+   "provider": "EQUATOR Network",
+   "kind": "guideline",
+   "cost": "free",
+   "level": [
+    "student",
+    "phd"
+   ],
+   "topics": [
+    "randomised-trials",
+    "reporting"
+   ],
+   "url": "https://www.equator-network.org/reporting-guidelines/consort/",
+   "description": "Checklist and flow diagram for reporting randomised trials. Use it for any training study with random assignment."
+  },
+  {
+   "id": "prisma",
+   "name": "PRISMA 2020",
+   "provider": "PRISMA group",
+   "kind": "guideline",
+   "cost": "free",
+   "level": [
+    "student",
+    "phd"
+   ],
+   "topics": [
+    "systematic-review",
+    "meta-analysis",
+    "reporting"
+   ],
+   "url": "https://www.prisma-statement.org/",
+   "description": "Reporting standard and flow diagram for systematic reviews and meta-analyses, the usual first publication for a new research student."
+  },
+  {
+   "id": "neurohackademy",
+   "name": "Neurohackademy",
+   "provider": "University of Washington eScience Institute",
+   "kind": "programme",
+   "cost": "application",
+   "level": [
+    "phd"
+   ],
+   "topics": [
+    "neuroimaging",
+    "data-science",
+    "open-science"
+   ],
+   "url": "https://neurohackademy.org/",
+   "description": "Summer school on neuroimaging and data science with a hackathon; lecture videos are published openly."
+  },
+  {
+   "id": "mind-life-sri",
+   "name": "Mind & Life Summer Research Institute",
+   "provider": "Mind & Life Institute",
+   "kind": "programme",
+   "cost": "application",
+   "level": [
+    "phd"
+   ],
+   "topics": [
+    "contemplative",
+    "community",
+    "interdisciplinary"
+   ],
+   "url": "https://www.mindandlife.org/events/summer-research-institute/",
+   "description": "Week-long residential meeting for graduate students and early-career researchers in contemplative science, combining talks, practice and mentoring."
+  },
+  {
+   "id": "nptel",
+   "name": "NPTEL",
+   "provider": "IITs and IISc (Government of India)",
+   "kind": "platform",
+   "cost": "free",
+   "level": [
+    "newcomer",
+    "student"
+   ],
+   "topics": [
+    "signal-processing",
+    "machine-learning",
+    "psychology",
+    "neuroscience"
+   ],
+   "region": [
+    "india"
+   ],
+   "url": "https://nptel.ac.in/",
+   "description": "Free university courses from the IITs and IISc, with optional paid certification. Search it for signal processing, machine learning, cognitive psychology and neuroscience."
+  },
+  {
+   "id": "swayam",
+   "name": "SWAYAM",
+   "provider": "Ministry of Education, Government of India",
+   "kind": "platform",
+   "cost": "free",
+   "level": [
+    "newcomer",
+    "student"
+   ],
+   "topics": [
+    "psychology",
+    "research-methods",
+    "statistics"
+   ],
+   "region": [
+    "india"
+   ],
+   "url": "https://swayam.gov.in/",
+   "description": "India's national platform for free online courses, including university courses in psychology, research methods and statistics."
+  }
+ ],
+ "roadmaps": [
+  {
+   "id": "newcomer",
+   "kind": "level",
+   "title": "New to the field",
+   "audience": "Undergraduates, clinicians, engineers and anyone without a neuroscience background",
+   "time": "About six weeks, three to four hours a week",
+   "goal": "Read a meditation neuroscience paper critically and know what the main findings and debates are.",
+   "steps": [
+    {
+     "title": "Learn what researchers mean by \"meditation\"",
+     "why": "Practices train different things, and \"mindfulness\" has three meanings. Most confusion in the field starts here.",
+     "do": "In your own words, write a paragraph each on focused attention, open monitoring and compassion practice.",
+     "concepts": [
+      "mindfulness",
+      "focused-attention",
+      "open-monitoring",
+      "compassion"
+     ],
+     "papers": [
+      "lutz-2008-attention-regulation",
+      "bishop-2004-definition",
+      "tang-2015-neuroscience-mindfulness"
+     ]
+    },
+    {
+     "title": "See the big picture, and the hype",
+     "why": "Popular claims run far ahead of the evidence. Knowing where the evidence is weak protects you from building on it.",
+     "do": "List three claims you have heard about meditation and the brain, and check each against these papers.",
+     "concepts": [
+      "state-vs-trait",
+      "active-control"
+     ],
+     "papers": [
+      "van-dam-2018-mind-the-hype",
+      "goyal-2014-jama",
+      "dahl-2015-self"
+     ]
+    },
+    {
+     "title": "Learn the brain networks everyone mentions",
+     "why": "The default mode and salience networks appear in most fMRI meditation papers.",
+     "do": "Sketch both networks and write one sentence on what each is thought to do during breath meditation.",
+     "concepts": [
+      "default-mode-network",
+      "salience-network",
+      "mind-wandering"
+     ],
+     "papers": [
+      "raichle-2001-default-mode",
+      "menon-2010-salience-network",
+      "hasenkamp-2012-mind-wandering"
+     ]
+    },
+    {
+     "title": "Understand how the field measures the brain",
+     "why": "EEG gives timing, MRI gives location and structure. Each has typical pitfalls.",
+     "do": "For one EEG and one fMRI paper, note the task, sample size, control group and main finding in a table.",
+     "concepts": [
+      "aperiodic-activity"
+     ],
+     "papers": [
+      "cahn-2006-states-traits",
+      "lomas-2015-eeg-review",
+      "fox-2016-functional-meta"
+     ],
+     "resources": [
+      "andys-brain-book"
+     ]
+    },
+    {
+     "title": "Read one strong null result end to end",
+     "why": "Large, well-controlled studies that find little are the best training for reading the rest of the literature.",
+     "do": "Read the methods section closely and write down what a sceptical reviewer would ask.",
+     "papers": [
+      "kral-2022-no-structural-change",
+      "maccoon-2012-active-control"
+     ]
+    },
+    {
+     "title": "Open real data",
+     "why": "Looking at actual recordings makes the papers concrete, and it is easier than it seems.",
+     "do": "Load one participant from the open meditation EEG dataset and plot a power spectrum.",
+     "datasets": [
+      "delorme-meditation-eeg"
+     ],
+     "tools": [
+      "mne-python"
+     ],
+     "resources": [
+      "neural-data-science",
+      "mne-tutorials"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "first-project",
+   "kind": "level",
+   "title": "Starting your first research project",
+   "audience": "Master's students, research assistants and new PhD students",
+   "time": "About three months, alongside the project",
+   "goal": "Turn an interest into a focused, well-controlled and preregistered study or analysis.",
+   "steps": [
+    {
+     "title": "Narrow the question",
+     "why": "Most first projects are too broad. A clear population, practice, comparison and outcome makes everything else easier.",
+     "do": "Write your question as population, practice, comparison and outcome, then cut it in half.",
+     "concepts": [
+      "state-vs-trait",
+      "mindfulness"
+     ],
+     "papers": [
+      "davidson-2015-methodological-issues",
+      "dahl-2015-self"
+     ]
+    },
+    {
+     "title": "Map the literature",
+     "why": "You need to know the classic papers, the latest ones and who disagrees with whom.",
+     "do": "Describe your idea in Find papers, save the 20 most relevant to your collection, then follow earlier and later work from the best three.",
+     "databases": [
+      "europe-pmc",
+      "openalex",
+      "researchrabbit"
+     ],
+     "resources": [
+      "prisma"
+     ]
+    },
+    {
+     "title": "Choose a design and a control",
+     "why": "Without a matched control you cannot say the effect came from meditation rather than expectation, effort or attention from staff.",
+     "do": "Name your control condition and list what it matches and what it does not.",
+     "concepts": [
+      "active-control"
+     ],
+     "papers": [
+      "maccoon-2012-active-control",
+      "kral-2022-no-structural-change",
+      "dimidjian-2015-clinical-science"
+     ],
+     "resources": [
+      "consort"
+     ]
+    },
+    {
+     "title": "Choose your measures",
+     "why": "Self-report, behaviour, physiology and first-person reports each capture something different.",
+     "do": "Pick one primary outcome and justify it in three sentences.",
+     "concepts": [
+      "micro-phenomenology"
+     ],
+     "papers": [
+      "baer-2006-ffmq",
+      "petitmengin-2006-second-person",
+      "keil-2014-eeg-guidelines"
+     ],
+     "tools": [
+      "neurokit2",
+      "psychopy"
+     ]
+    },
+    {
+     "title": "Plan the sample size and preregister",
+     "why": "Small samples produce unreliable findings. Preregistration shows which analyses were planned.",
+     "do": "Run a power analysis for your primary outcome and write a draft preregistration.",
+     "concepts": [
+      "statistical-power"
+     ],
+     "papers": [
+      "button-2013-power-failure",
+      "nosek-2018-preregistration"
+     ],
+     "resources": [
+      "lakens-statistical-inferences",
+      "osf-prereg"
+     ]
+    },
+    {
+     "title": "Practise the analysis on open data",
+     "why": "Running the full pipeline on existing data catches problems before you collect your own.",
+     "do": "Reproduce one figure from a published open dataset with your planned pipeline.",
+     "datasets": [
+      "delorme-meditation-eeg",
+      "l-fame"
+     ],
+     "tools": [
+      "mne-python",
+      "specparam",
+      "mne-bids"
+     ],
+     "papers": [
+      "donoghue-2020-specparam",
+      "pernet-2019-eeg-bids"
+     ],
+     "resources": [
+      "mne-tutorials",
+      "cohen-2014-book"
+     ]
+    },
+    {
+     "title": "Plan for safety",
+     "why": "Meditation can cause difficult experiences. Ethics boards will ask, and participants deserve a plan.",
+     "do": "Add an adverse-events question and a referral plan to your protocol.",
+     "concepts": [
+      "adverse-effects"
+     ],
+     "papers": [
+      "lindahl-2017-challenges",
+      "britton-2019-middle-way"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phd",
+   "kind": "level",
+   "title": "PhD and early-career research",
+   "audience": "PhD students and postdocs designing a programme of research",
+   "time": "Ongoing",
+   "goal": "Work at the frontier on questions that matter, with methods that will hold up.",
+   "steps": [
+    {
+     "title": "Know the open debates",
+     "why": "Reviewers will expect you to place your work in the current arguments about effect sizes and controls.",
+     "do": "Write a one-page summary of what large, controlled studies have and have not found.",
+     "concepts": [
+      "active-control",
+      "state-vs-trait"
+     ],
+     "papers": [
+      "van-dam-2018-mind-the-hype",
+      "kral-2022-no-structural-change",
+      "fox-2014-morphometry-meta",
+      "galante-2023-ipd-meta"
+     ]
+    },
+    {
+     "title": "Learn the mechanistic and computational accounts",
+     "why": "Testable models of how practice works are what move the field beyond \"it changes the brain\".",
+     "do": "Pick one model and write down one prediction it makes that your data could test.",
+     "concepts": [
+      "predictive-processing"
+     ],
+     "papers": [
+      "holzel-2011-mechanisms",
+      "laukkonen-2021-many-to-none",
+      "sandved-smith-2021-mental-action"
+     ]
+    },
+    {
+     "title": "Use current methods",
+     "why": "Several classic findings may be artefacts of older analyses, for example band power that is really aperiodic activity.",
+     "do": "Re-analyse one published effect with a modern method and compare.",
+     "concepts": [
+      "aperiodic-activity"
+     ],
+     "papers": [
+      "lin-2025-eeg-mindfulness-methods",
+      "abellaneda-perez-2024-nibs",
+      "donoghue-2020-specparam"
+     ],
+     "tools": [
+      "specparam",
+      "nimare"
+     ]
+    },
+    {
+     "title": "Study experience directly",
+     "why": "Advanced practitioners and careful first-person methods are where some of the most original work is now.",
+     "do": "Design a short experience-sampling or micro-phenomenology protocol for your task.",
+     "concepts": [
+      "neurophenomenology",
+      "advanced-meditation",
+      "micro-phenomenology"
+     ],
+     "papers": [
+      "lutz-2015-phenomenological-matrix",
+      "chowdhury-2023-cessation-eeg",
+      "yang-2024-jhana-7t"
+     ]
+    },
+    {
+     "title": "Pool data and work in the open",
+     "why": "Single small studies cannot settle the main questions. Consortia and open data can.",
+     "do": "Convert one of your datasets to BIDS and consider a Registered Report for your next study.",
+     "datasets": [
+      "enigma-meditation",
+      "neurostore"
+     ],
+     "papers": [
+      "ganesan-2025-enigma-meditation",
+      "gorgolewski-2016-bids",
+      "poldrack-2017-scanning-horizon"
+     ],
+     "resources": [
+      "registered-reports",
+      "neurohackademy"
+     ]
+    },
+    {
+     "title": "Join the community",
+     "why": "Feedback from people who know the practices and the methods improves your work and your next steps.",
+     "do": "Apply to one summer school or present at one society meeting this year.",
+     "organizations": [
+      "iscr",
+      "mind-and-life"
+     ],
+     "resources": [
+      "mind-life-sri"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "practices",
+   "kind": "topic",
+   "title": "Types of meditation",
+   "audience": "Anyone who needs to tell practices apart before comparing studies",
+   "time": "About three weeks",
+   "goal": "Classify the practice in any study and know the foundational papers for each family.",
+   "steps": [
+    {
+     "title": "The two classic families",
+     "why": "Focused attention versus open monitoring is the distinction most studies still use.",
+     "do": "Classify five practices you know into the two families, and note any that do not fit.",
+     "concepts": [
+      "focused-attention",
+      "open-monitoring"
+     ],
+     "papers": [
+      "lutz-2008-attention-regulation",
+      "brefczynski-lewis-2007-attentional-expertise"
+     ]
+    },
+    {
+     "title": "Beyond two categories",
+     "why": "Mantra, compassion and deconstructive practices do not fit the two-family scheme well.",
+     "do": "Compare the three taxonomies and decide which you would use for your own question.",
+     "concepts": [
+      "automatic-self-transcending"
+     ],
+     "papers": [
+      "travis-2010-categories",
+      "dahl-2015-self",
+      "matko-2019-what-is-meditation"
+     ]
+    },
+    {
+     "title": "Compassion and loving-kindness",
+     "why": "Constructive practices train care for others and have their own brain and behavioural signatures.",
+     "do": "Note how compassion differs from empathy in Klimecki et al.",
+     "concepts": [
+      "compassion"
+     ],
+     "papers": [
+      "lutz-2008-compassion-emotion",
+      "klimecki-2014-empathy-compassion",
+      "weng-2013-compassion-altruism"
+     ]
+    },
+    {
+     "title": "Programmes are not practices",
+     "why": "MBSR and similar courses mix several practices, psychoeducation and group support.",
+     "do": "List the components of an eight-week MBSR course and which practice family each belongs to.",
+     "concepts": [
+      "mindfulness"
+     ],
+     "papers": [
+      "kabat-zinn-1982-mbsr",
+      "bishop-2004-definition"
+     ]
+    },
+    {
+     "title": "Non-dual and advanced practice",
+     "why": "Some of the most distinctive states are only reached by very experienced practitioners.",
+     "do": "Note how these case studies link first-person reports to neural data.",
+     "concepts": [
+      "non-dual",
+      "advanced-meditation"
+     ],
+     "papers": [
+      "josipovic-2014-nondual",
+      "yang-2024-jhana-7t",
+      "chowdhury-2023-cessation-eeg"
+     ]
+    },
+    {
+     "title": "Does practice type matter in the brain?",
+     "why": "Meta-analyses and multi-tradition studies test whether families differ in practice.",
+     "do": "Write down which differences replicate across these papers.",
+     "papers": [
+      "fox-2016-functional-meta",
+      "nbr-2026-functional-meta",
+      "braboszcz-2017-gamma-traditions"
+     ]
+    },
+    {
+     "title": "Traditions from India",
+     "why": "Vipassana, mantra, pranayama and yoga are widely practised but studied less than mindfulness courses.",
+     "do": "Read one study from India and compare its design with an MBSR study.",
+     "concepts": [
+      "vipassana",
+      "om-mantra",
+      "pranayama"
+     ],
+     "papers": [
+      "kakumanu-2018-vipassana-eeg",
+      "kalyani-2011-om-fmri",
+      "brown-2005-sudarshan-kriya"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cognition",
+   "kind": "topic",
+   "title": "Cognitive effects",
+   "audience": "Students interested in attention, memory and executive function",
+   "time": "About three weeks",
+   "goal": "Know which cognitive effects are well supported, which are not, and how they are measured.",
+   "steps": [
+    {
+     "title": "Attention has parts",
+     "why": "Alerting, orienting and executive control can change independently.",
+     "do": "Find out what the Attention Network Test measures and how it is scored.",
+     "concepts": [
+      "attention-networks"
+     ],
+     "papers": [
+      "jha-2007-attention-subsystems",
+      "tang-2007-ibmt"
+     ]
+    },
+    {
+     "title": "Sustained attention and stability",
+     "why": "Intensive practice gives some of the most consistent behavioural effects.",
+     "do": "Compare the designs of the two retreat studies and their control groups.",
+     "concepts": [
+      "sustained-attention"
+     ],
+     "papers": [
+      "maclean-2010-shamatha",
+      "lutz-2009-attentional-stability",
+      "slagter-2007-attentional-blink",
+      "brefczynski-lewis-2007-attentional-expertise"
+     ]
+    },
+    {
+     "title": "Mind wandering",
+     "why": "Noticing and returning from mind wandering is both what is trained and what is measured.",
+     "do": "Explore the experience-sampling dataset and see how probes are placed.",
+     "concepts": [
+      "mind-wandering",
+      "default-mode-network"
+     ],
+     "papers": [
+      "hasenkamp-2012-mind-wandering",
+      "brandmeyer-2018-mind-wandering",
+      "mrazek-2013-gre"
+     ],
+     "datasets": [
+      "delorme-meditation-eeg"
+     ]
+    },
+    {
+     "title": "Working memory and executive function",
+     "why": "Claims here are popular but the evidence is mixed.",
+     "do": "Note sample sizes and control conditions in these three studies.",
+     "concepts": [
+      "working-memory"
+     ],
+     "papers": [
+      "jha-2010-working-memory",
+      "zeidan-2010-brief-training",
+      "moore-2009-cognitive-flexibility"
+     ]
+    },
+    {
+     "title": "Switching tasks and attention residue",
+     "why": "A newer line of work asks whether brief practice helps attention recover after switching.",
+     "do": "Design a two-condition experiment that could test this.",
+     "concepts": [
+      "attention-residue"
+     ],
+     "papers": [
+      "leroy-2009-attention-residue",
+      "kuo-2015-reset-task-set",
+      "jankowski-2020-attention-switching"
+     ]
+    },
+    {
+     "title": "Weigh the evidence",
+     "why": "Reviews and meta-analyses show where effects are reliable and how big they are.",
+     "do": "Note the effect sizes for attention and for memory and compare them.",
+     "papers": [
+      "chiesa-2011-cognition-review",
+      "verhaeghen-2020-mindfulness-attention-meta",
+      "sumantry-2021-meditation-attention-meta",
+      "sedlmeier-2012-psychological-meta"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "emotion",
+   "kind": "topic",
+   "title": "Emotion regulation",
+   "audience": "Students interested in emotion, stress and mental health",
+   "time": "About three weeks",
+   "goal": "Understand how meditation is thought to change emotional responses and how strong the evidence is.",
+   "steps": [
+    {
+     "title": "The framework",
+     "why": "The process model gives you words for where in an emotional episode an effect acts.",
+     "do": "Place mindful acceptance and reappraisal at different points of the process model.",
+     "concepts": [
+      "emotion-regulation"
+     ],
+     "papers": [
+      "gross-1998-emotion-regulation"
+     ]
+    },
+    {
+     "title": "How mindfulness might regulate emotion",
+     "why": "Several mechanisms have been proposed and they make different predictions.",
+     "do": "For each mechanism, write one prediction a study could test.",
+     "papers": [
+      "chambers-2009-mindful-emotion-regulation",
+      "guendelman-2017-emotion-regulation-review",
+      "holzel-2011-mechanisms"
+     ]
+    },
+    {
+     "title": "Amygdala and prefrontal evidence",
+     "why": "Amygdala reactivity is the most common brain outcome, and results depend on controls.",
+     "do": "Compare the control groups in these four studies and what each lets you conclude.",
+     "concepts": [
+      "amygdala-reactivity"
+     ],
+     "papers": [
+      "creswell-2007-affect-labeling",
+      "taylor-2011-emotional-pictures",
+      "desbordes-2012-amygdala",
+      "kral-2018-amygdala"
+     ]
+    },
+    {
+     "title": "Compassion versus empathic distress",
+     "why": "Feeling with someone and feeling for them have different effects on the person and the brain.",
+     "do": "Summarise the difference in two sentences.",
+     "concepts": [
+      "compassion"
+     ],
+     "papers": [
+      "klimecki-2014-empathy-compassion",
+      "lutz-2008-compassion-emotion"
+     ]
+    },
+    {
+     "title": "Stress physiology",
+     "why": "Hormones, immune markers and gene expression link emotion regulation to health.",
+     "do": "Note which outcomes were measured objectively and which by self-report.",
+     "papers": [
+      "engert-2017-cortisol",
+      "davidson-2003-immune",
+      "bhasin-2013-relaxation-response"
+     ]
+    },
+    {
+     "title": "Clinical translation",
+     "why": "Effects in patients are the reason many studies are funded, and the trials are larger.",
+     "do": "Note which conditions show effects against active controls.",
+     "papers": [
+      "goldin-2010-mbsr-social-anxiety",
+      "goldberg-2018-psychiatric",
+      "wielgosz-2019-psychopathology"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "methods",
+   "kind": "topic",
+   "title": "Research methodology",
+   "audience": "Anyone designing, analysing or reviewing a contemplative neuroscience study",
+   "time": "About four weeks, then as a reference",
+   "goal": "Design studies that can attribute effects to practice and report them reproducibly.",
+   "steps": [
+    {
+     "title": "Definitions and constructs",
+     "why": "Many disagreements come from measuring different things under one name.",
+     "do": "Write a precise definition of the practice and outcome in your study.",
+     "concepts": [
+      "mindfulness"
+     ],
+     "papers": [
+      "bishop-2004-definition",
+      "davidson-2015-methodological-issues",
+      "van-dam-2018-mind-the-hype"
+     ]
+    },
+    {
+     "title": "Designs and controls",
+     "why": "Cross-sectional comparisons, wait-list controls and active controls answer different questions.",
+     "do": "For a study you admire, name the strongest alternative explanation its design leaves open.",
+     "concepts": [
+      "active-control",
+      "state-vs-trait"
+     ],
+     "papers": [
+      "maccoon-2012-active-control",
+      "kral-2022-no-structural-change",
+      "dimidjian-2015-clinical-science"
+     ],
+     "resources": [
+      "consort"
+     ]
+    },
+    {
+     "title": "Measuring experience",
+     "why": "Questionnaires, experience sampling and interviews give very different first-person data.",
+     "do": "Try a micro-phenomenology interview on a classmate about one minute of breath meditation.",
+     "concepts": [
+      "micro-phenomenology",
+      "neurophenomenology"
+     ],
+     "papers": [
+      "baer-2006-ffmq",
+      "petitmengin-2006-second-person",
+      "lutz-2015-phenomenological-matrix"
+     ]
+    },
+    {
+     "title": "EEG",
+     "why": "EEG is cheap and common in meditation research, and easy to analyse badly.",
+     "do": "Follow the EEG guidelines checklist for one published paper and note what is missing.",
+     "concepts": [
+      "aperiodic-activity"
+     ],
+     "papers": [
+      "keil-2014-eeg-guidelines",
+      "donoghue-2020-specparam",
+      "lin-2025-eeg-mindfulness-methods"
+     ],
+     "tools": [
+      "mne-python",
+      "eeglab",
+      "specparam"
+     ],
+     "resources": [
+      "cohen-2014-book",
+      "mne-tutorials"
+     ]
+    },
+    {
+     "title": "MRI",
+     "why": "Imaging is expensive, so design and analysis choices matter even more.",
+     "do": "Run the first preprocessing tutorial on an open dataset.",
+     "papers": [
+      "poldrack-2017-scanning-horizon",
+      "biswal-1995-resting-state"
+     ],
+     "tools": [
+      "fmriprep",
+      "nilearn"
+     ],
+     "resources": [
+      "principles-of-fmri",
+      "andys-brain-book",
+      "dartbrains"
+     ]
+    },
+    {
+     "title": "Statistics and open science",
+     "why": "Power, preregistration and shared data are what make results trustworthy.",
+     "do": "Justify the sample size of your next study in writing.",
+     "concepts": [
+      "statistical-power"
+     ],
+     "papers": [
+      "button-2013-power-failure",
+      "nosek-2018-preregistration",
+      "gorgolewski-2016-bids"
+     ],
+     "resources": [
+      "lakens-statistical-inferences",
+      "lakens-book",
+      "osf-prereg",
+      "registered-reports",
+      "prisma"
+     ]
+    },
+    {
+     "title": "Safety and ethics",
+     "why": "Participants can have difficult experiences, and studies should be able to detect them.",
+     "do": "Draft an adverse-events monitoring plan.",
+     "concepts": [
+      "adverse-effects"
+     ],
+     "papers": [
+      "lindahl-2017-challenges",
+      "britton-2019-middle-way"
+     ]
+    }
+   ]
   }
  ],
  "counts": {
-  "papers": 83,
+  "papers": 128,
   "datasets": 8,
-  "tools": 22,
-  "databases": 12,
-  "organizations": 11,
-  "concepts": 13
+  "tools": 23,
+  "databases": 14,
+  "organizations": 14,
+  "concepts": 30,
+  "resources": 18,
+  "roadmaps": 7
  }
 }

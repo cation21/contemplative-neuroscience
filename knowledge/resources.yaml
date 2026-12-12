@@ -1,0 +1,238 @@
+# Courses, books, tutorials, programmes and reporting guidelines for learning the field.
+#
+# Fields
+#   id, name, provider, url, description   required
+#   kind        course | book | tutorial | programme | guideline | platform
+#   cost        free | free-to-audit | paid | application
+#   level       one or more of: newcomer | student | phd
+#   topics      free tags (methods, EEG, fMRI, statistics, open-science, contemplative, ...)
+#   languages   ISO 639-1 codes of the teaching language; default [en]
+#   region      optional: [india] for Indian platforms and archives
+#
+# Every link was checked when added; scripts/check_links.py re-checks them. Courses in Indian
+# languages, and methodology notes written for beginners, are especially welcome.
+resources:
+
+# ---------- Getting started ----------
+- id: neural-data-science
+  name: Neural Data Science in Python
+  provider: Aaron J. Newman (Dalhousie University)
+  kind: tutorial
+  cost: free
+  level: [newcomer, student]
+  topics: [python, EEG, data-analysis]
+  url: https://neuraldatascience.io/
+  description: >
+    Free online textbook that teaches Python from scratch through neuroscience data,
+    including EEG. A gentle first step before MNE-Python.
+
+- id: science-of-wellbeing
+  name: The Science of Well-Being
+  provider: Yale University (Coursera)
+  kind: course
+  cost: free-to-audit
+  level: [newcomer]
+  topics: [psychology, well-being, background]
+  url: https://www.coursera.org/learn/the-science-of-well-being
+  description: >
+    Introductory psychology of well-being and habit change. Background for why
+    contemplative practices are studied, not a neuroscience course.
+
+# ---------- EEG and MEG ----------
+- id: mne-tutorials
+  name: MNE-Python tutorials
+  provider: MNE developers
+  kind: tutorial
+  cost: free
+  level: [student, phd]
+  topics: [EEG, MEG, preprocessing, time-frequency, python]
+  url: https://mne.tools/stable/auto_tutorials/index.html
+  description: >
+    Worked examples from loading raw data to source analysis. Work through the
+    preprocessing and time-frequency sections before analysing a meditation dataset.
+
+- id: cohen-2014-book
+  name: "Analyzing Neural Time Series Data: Theory and Practice"
+  provider: Mike X Cohen (MIT Press, 2014)
+  kind: book
+  cost: paid
+  level: [student, phd]
+  topics: [EEG, time-frequency, connectivity, statistics]
+  url: https://doi.org/10.7551/mitpress/9609.001.0001
+  description: >
+    The standard textbook on time-frequency analysis of EEG: filtering, wavelets,
+    connectivity and statistics, explained from first principles.
+
+- id: neuromatch-compneuro
+  name: Neuromatch Academy, Computational Neuroscience
+  provider: Neuromatch
+  kind: course
+  cost: free
+  level: [student, phd]
+  topics: [computational-neuroscience, modelling, python, machine-learning]
+  url: https://compneuro.neuromatch.io/
+  description: >
+    Free, open course materials (notebooks and videos) covering models, dynamical systems,
+    decoding and machine learning for neuroscience. Live cohorts run each summer.
+
+# ---------- fMRI ----------
+- id: principles-of-fmri
+  name: Principles of fMRI
+  provider: Johns Hopkins University (Coursera)
+  kind: course
+  cost: free-to-audit
+  level: [student]
+  topics: [fMRI, experimental-design, statistics]
+  url: https://www.coursera.org/learn/functional-mri
+  description: >
+    Physics, experimental design, preprocessing and statistical analysis of fMRI, at the
+    level needed to read and plan imaging studies.
+
+- id: andys-brain-book
+  name: Andy's Brain Book
+  provider: Andrew Jahn
+  kind: tutorial
+  cost: free
+  level: [newcomer, student]
+  topics: [fMRI, sMRI, FSL, SPM, AFNI]
+  url: https://andysbrainbook.readthedocs.io/
+  description: >
+    Step-by-step tutorials and videos for fMRI and structural MRI analysis with the main
+    software packages, written for beginners.
+
+- id: dartbrains
+  name: DartBrains
+  provider: Luke Chang (Dartmouth College)
+  kind: course
+  cost: free
+  level: [student]
+  topics: [fMRI, python, statistics, open-science]
+  url: https://dartbrains.org/
+  description: >
+    Open course on fMRI analysis in Python with Jupyter notebooks, from signal basics to
+    multivariate analysis.
+
+# ---------- Statistics and open science ----------
+- id: lakens-statistical-inferences
+  name: Improving Your Statistical Inferences (course)
+  provider: Daniël Lakens, Eindhoven University of Technology (Coursera)
+  kind: course
+  cost: free-to-audit
+  level: [student, phd]
+  topics: [statistics, power, effect-sizes, preregistration]
+  url: https://www.coursera.org/learn/statistical-inferences
+  description: >
+    p-values, effect sizes, power analysis, equivalence tests and preregistration: what you
+    need to design a meditation study that can actually answer its question.
+
+- id: lakens-book
+  name: Improving Your Statistical Inferences (open textbook)
+  provider: Daniël Lakens
+  kind: book
+  cost: free
+  level: [student, phd]
+  topics: [statistics, power, sample-size, open-science]
+  url: https://lakens.github.io/statistical_inferences/
+  description: >
+    Free online book that accompanies the course, with interactive examples on sample-size
+    justification and error control.
+
+- id: osf-prereg
+  name: OSF Preregistration
+  provider: Center for Open Science
+  kind: platform
+  cost: free
+  level: [student, phd]
+  topics: [preregistration, open-science]
+  url: https://osf.io/prereg/
+  description: >
+    Free registry with templates for registering hypotheses, sample size and analysis plans
+    before collecting or analysing data.
+
+- id: registered-reports
+  name: Registered Reports
+  provider: Center for Open Science
+  kind: guideline
+  cost: free
+  level: [phd]
+  topics: [registered-reports, publishing, open-science]
+  url: https://cos.io/rr/
+  description: >
+    A publishing format in which the journal reviews the methods before results exist and
+    commits to publish regardless of outcome. Lists participating journals.
+
+- id: consort
+  name: CONSORT reporting guideline
+  provider: EQUATOR Network
+  kind: guideline
+  cost: free
+  level: [student, phd]
+  topics: [randomised-trials, reporting]
+  url: https://www.equator-network.org/reporting-guidelines/consort/
+  description: >
+    Checklist and flow diagram for reporting randomised trials. Use it for any training
+    study with random assignment.
+
+- id: prisma
+  name: PRISMA 2020
+  provider: PRISMA group
+  kind: guideline
+  cost: free
+  level: [student, phd]
+  topics: [systematic-review, meta-analysis, reporting]
+  url: https://www.prisma-statement.org/
+  description: >
+    Reporting standard and flow diagram for systematic reviews and meta-analyses, the usual
+    first publication for a new research student.
+
+# ---------- Programmes and summer schools ----------
+- id: neurohackademy
+  name: Neurohackademy
+  provider: University of Washington eScience Institute
+  kind: programme
+  cost: application
+  level: [phd]
+  topics: [neuroimaging, data-science, open-science]
+  url: https://neurohackademy.org/
+  description: >
+    Summer school on neuroimaging and data science with a hackathon; lecture videos are
+    published openly.
+
+- id: mind-life-sri
+  name: Mind & Life Summer Research Institute
+  provider: Mind & Life Institute
+  kind: programme
+  cost: application
+  level: [phd]
+  topics: [contemplative, community, interdisciplinary]
+  url: https://www.mindandlife.org/events/summer-research-institute/
+  description: >
+    Week-long residential meeting for graduate students and early-career researchers in
+    contemplative science, combining talks, practice and mentoring.
+
+# ---------- India ----------
+- id: nptel
+  name: NPTEL
+  provider: IITs and IISc (Government of India)
+  kind: platform
+  cost: free
+  level: [newcomer, student]
+  topics: [signal-processing, machine-learning, psychology, neuroscience]
+  region: [india]
+  url: https://nptel.ac.in/
+  description: >
+    Free university courses from the IITs and IISc, with optional paid certification. Search
+    it for signal processing, machine learning, cognitive psychology and neuroscience.
+
+- id: swayam
+  name: SWAYAM
+  provider: Ministry of Education, Government of India
+  kind: platform
+  cost: free
+  level: [newcomer, student]
+  topics: [psychology, research-methods, statistics]
+  region: [india]
+  url: https://swayam.gov.in/
+  description: >
+    India's national platform for free online courses, including university courses in
+    psychology, research methods and statistics.
