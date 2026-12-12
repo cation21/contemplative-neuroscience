@@ -1,0 +1,7 @@
+# Vercel serves only the static site in site/; the Python pipeline and tests are not deployed.
+clm/
+scripts/
+tests/
+knowledge/
+docs/
+.github/
